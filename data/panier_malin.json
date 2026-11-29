@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-11-29T14:25",
+ "genere_le": "2026-11-29T23:40",
  "promos_maj_le": "2026-11-29T14:25",
  "magasins": [
   {
@@ -14574,7 +14574,7 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-11-29T14:25",
+   "maj": "2026-11-29T23:40",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
   "alertes": [
