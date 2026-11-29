@@ -1,7 +1,7 @@
 {
  "version": 1,
- "genere_le": "2026-11-28T21:55",
- "promos_maj_le": "2026-11-28T14:00",
+ "genere_le": "2026-11-29T14:25",
+ "promos_maj_le": "2026-11-29T14:25",
  "magasins": [
   {
    "id": "houlme",
@@ -38,16 +38,6 @@
    "au": "2026-12-05"
   },
   {
-   "numero": "26G088G/1376",
-   "titre": "Black Friday",
-   "url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G088G/1376",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-11-20",
-   "au": "2026-11-29"
-  },
-  {
    "numero": "26G125G/1376",
    "titre": "Aux petits soins !",
    "url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G125G/1376",
@@ -56,16 +46,6 @@
    ],
    "du": "2026-11-24",
    "au": "2026-12-05"
-  },
-  {
-   "numero": "26O110B/1376",
-   "titre": "Black Friday beauté",
-   "url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26O110B/1376",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-11-20",
-   "au": "2026-11-29"
   }
  ],
  "promos": [
@@ -13985,7 +13965,7 @@
    "temps_min": 40,
    "personnes": 4,
    "nb_promos": 3,
-   "prix_revient": "2,39 €",
+   "prix_revient": "2,40 €",
    "prix_par_personne": "0,60 €",
    "economie": "0,20 €",
    "prix_approximatif": true,
@@ -14021,7 +14001,7 @@
      "quantite": "50 cl",
      "promo_id": "p8a49f7e9",
      "en_promo": true,
-     "prix": "0,61 €",
+     "prix": "0,62 €",
      "prix_approximatif": true,
      "prix_source": "promo"
     },
@@ -14118,8 +14098,8 @@
    "temps_min": 45,
    "personnes": 4,
    "nb_promos": 3,
-   "prix_revient": "3,33 €",
-   "prix_par_personne": "0,83 €",
+   "prix_revient": "3,34 €",
+   "prix_par_personne": "0,84 €",
    "economie": "0,12 €",
    "prix_approximatif": true,
    "images": [
@@ -14145,7 +14125,7 @@
      "quantite": "50 cl",
      "promo_id": "p8a49f7e9",
      "en_promo": true,
-     "prix": "0,61 €",
+     "prix": "0,62 €",
      "prix_approximatif": true,
      "prix_source": "promo"
     },
@@ -14154,7 +14134,7 @@
      "quantite": "40 g",
      "promo_id": "pe45510ce",
      "en_promo": true,
-     "prix": "0,26 €",
+     "prix": "0,27 €",
      "prix_approximatif": true,
      "prix_source": "promo"
     },
@@ -14189,8 +14169,8 @@
    "temps_min": 35,
    "personnes": 4,
    "nb_promos": 3,
-   "prix_revient": "7,78 €",
-   "prix_par_personne": "1,94 €",
+   "prix_revient": "7,79 €",
+   "prix_par_personne": "1,95 €",
    "economie": "0,11 €",
    "prix_approximatif": true,
    "images": [
@@ -14234,7 +14214,7 @@
      "quantite": "40 g",
      "promo_id": "pe45510ce",
      "en_promo": true,
-     "prix": "0,26 €",
+     "prix": "0,27 €",
      "prix_approximatif": true,
      "prix_source": "promo"
     }
@@ -14250,7 +14230,7 @@
    "temps_min": 35,
    "personnes": 4,
    "nb_promos": 2,
-   "prix_revient": "10,05 €",
+   "prix_revient": "10,06 €",
    "prix_par_personne": "2,51 €",
    "economie": "3,26 €",
    "prix_approximatif": true,
@@ -14460,9 +14440,9 @@
    "temps_min": 20,
    "personnes": 4,
    "nb_promos": 2,
-   "prix_revient": "6,62 €",
-   "prix_par_personne": "1,65 €",
-   "economie": "1,47 €",
+   "prix_revient": "6,80 €",
+   "prix_par_personne": "1,70 €",
+   "economie": "1,56 €",
    "prix_approximatif": true,
    "images": [
     "https://nos-catalogues-promos-v2.e.leclerc/media/d700a5917a9554c819c258a420f49d16",
@@ -14477,7 +14457,7 @@
      "quantite": "300 g",
      "promo_id": "pa4e3cd11",
      "en_promo": true,
-     "prix": "0,52 €",
+     "prix": "0,70 €",
      "prix_approximatif": true,
      "prix_source": "promo"
     },
@@ -14524,47 +14504,37 @@
    ]
   },
   {
-   "id": "r44f8662a",
-   "titre": "Croziflette",
+   "id": "rd1b092d3",
+   "titre": "Velouté de potiron",
    "temps_min": 40,
    "personnes": 4,
    "nb_promos": 2,
-   "prix_revient": "10,96 €",
-   "prix_par_personne": "2,74 €",
-   "economie": "0,82 €",
+   "prix_revient": "3,52 €",
+   "prix_par_personne": "0,88 €",
+   "economie": "0,71 €",
    "prix_approximatif": true,
    "images": [
-    "https://nos-catalogues-promos-v2.e.leclerc/media/d700a5917a9554c819c258a420f49d16",
     "https://nos-catalogues-promos-v2.e.leclerc/media/521ae086578c42db9097b45a146bc3c1"
    ],
-   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Tartiflette.jpg/960px-Tartiflette.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Pumpkin_Cream_Soup.jpg/960px-Pumpkin_Cream_Soup.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "photo_credit": "Photo : Wikimédia Commons",
    "note_prix": "Prix de revient approximatif : les ingrédients hors promo sont estimés (moyennes Open Prices ou estimations), sauf ceux relevés sur vos tickets de caisse.",
    "ingredients": [
     {
-     "nom": "Crozets ou pâtes",
-     "quantite": "400 g",
-     "promo_id": "pa4e3cd11",
+     "nom": "Potiron ou butternut",
+     "quantite": "1 kg",
+     "promo_id": "ld4758f42",
      "en_promo": true,
-     "prix": "1,58 €",
+     "prix": "1,84 €",
      "prix_approximatif": true,
      "prix_source": "promo"
     },
     {
-     "nom": "Reblochon",
-     "quantite": "1",
+     "nom": "Pommes de terre",
+     "quantite": "2",
      "promo_id": "",
      "en_promo": false,
-     "prix": "6,00 €",
-     "prix_approximatif": true,
-     "prix_source": "estimation"
-    },
-    {
-     "nom": "Lardons",
-     "quantite": "200 g",
-     "promo_id": "",
-     "en_promo": false,
-     "prix": "1,84 €",
+     "prix": "0,74 €",
      "prix_approximatif": true,
      "prix_source": "open_prices"
     },
@@ -14579,19 +14549,18 @@
     },
     {
      "nom": "Crème fraîche",
-     "quantite": "20 cl",
+     "quantite": "10 cl",
      "promo_id": "",
      "en_promo": false,
-     "prix": "1,20 €",
+     "prix": "0,60 €",
      "prix_approximatif": true,
      "prix_source": "estimation"
     }
    ],
    "etapes": [
-    "Cuire les crozets.",
-    "Faire revenir oignon et lardons, ajouter la crème.",
-    "Mélanger avec les crozets dans un plat, couvrir de reblochon.",
-    "Gratiner 15 min à 200 °C."
+    "Éplucher et couper le potiron et les pommes de terre.",
+    "Faire revenir l'oignon, ajouter les légumes et couvrir d'eau.",
+    "Cuire 25 min, mixer avec la crème."
    ]
   }
  ],
@@ -14605,7 +14574,7 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-11-28T21:55",
+   "maj": "2026-11-29T14:25",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
   "alertes": [
@@ -14652,20 +14621,12 @@
     "image": "https://www.le-houlme.fr/uploads/Actualite/23/IMF_50/GAB_HOULME/29189_440_7484bca9-ba7a-473d-bd9f-4872a761a178.png"
    },
    {
-    "titre": "Marché de Noël de L' EHPAD",
-    "date": "2026-11-17",
-    "resume": "",
-    "texte": "",
-    "source": "PanneauPocket",
-    "url": "https://app.panneaupocket.com/ville/1188581073-le-houlme-76770?panneau=1618617459"
-   },
-   {
     "titre": "Un jour tu vieilliras- Film Edouard Carrion",
     "date": "2026-11-17",
     "resume": "Pour plus d'information : https://www.le-houlme.fr/5943-tout-l-agenda.htm",
     "texte": "Pour plus d'information : https://www.le-houlme.fr/5943-tout-l-agenda.htm",
     "source": "PanneauPocket",
-    "url": "https://app.panneaupocket.com/ville/1188581073-le-houlme-76770?panneau=614523269"
+    "url": "https://app.panneaupocket.com/ville/1188581073-le-houlme-76770?panneau=1618617459"
    },
    {
     "titre": "Spectacle féérique pour les 4-8 ans",
@@ -14694,16 +14655,6 @@
    }
   ],
   "agenda": [
-   {
-    "titre": "Marché de noël de L' EHPAD la Source",
-    "date": "2026-11-28",
-    "heure": "14h",
-    "lieu": "",
-    "source": "le-houlme.fr",
-    "url": "https://www.le-houlme.fr/agenda/49998/5943-marche-de-noel-de-l-ehpad-la-source.htm",
-    "texte": "Samedi 28 novembre de 14h à 17h30 lieu : EHPAD la Source - 8 rue du 8 mai",
-    "image": "https://www.le-houlme.fr/uploads/Agenda/d4/49998_163_getvue.jpeg"
-   },
    {
     "titre": "Projection du film - Un jour, tu vieilliras",
     "date": "2026-12-01",

@@ -1,18 +1,18 @@
 {
  "version": 2,
- "date": "2026-11-21",
+ "date": "2026-11-29",
  "prix": {
   "Pâtes": {
-   "kg": 2.61
+   "kg": 3.52
   },
   "Spaghetti": {
    "kg": 1.38
   },
   "Tagliatelles": {
-   "kg": 3.7
+   "kg": 3.71
   },
   "Crozets ou pâtes": {
-   "kg": 2.61
+   "kg": 3.52
   },
   "Feuilles de lasagne": {
    "kg": 2.58
@@ -27,17 +27,17 @@
    "kg": 1.21
   },
   "Sucre": {
-   "kg": 0.97
+   "kg": 0.96
   },
   "Lait": {
-   "l": 1.23
+   "l": 1.25
   },
   "Crème": {
-   "kg": 3.92,
-   "l": 6.55
+   "kg": 4.86,
+   "l": 6.8
   },
   "Beurre": {
-   "kg": 9.4
+   "kg": 9.48
   },
   "Emmental râpé": {
    "kg": 8.15
@@ -46,13 +46,13 @@
    "kg": 31.62
   },
   "Mozzarella": {
-   "kg": 6.0
+   "kg": 5.92
   },
   "Fromage à raclette": {
-   "kg": 12.8
+   "kg": 12.56
   },
   "Fromage frais": {
-   "kg": 13.76
+   "kg": 13.6
   },
   "Lardons": {
    "kg": 9.2
@@ -64,16 +64,16 @@
    "kg": 21.13
   },
   "Coulis de tomate": {
-   "kg": 3.23
+   "kg": 3.34
   },
   "Sauce tomate": {
-   "kg": 3.23
+   "kg": 3.34
   },
   "Lentilles": {
    "kg": 3.16
   },
   "Pois chiches": {
-   "kg": 4.02
+   "kg": 4.23
   },
   "Lait de coco": {
    "l": 4.21
@@ -142,7 +142,7 @@
    "piece": 0.44
   },
   "Oranges": {
-   "kg": 2.92,
+   "kg": 2.9,
    "piece": 0.58
   },
   "Citron": {
