@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-03T10:04",
+ "genere_le": "2026-12-04T08:09",
  "promos_maj_le": "2026-12-02T05:30",
  "magasins": [
   {
@@ -22264,6 +22264,29 @@
    "enseigne": "Action"
   },
   {
+   "id": "a3f77b20b",
+   "nom": "Pantalon thermique pour enfant",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "2,98 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-02",
+   "au": "2026-12-08",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3224866/pantalon-thermique-pour-enfant/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3224866_8718964295210-110_01_vgz7cc.webp",
+   "description": "Tailles 122-140 | 2,98 €/pce",
+   "detail": "Tailles 122-140",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
    "id": "aed0b1cd8",
    "nom": "Couverts",
    "remise": "Affaire de la semaine",
@@ -22329,6 +22352,29 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3002396_8710675264073-110_01_la5awr.webp",
    "description": "200 x 70 cm | Divers modèles | 0,99 €/pce",
    "detail": "200 x 70 cm | Divers modèles",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "ac3b0e9da",
+   "nom": "Serviettes de table de Noël",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "2,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-02",
+   "au": "2026-12-08",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/2570849/serviettes-de-table-de-noel/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2570849_5407010995145-110_01_ns9onp.webp",
+   "description": "4 pièces | Diverses variantes | 0,74 €/pce",
+   "detail": "4 pièces | Diverses variantes",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -23230,29 +23276,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "a3f77b20b",
-   "nom": "Pantalon thermique pour enfant",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "2,98 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-02",
-   "au": "2026-12-08",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3224866/pantalon-thermique-pour-enfant/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3224866_8718964295210-110_01_vgz7cc.webp",
-   "description": "Tailles 122-140 | 2,98 €/pce",
-   "detail": "Tailles 122-140",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "a58c3fd10",
    "nom": "Pantalon thermique pour enfant",
    "remise": "Affaire de la semaine",
@@ -23322,29 +23345,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "a3c4a8775",
-   "nom": "Sèche-cheveux 6 en 1 avec embouts ELLE",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "21,77 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-02",
-   "au": "2026-12-08",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3224539/seche-cheveux-6-en-1-avec-embouts-elle/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3224539_8721335813159-110_02_sbzohc.webp",
-   "description": "6 pièces | 21,77 €/pce",
-   "detail": "6 pièces",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "a8b4beeeb",
    "nom": "Plafonnier LSC Smart Connect",
    "remise": "Affaire de la semaine",
@@ -23391,12 +23391,12 @@
    "enseigne": "Action"
   },
   {
-   "id": "a423946d7",
-   "nom": "Lampe fluo rechargeable",
+   "id": "a3c4a8775",
+   "nom": "Sèche-cheveux 6 en 1 avec embouts ELLE",
    "remise": "Affaire de la semaine",
    "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
    "remise_pct": null,
-   "prix": "6,95 €",
+   "prix": "21,77 €",
    "v": 2,
    "prix_avant": "",
    "categorie": "maison",
@@ -23406,10 +23406,10 @@
    "du": "2026-12-02",
    "au": "2026-12-08",
    "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3224182/lampe-fluo-rechargeable/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3224182_8720029118501-110_01_fniobz.webp",
-   "description": "25 x 30 cm | Divers modèles | 6,95 €/pce",
-   "detail": "25 x 30 cm | Divers modèles",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3224539/seche-cheveux-6-en-1-avec-embouts-elle/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3224539_8721335813159-110_02_sbzohc.webp",
+   "description": "6 pièces | 21,77 €/pce",
+   "detail": "6 pièces",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -23460,6 +23460,29 @@
    "enseigne": "Action"
   },
   {
+   "id": "a423946d7",
+   "nom": "Lampe fluo rechargeable",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "6,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-02",
+   "au": "2026-12-08",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3224182/lampe-fluo-rechargeable/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3224182_8720029118501-110_01_fniobz.webp",
+   "description": "25 x 30 cm | Divers modèles | 6,95 €/pce",
+   "detail": "25 x 30 cm | Divers modèles",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
    "id": "a00895e24",
    "nom": "Eau de parfum Alune",
    "remise": "Affaire de la semaine",
@@ -23479,29 +23502,6 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3224141_8719238070397-110_02_o7x2fy.webp",
    "description": "150 ml | Divers modèles | 19,93 €/l",
    "detail": "150 ml | Divers modèles",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "ade16733b",
-   "nom": "Mélange de chocolats de Noël",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "1,79 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-02",
-   "au": "2026-12-08",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3221211/melange-de-chocolats-de-noel/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3221211_8717677071722-110_01_ogmear.webp",
-   "description": "180 g | 9,94 €/kg",
-   "detail": "180 g",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -23598,25 +23598,25 @@
    "enseigne": "Action"
   },
   {
-   "id": "a9dfe27f9",
-   "nom": "Boules de Noël avec imprimé Disney",
+   "id": "ade16733b",
+   "nom": "Mélange de chocolats de Noël",
    "remise": "Affaire de la semaine",
    "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
    "remise_pct": null,
-   "prix": "2,99 €",
+   "prix": "1,79 €",
    "v": 2,
    "prix_avant": "",
-   "categorie": "maison",
+   "categorie": "sucre",
    "magasins": [
     "action"
    ],
    "du": "2026-12-02",
    "au": "2026-12-08",
    "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3219275/boules-de-noel-avec-imprime-disney/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3219275_8721515242632-110_01_odlauf.webp",
-   "description": "4 pièces | 7,5 cm | Divers modèles | 0,75 €/pce",
-   "detail": "4 pièces | 7,5 cm | Divers modèles",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3221211/melange-de-chocolats-de-noel/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3221211_8717677071722-110_01_ogmear.webp",
+   "description": "180 g | 9,94 €/kg",
+   "detail": "180 g",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -23640,6 +23640,29 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3219651_8716051090809-111_01_ziwzii.webp",
    "description": "5 rouleaux | Divers modèles | 0,09 €/m",
    "detail": "5 rouleaux | Divers modèles",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "a9dfe27f9",
+   "nom": "Boules de Noël avec imprimé Disney",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "2,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-02",
+   "au": "2026-12-08",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3219275/boules-de-noel-avec-imprime-disney/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3219275_8721515242632-110_01_odlauf.webp",
+   "description": "4 pièces | 7,5 cm | Divers modèles | 0,75 €/pce",
+   "detail": "4 pièces | 7,5 cm | Divers modèles",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -23982,7 +24005,7 @@
    "au": "2026-12-08",
    "catalogue": "Les affaires du moment",
    "catalogue_url": "https://www.action.com/fr-fr/p/3208669/brule-parfum/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3208669_8712628706999-111_01_b1s5sy.webp",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3208669_8712628592479-111_01_celxix.webp",
    "description": "Ø 8,5 x 9,5 cm | Divers modèles | 1,39 €/pce",
    "detail": "Ø 8,5 x 9,5 cm | Divers modèles",
    "rayon_leclerc": "",
@@ -25461,29 +25484,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "ac3b0e9da",
-   "nom": "Serviettes de table de Noël",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "2,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-02",
-   "au": "2026-12-08",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/2570849/serviettes-de-table-de-noel/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2570849_5407010995145-110_01_ns9onp.webp",
-   "description": "4 pièces | Diverses variantes | 0,74 €/pce",
-   "detail": "4 pièces | Diverses variantes",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "a5ff6d7d7",
    "nom": "Chemin de table de Noël",
    "remise": "Affaire de la semaine",
@@ -26539,7 +26539,7 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-12-03T10:04",
+   "maj": "2026-12-04T08:09",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
   "alertes": [],
@@ -26560,14 +26560,6 @@
     "source": "le-houlme.fr",
     "url": "https://www.le-houlme.fr/actualite/29418/5930-marche-de-noel.htm",
     "texte": "Marché de Noël 2026"
-   },
-   {
-    "titre": "Rencontre de quartiers",
-    "date": "2026-11-26",
-    "resume": "",
-    "texte": "",
-    "source": "PanneauPocket",
-    "url": "https://app.panneaupocket.com/ville/1188581073-le-houlme-76770?panneau=1180975528"
    },
    {
     "titre": "Expérimentation de l'accueil ados les mercredis",
