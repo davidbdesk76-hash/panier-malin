@@ -1,7 +1,7 @@
 {
  "version": 1,
- "genere_le": "2026-12-04T08:09",
- "promos_maj_le": "2026-12-02T05:30",
+ "genere_le": "2026-12-04T16:58",
+ "promos_maj_le": "2026-12-04T16:58",
  "magasins": [
   {
    "id": "houlme",
@@ -17,16 +17,6 @@
   }
  ],
  "catalogues_vus": [
-  {
-   "numero": "26C531L/1376",
-   "titre": "Calendrier de l'avent",
-   "url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26C531L/1376",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-24"
-  },
   {
    "numero": "26C616L/1376",
    "titre": "Textile digital Look&Vous décembre",
@@ -3418,12 +3408,12 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "p7240e295",
+   "id": "p688b7ad5",
    "nom": "LAIT DEMI-ÉCRÉMÉ VITA'VIE — LACTEL",
    "remise": "2e à -50 %",
-   "remise_detail": "Le 2e produit identique à -50 % : 2 pour 9,38 € au lieu de 12,50 € (soit -25 % sur le lot). Avantage appliqué en caisse.",
+   "remise_detail": "Le 2e produit identique à -50 % : 2 pour 10,48 € au lieu de 13,98 € (soit -25 % sur le lot). Avantage appliqué en caisse.",
    "remise_pct": 25,
-   "prix": "6,25 €",
+   "prix": "6,99 €",
    "v": 2,
    "prix_avant": "",
    "categorie": "cremerie",
@@ -3435,7 +3425,7 @@
    "catalogue": "Préparatifs des fêtes",
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G126G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/f2db80c2f5a78289d1e8af7a761abbfc",
-   "description": "6 x 1 L (6 L).\nLe L : 1,04 €.\nPar 2 (12 L) : 9,37 € au lieu de 12,50 €.\nLe L : 0,78 €.",
+   "description": "6 x 1 L (6 L).\nLe L : 1,17 €.\nPar 2 (12 L) : 10,48 € au lieu de 13,98 €.\nLe L : 0,87 €.",
    "rayon_leclerc": ""
   },
   {
@@ -26160,7 +26150,7 @@
     {
      "nom": "Lait",
      "quantite": "20 cl",
-     "promo_id": "p7240e295",
+     "promo_id": "p688b7ad5",
      "en_promo": true,
      "prix": "0,19 €",
      "prix_approximatif": true,
@@ -26239,7 +26229,7 @@
     {
      "nom": "Lait",
      "quantite": "20 cl",
-     "promo_id": "p7240e295",
+     "promo_id": "p688b7ad5",
      "en_promo": true,
      "prix": "0,19 €",
      "prix_approximatif": true,
@@ -26539,7 +26529,7 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-12-04T08:09",
+   "maj": "2026-12-04T16:58",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
   "alertes": [],
@@ -26581,16 +26571,6 @@
    }
   ],
   "agenda": [
-   {
-    "titre": "Ballade Thermique et réunion publique",
-    "date": "2026-12-05",
-    "heure": "8h30",
-    "lieu": "",
-    "source": "le-houlme.fr",
-    "url": "https://www.le-houlme.fr/agenda/50348/5943-ballade-thermique-et-reunion-publique.htm",
-    "texte": "Participez à une balade thermique au Houlme le 5 décembre de 8h30 à 10h30, - Rendez vous salle des Diesels suivie d'une réunion sur la rénovation énergétique. Inscription en mairie au 02 35 74 11 04.\nVous souhaitez mieux comprendre les déperditions de chaleur de votre logement et savoir comment améliorer son isolation ?\nLa Ville du Houlme vous invite à participer à une balade thermique le samedi 5 décembre 2026, de 8h30 à 10h30.\nAccompagnés d'un conseiller spécialisé et équipés d'une caméra thermique, vous pourrez observer les déperditions de chaleur des habitations et repérer les éventuels défauts d'isolation, ponts thermiques ou problèmes d'étanchéité.\nCette promenade permettra de découvrir concrètement les performances énergétiques des logements et de mieux comprendre les solutions pour améliorer leur confort tout en réduisant les consommations d'énergie.\nÀ l'issue de la balade, une réunion publique sera organisée à 9h30, à la salle des Diesel , afin d'approfondir les questions liées à la rénovation énergétique.\nLes aides financières disponibles ;\nLes techniques d'isolation et d'étanchéité ;\nDes conseils pratiques pour améliorer la performance énergétique de votre logement.\nCe temps d'échange sera l'occasion de poser toutes vos questions et de bénéficier de conseils adaptés à votre projet.\n📍 Rendez-vous à 8h30 à la salle des Diesel, rue Gustave Quilbeuf au Houlme.\n📞 Inscription obligatoire en mairie , auprès de l'accueil ou par téléphone au 02 35 74 11 04 .\nVenez découvrir comment améliorer le confort de votre logement tout en maîtrisant vos dépenses énergétiques !",
-    "image": "https://www.le-houlme.fr/uploads/Agenda/03/50348_037_20-Cliche-thermofacade-5.jpg"
-   },
    {
     "titre": "Marché de Noël artisanal",
     "date": "2026-12-06",
