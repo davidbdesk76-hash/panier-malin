@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-06T14:31",
+ "genere_le": "2026-12-06T23:47",
  "promos_maj_le": "2026-12-05T14:22",
  "magasins": [
   {
@@ -17356,7 +17356,7 @@
   },
   {
    "id": "a78fc01cd",
-   "nom": "Lampe de table rechargeable LSC Smart Connect",
+   "nom": "Lampe de table aurora LSC Smart Connect",
    "remise": "Affaire de la semaine",
    "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
    "remise_pct": null,
@@ -17370,7 +17370,7 @@
    "du": "2026-12-02",
    "au": "2026-12-08",
    "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3225182/lampe-de-table-rechargeable-lsc-smart-connect/",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3225182/lampe-de-table-aurora-lsc-smart-connect/",
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225182_8718964298419-110_03_vmz2jv.webp",
    "description": "200 lumens | Ø 14 x 36 cm | 9,95 €/pce",
    "detail": "200 lumens | Ø 14 x 36 cm",
@@ -21789,7 +21789,7 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-12-06T14:31",
+   "maj": "2026-12-06T23:47",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
   "alertes": [],
@@ -21831,16 +21831,6 @@
    }
   ],
   "agenda": [
-   {
-    "titre": "Marché de Noël artisanal",
-    "date": "2026-12-06",
-    "heure": "9h00",
-    "lieu": "",
-    "source": "le-houlme.fr",
-    "url": "https://www.le-houlme.fr/agenda/49703/5943-marche-de-noel-artisanal.htm",
-    "texte": "Le traditionnel marché de Noël artisanal du Houlme aura lieu le 6 décembre de 9h00 à 17h00 au Foyer Communal.",
-    "image": "https://www.le-houlme.fr/uploads/Agenda/48/49703_630_Marche-Noel.png"
-   },
    {
     "titre": "Permanences Espace Numérique Mobile",
     "date": "2026-12-07",
