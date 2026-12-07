@@ -1,33 +1,33 @@
 {
  "version": 2,
- "date": "2026-11-29",
+ "date": "2026-12-07",
  "prix": {
   "Pâtes": {
-   "kg": 3.52
+   "kg": 2.76
   },
   "Spaghetti": {
-   "kg": 1.38
+   "kg": 1.43
   },
   "Tagliatelles": {
    "kg": 3.71
   },
   "Crozets ou pâtes": {
-   "kg": 3.52
+   "kg": 2.76
   },
   "Feuilles de lasagne": {
    "kg": 2.58
   },
   "Riz": {
-   "kg": 2.98
+   "kg": 3.26
   },
   "Riz rond": {
-   "kg": 2.98
+   "kg": 3.26
   },
   "Farine": {
-   "kg": 1.21
+   "kg": 1.14
   },
   "Sucre": {
-   "kg": 0.96
+   "kg": 0.98
   },
   "Lait": {
    "l": 1.25
@@ -37,7 +37,7 @@
    "l": 6.8
   },
   "Beurre": {
-   "kg": 9.48
+   "kg": 9.56
   },
   "Emmental râpé": {
    "kg": 8.15
@@ -49,13 +49,13 @@
    "kg": 5.92
   },
   "Fromage à raclette": {
-   "kg": 12.56
+   "kg": 12.31
   },
   "Fromage frais": {
-   "kg": 13.6
+   "kg": 13.76
   },
   "Lardons": {
-   "kg": 9.2
+   "kg": 9.18
   },
   "Filets de poulet": {
    "kg": 13.26
@@ -70,10 +70,10 @@
    "kg": 3.34
   },
   "Lentilles": {
-   "kg": 3.16
+   "kg": 3.23
   },
   "Pois chiches": {
-   "kg": 4.23
+   "kg": 4.24
   },
   "Lait de coco": {
    "l": 4.21
@@ -85,21 +85,21 @@
    "kg": 14.7
   },
   "Pommes de terre": {
-   "kg": 2.47,
-   "piece": 0.37
+   "kg": 2.75,
+   "piece": 0.41
   },
   "Courgettes": {
    "kg": 1.79,
    "piece": 0.45
   },
   "Tomates cerises": {
-   "kg": 7.99
+   "kg": 7.98
   },
   "Champignons": {
-   "kg": 10.25
+   "kg": 7.39
   },
   "Champignons de Paris": {
-   "kg": 10.25
+   "kg": 7.39
   },
   "Carotte": {
    "kg": 1.99,
@@ -110,12 +110,12 @@
    "piece": 0.2
   },
   "Oignon": {
-   "kg": 2.83,
-   "piece": 0.34
+   "kg": 2.6,
+   "piece": 0.31
   },
   "Oignons": {
-   "kg": 2.83,
-   "piece": 0.34
+   "kg": 2.6,
+   "piece": 0.31
   },
   "Tomates": {
    "kg": 4.99,
@@ -126,8 +126,8 @@
    "piece": 0.44
   },
   "Poires": {
-   "kg": 3.95,
-   "piece": 0.59
+   "kg": 3.79,
+   "piece": 0.57
   },
   "Bananes": {
    "kg": 1.99,
@@ -142,11 +142,11 @@
    "piece": 0.44
   },
   "Oranges": {
-   "kg": 2.9,
+   "kg": 2.89,
    "piece": 0.58
   },
   "Citron": {
-   "kg": 3.98,
+   "kg": 3.97,
    "piece": 0.48
   },
   "Endives": {
@@ -154,8 +154,8 @@
    "piece": 0.36
   },
   "Échalotes": {
-   "kg": 6.5,
-   "piece": 0.2
+   "kg": 6.24,
+   "piece": 0.19
   },
   "Potiron ou butternut": {
    "kg": 2.55
