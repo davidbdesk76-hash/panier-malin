@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-08T20:32",
+ "genere_le": "2026-12-09T18:55",
  "promos_maj_le": "2026-12-08T06:03",
  "magasins": [
   {
@@ -27914,52 +27914,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "adb2fccb2",
-   "nom": "Briquets",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "0,79 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-09",
-   "au": "2026-12-15",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3224790/briquets/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3224790_8721461174193-110_01_zoil3v.webp",
-   "description": "4 pièces | Diverses couleurs | 0,20 €/pce",
-   "detail": "4 pièces | Diverses couleurs",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "ae20836c9",
-   "nom": "Papier cadeau de Noël",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "0,99 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-09",
-   "au": "2026-12-15",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3002396/papier-cadeau-de-noel/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3002396_8710675264073-110_01_la5awr.webp",
-   "description": "200 x 70 cm | Divers modèles | 0,99 €/pce",
-   "detail": "200 x 70 cm | Divers modèles",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "a65186a35",
    "nom": "M&M's Crispy",
    "remise": "Affaire de la semaine",
@@ -27979,6 +27933,236 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3228533_5000159566520-111_01_vqgmqy.webp",
    "description": "lot de 5 | 145 grammes | 17,17 €/kg",
    "detail": "lot de 5 | 145 grammes",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "a3a5701fc",
+   "nom": "Plat de service ovale Arista",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "3,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-09",
+   "au": "2026-12-15",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3227105/plat-de-service-ovale-arista/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3227105_8721335815139-110_01_a45p6s.webp",
+   "description": "20 x 30 cm | 3,99 €/pce",
+   "detail": "20 x 30 cm",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "a557bf036",
+   "nom": "Nappe de Noël en lurex",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "3,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-09",
+   "au": "2026-12-15",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3225602/nappe-de-noel-en-lurex/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225602_8718858318063-111_01_omr1ty.webp",
+   "description": "140 x 240 cm | Divers modèles | 1,19 €/m2",
+   "detail": "140 x 240 cm | Divers modèles",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "a1cc5870d",
+   "nom": "Accessoires textiles de Noël",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "2,69 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-09",
+   "au": "2026-12-15",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3225507/accessoires-textiles-de-noel/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225507_8053193585474-110_01_hd95ax.webp",
+   "description": "3 pièces | Divers modèles | 0,90 €/pce",
+   "detail": "3 pièces | Divers modèles",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "adf36ed64",
+   "nom": "Guirlande lumineuse en grappe",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "18,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-09",
+   "au": "2026-12-15",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3225448/guirlande-lumineuse-en-grappe/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225448_8721461208713-111_01_dl8xn3.webp",
+   "description": "4 m | 1 608 LED | 1,58 €/m",
+   "detail": "4 m | 1 608 LED",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "a10c2b0bb",
+   "nom": "Poêle en céramique Tefal",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "14,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-09",
+   "au": "2026-12-15",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3227055/poele-en-ceramique-tefal/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3227055_3168430395251-110_01_dcmdlf.webp",
+   "description": "Ø 24 cm | 14,95 €/pce",
+   "detail": "Ø 24 cm",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "ad50a2e5f",
+   "nom": "Bol Arista",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "0,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-09",
+   "au": "2026-12-15",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3218950/bol-arista/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3218950_8721098348363-111_01_tnlhsv.webp",
+   "description": "Ø 7 cm | Divers modèles | 0,99 €/pce",
+   "detail": "Ø 7 cm | Divers modèles",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "a56a77a33",
+   "nom": "Boîte à outils Werckmann",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "29,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-09",
+   "au": "2026-12-15",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3215200/boite-a-outils-werckmann/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3215200_8718964225484-110_03_v3oiz4.webp",
+   "description": "95 pièces | 29,95 €/pce",
+   "detail": "95 pièces",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "a0b0d132f",
+   "nom": "M&M's Cacahuètes Noël",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "2,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "epicerie",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-09",
+   "au": "2026-12-15",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3210163/m-m-s-cacahuetes-noel/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3210163_5900951316425-111_01_aailcb.webp",
+   "description": "250 g | 11,96 €/kg",
+   "detail": "250 g",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "adefc7024",
+   "nom": "Rideau lumineux de Noël",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "7,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-09",
+   "au": "2026-12-15",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3207592/rideau-lumineux-de-noel/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3207592_8713619448096-111_01_fwvidf.webp",
+   "description": "336 LED | 7,95 €/pce",
+   "detail": "336 LED",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "a21e08c54",
+   "nom": "Sapin de Noël artificiel",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "19,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-09",
+   "au": "2026-12-15",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3206809/sapin-de-noel-artificiel/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3206809_8718964197569-110_01_qfpygq.webp",
+   "description": "180 cm | 19,95 €/pce",
+   "detail": "180 cm",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -28029,29 +28213,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "a10c2b0bb",
-   "nom": "Poêle en céramique Tefal",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "14,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-09",
-   "au": "2026-12-15",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3227055/poele-en-ceramique-tefal/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3227055_3168430395251-110_01_dcmdlf.webp",
-   "description": "Ø 24 cm | 14,95 €/pce",
-   "detail": "Ø 24 cm",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "a3d634747",
    "nom": "Verres à vin Royal Leerdam Raye",
    "remise": "Affaire de la semaine",
@@ -28071,29 +28232,6 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3227317_8720841016207-110_01_tnv99t.webp",
    "description": "3 pièces | 410 ml | 1,33 €/pce",
    "detail": "3 pièces | 410 ml",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "a3a5701fc",
-   "nom": "Plat de service ovale Arista",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "3,99 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-09",
-   "au": "2026-12-15",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3227105/plat-de-service-ovale-arista/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3227105_8721335815139-110_01_a45p6s.webp",
-   "description": "20 x 30 cm | 3,99 €/pce",
-   "detail": "20 x 30 cm",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -28650,52 +28788,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "a557bf036",
-   "nom": "Nappe de Noël en lurex",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "3,99 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-09",
-   "au": "2026-12-15",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3225602/nappe-de-noel-en-lurex/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225602_8718858318063-111_01_omr1ty.webp",
-   "description": "140 x 240 cm | Divers modèles | 1,19 €/m2",
-   "detail": "140 x 240 cm | Divers modèles",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "a1cc5870d",
-   "nom": "Accessoires textiles de Noël",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "2,69 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-09",
-   "au": "2026-12-15",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3225507/accessoires-textiles-de-noel/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225507_8053193585474-110_01_hd95ax.webp",
-   "description": "3 pièces | Divers modèles | 0,90 €/pce",
-   "detail": "3 pièces | Divers modèles",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "adbc23607",
    "nom": "Coffret cadeau pour femme",
    "remise": "Affaire de la semaine",
@@ -28715,29 +28807,6 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225500_8719238072490-110_02_uyamgy.webp",
    "description": "Divers modèles | 3,95 €/pce",
    "detail": "Divers modèles",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "adf36ed64",
-   "nom": "Guirlande lumineuse en grappe",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "18,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-09",
-   "au": "2026-12-15",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3225448/guirlande-lumineuse-en-grappe/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225448_8721461208713-111_01_dl8xn3.webp",
-   "description": "4 m | 1 608 LED | 1,58 €/m",
-   "detail": "4 m | 1 608 LED",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -28945,6 +29014,29 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3224851_8718964295999-110_02_hdlfgs.webp",
    "description": "70 x 120 cm | coloris divers | 9,46 €/m2",
    "detail": "70 x 120 cm | coloris divers",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "adb2fccb2",
+   "nom": "Briquets",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "0,79 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-09",
+   "au": "2026-12-15",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3224790/briquets/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3224790_8721461174193-110_01_zoil3v.webp",
+   "description": "4 pièces | Diverses couleurs | 0,20 €/pce",
+   "detail": "4 pièces | Diverses couleurs",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -29731,29 +29823,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "ad50a2e5f",
-   "nom": "Bol Arista",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "0,99 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-09",
-   "au": "2026-12-15",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3218950/bol-arista/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3218950_8721098348363-111_01_tnlhsv.webp",
-   "description": "Ø 7 cm | Divers modèles | 0,99 €/pce",
-   "detail": "Ø 7 cm | Divers modèles",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "acdffe901",
    "nom": "Chaussettes de Noël dans une boule de Noël",
    "remise": "Affaire de la semaine",
@@ -30030,29 +30099,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "a56a77a33",
-   "nom": "Boîte à outils Werckmann",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "29,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-09",
-   "au": "2026-12-15",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3215200/boite-a-outils-werckmann/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3215200_8718964225484-110_03_v3oiz4.webp",
-   "description": "95 pièces | 29,95 €/pce",
-   "detail": "95 pièces",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "af9825966",
    "nom": "Celebrations",
    "remise": "Affaire de la semaine",
@@ -30118,29 +30164,6 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3210353_5404038665944-111_01_tag9vy.webp",
    "description": "56 g | 21,13 €/kg",
    "detail": "56 g",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "a0b0d132f",
-   "nom": "M&M's Cacahuètes Noël",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "2,99 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-09",
-   "au": "2026-12-15",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3210163/m-m-s-cacahuetes-noel/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3210163_5900951316425-111_01_aailcb.webp",
-   "description": "250 g | 11,96 €/kg",
-   "detail": "250 g",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -30329,29 +30352,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "adefc7024",
-   "nom": "Rideau lumineux de Noël",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "7,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-09",
-   "au": "2026-12-15",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3207592/rideau-lumineux-de-noel/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3207592_8713619448096-111_01_fwvidf.webp",
-   "description": "336 LED | 7,95 €/pce",
-   "detail": "336 LED",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "a6c2d78b6",
    "nom": "Chandelles Candra",
    "remise": "Affaire de la semaine",
@@ -30371,29 +30371,6 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/28175836.webp",
    "description": "10 pièces | Diverses couleurs | 0,30 €/pce",
    "detail": "10 pièces | Diverses couleurs",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "a21e08c54",
-   "nom": "Sapin de Noël artificiel",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "19,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-09",
-   "au": "2026-12-15",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3206809/sapin-de-noel-artificiel/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3206809_8718964197569-110_01_qfpygq.webp",
-   "description": "180 cm | 19,95 €/pce",
-   "detail": "180 cm",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -31180,6 +31157,29 @@
    "enseigne": "Action"
   },
   {
+   "id": "ae20836c9",
+   "nom": "Papier cadeau de Noël",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "0,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-09",
+   "au": "2026-12-15",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3002396/papier-cadeau-de-noel/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3002396_8710675264073-110_01_la5awr.webp",
+   "description": "200 x 70 cm | Divers modèles | 0,99 €/pce",
+   "detail": "200 x 70 cm | Divers modèles",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
    "id": "ad79bf21b",
    "nom": "Écharpe en lainage bouclette",
    "remise": "Affaire de la semaine",
@@ -31656,7 +31656,7 @@
    "au": "2026-12-15",
    "catalogue": "Les affaires du moment",
    "catalogue_url": "https://www.action.com/fr-fr/p/2555812/guirlande-lumineuse-de-noel-luxuriance-lights/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2555812_8718964021932-111_01_npf61n.webp",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2555812_8718964021932-111_01_jgbvyn.webp",
    "description": "1 000 LED | 14,3 x 5 m | 14,95 €/pce",
    "detail": "1 000 LED | 14,3 x 5 m",
    "rayon_leclerc": "",
@@ -32585,7 +32585,7 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-12-08T20:32",
+   "maj": "2026-12-09T18:55",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
   "alertes": [],
