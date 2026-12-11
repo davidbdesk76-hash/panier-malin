@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-10T09:18",
+ "genere_le": "2026-12-11T04:30",
  "promos_maj_le": "2026-12-08T06:03",
  "magasins": [
   {
@@ -23361,75 +23361,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "a557bf036",
-   "nom": "Nappe de Noël en lurex",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "3,99 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-09",
-   "au": "2026-12-15",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3225602/nappe-de-noel-en-lurex/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225602_8718858318063-111_01_omr1ty.webp",
-   "description": "140 x 240 cm | Divers modèles | 1,19 €/m2",
-   "detail": "140 x 240 cm | Divers modèles",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "a1cc5870d",
-   "nom": "Accessoires textiles de Noël",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "2,69 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-09",
-   "au": "2026-12-15",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3225507/accessoires-textiles-de-noel/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225507_8053193585474-110_01_hd95ax.webp",
-   "description": "3 pièces | Divers modèles | 0,90 €/pce",
-   "detail": "3 pièces | Divers modèles",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "adb2fccb2",
-   "nom": "Briquets",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "0,79 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-09",
-   "au": "2026-12-15",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3224790/briquets/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3224790_8721461174193-110_01_zoil3v.webp",
-   "description": "4 pièces | Diverses couleurs | 0,20 €/pce",
-   "detail": "4 pièces | Diverses couleurs",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "a56a77a33",
    "nom": "Boîte à outils Werckmann",
    "remise": "Affaire de la semaine",
@@ -23449,52 +23380,6 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3215200_8718964225484-110_03_v3oiz4.webp",
    "description": "95 pièces | 29,95 €/pce",
    "detail": "95 pièces",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "a10c2b0bb",
-   "nom": "Poêle en céramique Tefal",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "14,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-09",
-   "au": "2026-12-15",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3227055/poele-en-ceramique-tefal/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3227055_3168430395251-110_01_dcmdlf.webp",
-   "description": "Ø 24 cm | 14,95 €/pce",
-   "detail": "Ø 24 cm",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "a0b0d132f",
-   "nom": "M&M's Cacahuètes Noël",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "2,99 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-09",
-   "au": "2026-12-15",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3210163/m-m-s-cacahuetes-noel/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3210163_5900951316425-111_01_aailcb.webp",
-   "description": "250 g | 11,96 €/kg",
-   "detail": "250 g",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -23564,6 +23449,29 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3227926_199460019131-110_01_ivmh1n.webp",
    "description": "33 cm | Divers modèles | 11,95 €/pce",
    "detail": "33 cm | Divers modèles",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "a10c2b0bb",
+   "nom": "Poêle en céramique Tefal",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "14,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-09",
+   "au": "2026-12-15",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3227055/poele-en-ceramique-tefal/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3227055_3168430395251-110_01_dcmdlf.webp",
+   "description": "Ø 24 cm | 14,95 €/pce",
+   "detail": "Ø 24 cm",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -24189,6 +24097,52 @@
    "enseigne": "Action"
   },
   {
+   "id": "a557bf036",
+   "nom": "Nappe de Noël en lurex",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "3,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-09",
+   "au": "2026-12-15",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3225602/nappe-de-noel-en-lurex/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225602_8718858318063-111_01_omr1ty.webp",
+   "description": "140 x 240 cm | Divers modèles | 1,19 €/m2",
+   "detail": "140 x 240 cm | Divers modèles",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "a1cc5870d",
+   "nom": "Accessoires textiles de Noël",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "2,69 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-09",
+   "au": "2026-12-15",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3225507/accessoires-textiles-de-noel/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225507_8053193585474-110_01_hd95ax.webp",
+   "description": "3 pièces | Divers modèles | 0,90 €/pce",
+   "detail": "3 pièces | Divers modèles",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
    "id": "adbc23607",
    "nom": "Coffret cadeau pour femme",
    "remise": "Affaire de la semaine",
@@ -24438,6 +24392,29 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3224851_8718964295999-110_02_hdlfgs.webp",
    "description": "70 x 120 cm | coloris divers | 9,46 €/m2",
    "detail": "70 x 120 cm | coloris divers",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "adb2fccb2",
+   "nom": "Briquets",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "0,79 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-09",
+   "au": "2026-12-15",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3224790/briquets/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3224790_8721461174193-110_01_zoil3v.webp",
+   "description": "4 pièces | Diverses couleurs | 0,20 €/pce",
+   "detail": "4 pièces | Diverses couleurs",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -25588,6 +25565,29 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3210353_5404038665944-111_01_tag9vy.webp",
    "description": "56 g | 21,13 €/kg",
    "detail": "56 g",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "a0b0d132f",
+   "nom": "M&M's Cacahuètes Noël",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "2,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "epicerie",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-09",
+   "au": "2026-12-15",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3210163/m-m-s-cacahuetes-noel/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3210163_5900951316425-111_01_aailcb.webp",
+   "description": "250 g | 11,96 €/kg",
+   "detail": "250 g",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -27998,7 +27998,7 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-12-10T09:18",
+   "maj": "2026-12-11T04:30",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
   "alertes": [],
@@ -28011,6 +28011,14 @@
     "url": "https://www.le-houlme.fr/actualite/29377/5930-les-bons-de-noel.htm",
     "texte": "La distribution des bons de Noël le vendredi 18 décembre 2026 Pensez-y...",
     "image": "https://www.le-houlme.fr/uploads/Actualite/aa/IMF_50/GAB_HOULME/29377_601_BON-NOEL-2.jpg"
+   },
+   {
+    "titre": "Conseil Municipal",
+    "date": "2026-12-10",
+    "resume": "",
+    "texte": "",
+    "source": "PanneauPocket",
+    "url": "https://app.panneaupocket.com/ville/1188581073-le-houlme-76770?panneau=1180975528"
    },
    {
     "titre": "Expérimentation de l'accueil ados les mercredis",
