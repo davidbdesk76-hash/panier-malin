@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-13T20:06",
+ "genere_le": "2026-12-14T09:35",
  "promos_maj_le": "2026-12-12T20:40",
  "magasins": [
   {
@@ -17030,25 +17030,25 @@
    "enseigne": "Action"
   },
   {
-   "id": "a6c90aaa2",
-   "nom": "Tablette de chocolat billet de banque",
+   "id": "adb2fccb2",
+   "nom": "Briquets",
    "remise": "Affaire de la semaine",
    "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
    "remise_pct": null,
    "prix": "0,79 €",
    "v": 2,
    "prix_avant": "",
-   "categorie": "sucre",
+   "categorie": "maison",
    "magasins": [
     "action"
    ],
    "du": "2026-12-09",
    "au": "2026-12-15",
    "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/2578676/tablette-de-chocolat-billet-de-banque/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2578676_8720874513698-111_01_ae70qd.webp",
-   "description": "100 g | 7,90 €/kg",
-   "detail": "100 g",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3224790/briquets/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3224790_8721461174193-110_01_zoil3v.webp",
+   "description": "4 pièces | Diverses couleurs | 0,20 €/pce",
+   "detail": "4 pièces | Diverses couleurs",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -18015,29 +18015,6 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3224851_8718964295999-110_02_hdlfgs.webp",
    "description": "70 x 120 cm | coloris divers | 9,46 €/m2",
    "detail": "70 x 120 cm | coloris divers",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "adb2fccb2",
-   "nom": "Briquets",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "0,79 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-09",
-   "au": "2026-12-15",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3224790/briquets/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3224790_8721461174193-110_01_zoil3v.webp",
-   "description": "4 pièces | Diverses couleurs | 0,20 €/pce",
-   "detail": "4 pièces | Diverses couleurs",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -20526,6 +20503,29 @@
    "enseigne": "Action"
   },
   {
+   "id": "a6c90aaa2",
+   "nom": "Tablette de chocolat billet de banque",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "0,79 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "sucre",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-09",
+   "au": "2026-12-15",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/2578676/tablette-de-chocolat-billet-de-banque/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2578676_8720874513698-111_01_ae70qd.webp",
+   "description": "100 g | 7,90 €/kg",
+   "detail": "100 g",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
    "id": "a5eb1cac2",
    "nom": "Reese's Peanut Butter Cups",
    "remise": "Affaire de la semaine",
@@ -21680,7 +21680,7 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-12-13T20:06",
+   "maj": "2026-12-14T09:35",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
   "alertes": [],
