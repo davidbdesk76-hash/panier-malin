@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-16T05:45",
+ "genere_le": "2026-12-16T18:57",
  "promos_maj_le": "2026-12-15T08:40",
  "magasins": [
   {
@@ -29820,29 +29820,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "abc39cdcd",
-   "nom": "Rennes Maltesers",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "2,49 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-16",
-   "au": "2026-12-22",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3229433/rennes-maltesers/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3229433_5000159550833-111_01_uyvo3c.webp",
-   "description": "Lot de 5 | 145 g | 17,17 €/kg",
-   "detail": "Lot de 5 | 145 g",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "aa2641eca",
    "nom": "Spray fixateur de maquillage Maybelline Lasting Fix",
    "remise": "Affaire de la semaine",
@@ -30687,7 +30664,7 @@
    "au": "2026-12-22",
    "catalogue": "Les affaires du moment",
    "catalogue_url": "https://www.action.com/fr-fr/p/3225103/plaid-amara/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225103_8720367971790-110_01_yicy55.webp",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225103_8720367973190-110_01_bp3e8s.webp",
    "description": "140 x 180 cm | divers modèles | 1,94 €/m2",
    "detail": "140 x 180 cm | divers modèles",
    "rayon_leclerc": "",
@@ -34164,7 +34141,7 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-12-16T05:45",
+   "maj": "2026-12-16T18:57",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
   "alertes": [],
@@ -34194,8 +34171,8 @@
   }
  },
  "avertissements": [
-  "Open Prices injoignable (429 Client Error: Too Many Requests for url: https://prices.openfoodfacts.org/api/v1/prices?category_tag=en%3Acrushed-tomatoes&currency=EUR&date__gte=2025-06-16&order_by=-date&size=100) : prix estimés utilisés",
-  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x72c998deb7a0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
-  "Agenda le-houlme.fr inaccessible : ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  "Open Prices injoignable (429 Client Error: Too Many Requests for url: https://prices.openfoodfacts.org/api/v1/prices?category_tag=en%3Acoconut-milks&currency=EUR&date__gte=2025-06-16&order_by=-date&size=100) : prix estimés utilisés",
+  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x70fabf9bfd10>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
+  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x70fabf905970>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
  ]
 }
