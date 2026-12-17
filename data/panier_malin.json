@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-17T01:56",
+ "genere_le": "2026-12-17T11:58",
  "promos_maj_le": "2026-12-15T08:40",
  "magasins": [
   {
@@ -24565,29 +24565,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "a7f5bce0b",
-   "nom": "Chaussettes de sport Kappa",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "2,49 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-16",
-   "au": "2026-12-22",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3225522/chaussettes-de-sport-kappa/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225522_8051682288103-110_01_evh2nc.webp",
-   "description": "Pointures 39-46 | 2 paires | Diverses couleurs | 1,25 €/pce",
-   "detail": "Pointures 39-46 | 2 paires | Diverses couleurs",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "a076ab84b",
    "nom": "Couteaux Sola Tivoli",
    "remise": "Affaire de la semaine",
@@ -25343,6 +25320,29 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3002988_8718964298464-110_01_oxzrvp.webp",
    "description": "Dès 3 ans | 6,95 €/pce",
    "detail": "Dès 3 ans",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "a629d9f11",
+   "nom": "Rideau lumineux",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "5,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-16",
+   "au": "2026-12-22",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3001492/rideau-lumineux/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3001492_8718964158096-111_01_dlysmx.webp",
+   "description": "130 LED | 200 x 73 cm | Divers modèles | 5,95 €/pce",
+   "detail": "130 LED | 200 x 73 cm | Divers modèles",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -28613,29 +28613,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "a629d9f11",
-   "nom": "Rideau lumineux",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "5,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-16",
-   "au": "2026-12-22",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3001492/rideau-lumineux/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3001492_8718964158096-111_01_dlysmx.webp",
-   "description": "130 LED | 200 x 73 cm | Divers modèles | 5,95 €/pce",
-   "detail": "130 LED | 200 x 73 cm | Divers modèles",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "ab7a00422",
    "nom": "Coffret cadeau soin de la barbe",
    "remise": "Affaire de la semaine",
@@ -29818,7 +29795,7 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-12-17T01:56",
+   "maj": "2026-12-17T11:58",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
   "alertes": [],
@@ -29848,8 +29825,8 @@
   }
  },
  "avertissements": [
-  "Open Prices injoignable (429 Client Error: Too Many Requests for url: https://prices.openfoodfacts.org/api/v1/prices?category_tag=en%3Aturkey-cutlets&currency=EUR&date__gte=2025-06-17&order_by=-date&size=100) : prix estimés utilisés",
-  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7ad3547636b0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
-  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7ad354762ab0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
+  "Open Prices injoignable (429 Client Error: Too Many Requests for url: https://prices.openfoodfacts.org/api/v1/prices?product__categories_tags__contains=en%3Acoconut-milks&currency=EUR&date__gte=2025-06-17&order_by=-date&size=100) : prix estimés utilisés",
+  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7b7534a00170>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
+  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7b7534a003e0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
  ]
 }
