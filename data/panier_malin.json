@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-17T23:49",
+ "genere_le": "2026-12-18T11:34",
  "promos_maj_le": "2026-12-15T08:40",
  "magasins": [
   {
@@ -25163,25 +25163,25 @@
    "enseigne": "Action"
   },
   {
-   "id": "a13756367",
-   "nom": "Dentifrice Oral-B 3D White Fresh Glow",
+   "id": "adf9f8bcb",
+   "nom": "Maison de poupée Mini Matters",
    "remise": "Affaire de la semaine",
    "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
    "remise_pct": null,
-   "prix": "2,59 €",
+   "prix": "14,95 €",
    "v": 2,
    "prix_avant": "",
-   "categorie": "hygiene_maison",
+   "categorie": "maison",
    "magasins": [
     "action"
    ],
    "du": "2026-12-16",
    "au": "2026-12-22",
    "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3224267/dentifrice-oral-b-3d-white-fresh-glow/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3224267_8006530317061-110_01_gyuw8p.webp",
-   "description": "75 ml | 34,53 €/l",
-   "detail": "75 ml",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3224789/maison-de-poupee-mini-matters/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3224789_8718964292967-110_01_vyv6u7.webp",
+   "description": "22 pièces | 14,95 €/pce",
+   "detail": "22 pièces",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -25301,29 +25301,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "a78cd4a85",
-   "nom": "Micro-ondes jouet",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "6,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-16",
-   "au": "2026-12-22",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3002988/micro-ondes-jouet/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3002988_8718964298464-110_01_oxzrvp.webp",
-   "description": "Dès 3 ans | 6,95 €/pce",
-   "detail": "Dès 3 ans",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "a629d9f11",
    "nom": "Rideau lumineux",
    "remise": "Affaire de la semaine",
@@ -25347,29 +25324,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "ac8616331",
-   "nom": "Biscuits dans boîte de Noël",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "2,49 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-16",
-   "au": "2026-12-22",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/2580197/biscuits-dans-boite-de-noel/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2580197_8713305823503-111_01_zan9xb.webp",
-   "description": "340 g | Divers modèles | 7,32 €/kg",
-   "detail": "340 g | Divers modèles",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "a6418e318",
    "nom": "Papier cadeau de Noël",
    "remise": "Affaire de la semaine",
@@ -25389,29 +25343,6 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2548472_8710675274805-111_01_mnh8gu.webp",
    "description": "70 x 300 cm | Diverses variantes | 0,30 €/m",
    "detail": "70 x 300 cm | Diverses variantes",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "a3e6b01d4",
-   "nom": "Guirlande de Noël blanc chaud",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "4,99 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-16",
-   "au": "2026-12-22",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/2536376/guirlande-de-noel-blanc-chaud/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2536376_8721037713962-111_01_ky9rac.webp",
-   "description": "240 LED | 20 m | 1,66 €/m",
-   "detail": "240 LED | 20 m",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -26428,29 +26359,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "adf9f8bcb",
-   "nom": "Maison de poupée Mini Matters",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "14,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-16",
-   "au": "2026-12-22",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3224789/maison-de-poupee-mini-matters/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3224789_8718964292967-110_01_vyv6u7.webp",
-   "description": "22 pièces | 14,95 €/pce",
-   "detail": "22 pièces",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "a15eb9c86",
    "nom": "Cuisine pour enfant Mini Matters",
    "remise": "Affaire de la semaine",
@@ -26562,6 +26470,29 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3224354_8713619448058-111_01_sdmli6.webp",
    "description": "10 LED | 3 m | 1,14 €/m",
    "detail": "10 LED | 3 m",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "a13756367",
+   "nom": "Dentifrice Oral-B 3D White Fresh Glow",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "2,59 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "hygiene_maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-16",
+   "au": "2026-12-22",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3224267/dentifrice-oral-b-3d-white-fresh-glow/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3224267_8006530317061-110_01_gyuw8p.webp",
+   "description": "75 ml | 34,53 €/l",
+   "detail": "75 ml",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -28498,6 +28429,29 @@
    "enseigne": "Action"
   },
   {
+   "id": "a78cd4a85",
+   "nom": "Micro-ondes jouet",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "6,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-16",
+   "au": "2026-12-22",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3002988/micro-ondes-jouet/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3002988_8718964298464-110_01_oxzrvp.webp",
+   "description": "Dès 3 ans | 6,95 €/pce",
+   "detail": "Dès 3 ans",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
    "id": "a3dd402e5",
    "nom": "Nougat",
    "remise": "Affaire de la semaine",
@@ -28609,6 +28563,29 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3001510_8721461157424-111_01_esaqsc.webp",
    "description": "360 ampoules LED | 12 mètres | 1,39 €/m",
    "detail": "360 ampoules LED | 12 mètres",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "ac8616331",
+   "nom": "Biscuits dans boîte de Noël",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "2,49 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-16",
+   "au": "2026-12-22",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/2580197/biscuits-dans-boite-de-noel/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2580197_8713305823503-111_01_zan9xb.webp",
+   "description": "340 g | Divers modèles | 7,32 €/kg",
+   "detail": "340 g | Divers modèles",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -29046,6 +29023,29 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2537874_8717677071654-111_01_itsn0r.webp",
    "description": "100 g | 6,90 €/kg",
    "detail": "100 g",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "a3e6b01d4",
+   "nom": "Guirlande de Noël blanc chaud",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "4,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-16",
+   "au": "2026-12-22",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/2536376/guirlande-de-noel-blanc-chaud/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2536376_8721037713962-111_01_ky9rac.webp",
+   "description": "240 LED | 20 m | 1,66 €/m",
+   "detail": "240 LED | 20 m",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -29795,7 +29795,7 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-12-17T23:49",
+   "maj": "2026-12-18T11:34",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
   "alertes": [],
@@ -29806,15 +29806,7 @@
     "resume": "",
     "texte": "",
     "source": "PanneauPocket",
-    "url": "https://app.panneaupocket.com/ville/1188581073-le-houlme-76770?panneau=351189321"
-   },
-   {
-    "titre": "ORDRE DU JOUR",
-    "date": "2026-12-14",
-    "resume": "Conseil Municipal AFFAIRES GENERALES N°2026-7-01 - Demande de soumission au régime forestier de la forêt communale. N°2026-7-02 - Adhésion à l'Union Régionale des Collectivités…",
-    "texte": "Conseil Municipal AFFAIRES GENERALES N°2026-7-01 - Demande de soumission au régime forestier de la forêt communale. N°2026-7-02 - Adhésion à l'Union Régionale des Collectivités Forestières de Normandie (URCOFOR). N°2026-7-03 - Avenant N°1 à la convention de mise en commun des agents de la police municipale des communes de Notre-Dame-de-Bondeville et du Houlme ainsi que de leurs équipements - Autorisation de signature. N°2026-7-04 - Accueil scolaire intercommunal - Participation aux charges de scolarité -Renouvellement de la convention pour la période 2026/2032 - Autorisation de signature. N°2026-7-05 - 3F Normandie - Avenant N°1 à la convention définissant les règles applicables aux réservations de logements sociaux relevant du contingent réservé par la commune du Houlme - Autorisation de signature. N°2026-7-06 - Adhésion de principe de la commune du Houlme à la Société Publique Locale Agence Locale de la Transition Énergétique Rouen Normandie (ALTERN) — Prise de participation au capital social. N°2026-7-07 - Rapport annuel sur la collecte et le traitement des déchets 2025 de la Métropole Rouen Normandie - Prise d'acte de sa présentation en séance. ENFANCE - JEUNESSE N°2026-7 - 08 - Tarification pour l’accueil des enfants de la tranche des 11-14 ans à la maison des jeunes. N°2026-7-09 - Création d'un Relais Petite Enfance intercommunal avec les communes de Notre-Dame-de-Bondeville et Houppeville - Approbation de la convention de partenariat - Autorisation de signature. FINANCES - MARCHES PUBLICS N°2026-7-10 - Garantie d’emprunt accordée à LOGIREP Immobilière à hauteur de 70 % pour l’acquisition en VEFA de 23 logements sociaux au 80, rue du Général de Gaulle au Houlme N°2026-7-11 - Demande de financement au titre du FAA Fonctionnement de la Métropole Rouen Normandie . N°2026-7-12 - Projet d’aménagement du parc municipal - Actualisation de l’AP N°2024-AP1 - Amélioration du cadre de vie. N°2026-7-13 - Décision modificative N°2 au BP 2026. N°2026-7-14 - Autorisation don",
-    "source": "PanneauPocket",
-    "url": "https://app.panneaupocket.com/ville/1188581073-le-houlme-76770?panneau=779155783"
+    "url": "https://app.panneaupocket.com/ville/1188581073-le-houlme-76770?panneau=1180975528"
    }
   ],
   "agenda": [],
@@ -29825,9 +29817,8 @@
   }
  },
  "avertissements": [
-  "Catalogues Leclerc illisibles : 403 Client Error: Forbidden for url: https://www.e.leclerc/mag/e-leclerc-le-houlme",
-  "Open Prices injoignable (429 Client Error: Too Many Requests for url: https://prices.openfoodfacts.org/api/v1/prices?category_tag=en%3Aminced-beef&currency=EUR&date__gte=2025-06-17&order_by=-date&size=100) : prix estimés utilisés",
-  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f99a9b01c70>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
-  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f99a9b01f70>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
+  "Open Prices injoignable (429 Client Error: Too Many Requests for url: https://prices.openfoodfacts.org/api/v1/prices?product__categories_tags__contains=en%3Aleeks&currency=EUR&date__gte=2025-06-18&order_by=-date&size=100) : prix estimés utilisés",
+  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7fe4dcf8b860>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
+  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7fe4dcf8bd40>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
  ]
 }
