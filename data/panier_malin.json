@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-19T11:03",
+ "genere_le": "2026-12-19T16:28",
  "promos_maj_le": "2026-12-19T11:03",
  "magasins": [
   {
@@ -23120,7 +23120,7 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-12-19T11:03",
+   "maj": "2026-12-19T16:28",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
   "alertes": [],
@@ -23133,9 +23133,8 @@
   }
  },
  "avertissements": [
-  "Open Prices injoignable (429 Client Error: Too Many Requests for url: https://prices.openfoodfacts.org/api/v1/prices?product__categories_tags__contains=en%3Acrushed-tomatoes&currency=EUR&date__gte=2025-06-19&order_by=-date&size=100) : prix estimés utilisés",
-  "Open Prices injoignable (429 Client Error: Too Many Requests for url: https://prices.openfoodfacts.org/api/v1/prices?category_tag=en%3Asemolinas&currency=EUR&date__gte=2025-06-19&order_by=-date&size=100) : prix estimés utilisés",
-  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7ffaa74c9af0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
-  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7ffaa74c9d90>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
+  "Open Prices injoignable (HTTPSConnectionPool(host='prices.openfoodfacts.org', port=443): Read timed out. (read timeout=30)) : prix estimés utilisés",
+  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f0023e05ee0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
+  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f0023e06180>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
  ]
 }
