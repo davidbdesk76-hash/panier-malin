@@ -1,43 +1,43 @@
 {
  "version": 2,
- "date": "2026-12-07",
+ "date": "2026-12-20",
  "prix": {
   "Pâtes": {
-   "kg": 2.76
+   "kg": 2.92
   },
   "Spaghetti": {
-   "kg": 1.43
+   "kg": 1.48
   },
   "Tagliatelles": {
    "kg": 3.71
   },
   "Crozets ou pâtes": {
-   "kg": 2.76
+   "kg": 2.92
   },
   "Feuilles de lasagne": {
    "kg": 2.58
   },
   "Riz": {
-   "kg": 3.26
+   "kg": 4.42
   },
   "Riz rond": {
-   "kg": 3.26
+   "kg": 4.42
   },
   "Farine": {
-   "kg": 1.14
+   "kg": 1.48
   },
   "Sucre": {
-   "kg": 0.98
+   "kg": 1.0
   },
   "Lait": {
    "l": 1.25
   },
   "Crème": {
-   "kg": 4.86,
+   "kg": 4.89,
    "l": 6.8
   },
   "Beurre": {
-   "kg": 9.56
+   "kg": 11.92
   },
   "Emmental râpé": {
    "kg": 8.15
@@ -49,7 +49,7 @@
    "kg": 5.92
   },
   "Fromage à raclette": {
-   "kg": 12.31
+   "kg": 12.83
   },
   "Fromage frais": {
    "kg": 13.76
@@ -58,19 +58,21 @@
    "kg": 9.18
   },
   "Filets de poulet": {
-   "kg": 13.26
+   "kg": 12.8
   },
   "Escalopes de dinde": {
    "kg": 21.13
   },
   "Coulis de tomate": {
-   "kg": 3.34
+   "kg": 3.89,
+   "l": 5.2
   },
   "Sauce tomate": {
-   "kg": 3.34
+   "kg": 3.89,
+   "l": 5.2
   },
   "Lentilles": {
-   "kg": 3.23
+   "kg": 3.98
   },
   "Pois chiches": {
    "kg": 4.24
@@ -82,7 +84,7 @@
    "kg": 8.5
   },
   "Olives": {
-   "kg": 14.7
+   "kg": 14.6
   },
   "Pommes de terre": {
    "kg": 2.75,
@@ -122,12 +124,12 @@
    "piece": 0.6
   },
   "Pommes": {
-   "kg": 2.94,
-   "piece": 0.44
+   "kg": 2.98,
+   "piece": 0.45
   },
   "Poires": {
-   "kg": 3.79,
-   "piece": 0.57
+   "kg": 3.87,
+   "piece": 0.58
   },
   "Bananes": {
    "kg": 1.99,
@@ -158,10 +160,10 @@
    "piece": 0.19
   },
   "Potiron ou butternut": {
-   "kg": 2.55
+   "kg": 2.37
   },
   "Fruits (cerises, poires, pommes)": {
-   "kg": 2.94
+   "kg": 2.98
   },
   "Brocoli": {
    "kg": 6.99,
