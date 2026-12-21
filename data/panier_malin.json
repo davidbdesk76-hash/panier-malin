@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-20T21:06",
+ "genere_le": "2026-12-21T12:51",
  "promos_maj_le": "2026-12-19T11:03",
  "magasins": [
   {
@@ -22744,6 +22744,29 @@
    "enseigne": "Action"
   },
   {
+   "id": "a55c276ff",
+   "nom": "Gaufrettes pour chien Mr. Goodlad Poulet",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "2,29 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "animaux",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-16",
+   "au": "2026-12-22",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3227514/gaufrettes-pour-chien-mr-goodlad-poulet/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3227514_8716793911325-111_01_cbue4v.webp",
+   "description": "200 g | 11,45 €/kg",
+   "detail": "200 g",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
    "id": "a5c05429d",
    "nom": "Eau de toilette Harry Potter",
    "remise": "Affaire de la semaine",
@@ -27230,7 +27253,7 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-12-20T21:06",
+   "maj": "2026-12-21T12:51",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
   "alertes": [
@@ -27250,7 +27273,7 @@
   }
  },
  "avertissements": [
-  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7fb71ee767e0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
-  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7fb71ee76ae0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
+  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7fa8b5155fa0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
+  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7fa8b51562a0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
  ]
 }
