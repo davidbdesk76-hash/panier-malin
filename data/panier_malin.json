@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-23T12:29",
+ "genere_le": "2026-12-23T20:36",
  "promos_maj_le": "2026-12-22T12:38",
  "magasins": [
   {
@@ -22951,6 +22951,29 @@
    "enseigne": "Action"
   },
   {
+   "id": "a77b06fdd",
+   "nom": "Bonbon pelable XL Cokoc",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "1,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "sucre",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-23",
+   "au": "2026-12-29",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3228577/bonbon-pelable-xl-cokoc/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3228577_6972007906002-111_01_lxldpa.webp",
+   "description": "150 g | Divers modèles | 13,00 €/kg",
+   "detail": "150 g | Divers modèles",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
    "id": "ab935340f",
    "nom": "Biscuits à la cannelle Henry Lambertz",
    "remise": "Affaire de la semaine",
@@ -25113,6 +25136,29 @@
    "enseigne": "Action"
   },
   {
+   "id": "ad1bde474",
+   "nom": "Tuc Classic",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "0,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-23",
+   "au": "2026-12-29",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/2573999/tuc-classic/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/30856897.webp",
+   "description": "Pack de 3 | 195 grammes | 5,08 €/kg",
+   "detail": "Pack de 3 | 195 grammes",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
    "id": "a63b61194",
    "nom": "Serviettes en papier Nouvel An",
    "remise": "Affaire de la semaine",
@@ -25293,6 +25339,29 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/26816685.webp",
    "description": "10 pièces | 11,57 €/kg",
    "detail": "10 pièces",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "a4af4c1cb",
+   "nom": "Tuc Paprika",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "0,65 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-23",
+   "au": "2026-12-29",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/2553442/tuc-paprika/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/39199391.webp",
+   "description": "100 grammes | 6,50 €/kg",
+   "detail": "100 grammes",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -26257,7 +26326,7 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-12-23T12:29",
+   "maj": "2026-12-23T20:36",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
   "alertes": [
@@ -26277,7 +26346,7 @@
   }
  },
  "avertissements": [
-  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f3286005fa0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
-  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f3286006270>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
+  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7fc37053c260>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
+  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7fc37053c530>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
  ]
 }
