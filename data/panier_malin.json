@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-22T20:55",
+ "genere_le": "2026-12-23T12:29",
  "promos_maj_le": "2026-12-22T12:38",
  "magasins": [
   {
@@ -22813,6 +22813,52 @@
    "enseigne": "Action"
   },
   {
+   "id": "ac1e62e78",
+   "nom": "Vase",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "4,68 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-23",
+   "au": "2026-12-29",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3226201/vase/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3226201_8712628501976-111_01_jeypkb.webp",
+   "description": "Ø 12 x 23 cm | Diverses couleurs | 4,68 €/pce",
+   "detail": "Ø 12 x 23 cm | Diverses couleurs",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "af43b6a34",
+   "nom": "Huile essentielle",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "0,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "epicerie",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-23",
+   "au": "2026-12-29",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/2580032/huile-essentielle/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2580032_8712628500122-110_01_wdpczg.webp",
+   "description": "15 ml | Divers modèles | 66,00 €/l",
+   "detail": "15 ml | Divers modèles",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
    "id": "af953cfae",
    "nom": "Nettoie-tout Mr. Proper Arctic Sky",
    "remise": "Affaire de la semaine",
@@ -23085,29 +23131,6 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3226414_8719238074326-111_01_sulsfz.webp",
    "description": "600 ml | Divers modèles | 2,92 €/l",
    "detail": "600 ml | Divers modèles",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "ac1e62e78",
-   "nom": "Vase",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "4,68 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-23",
-   "au": "2026-12-29",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3226201/vase/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3226201_8712628501976-111_01_jeypkb.webp",
-   "description": "Ø 12 x 23 cm | Diverses couleurs | 4,68 €/pce",
-   "detail": "Ø 12 x 23 cm | Diverses couleurs",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -24952,29 +24975,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "af43b6a34",
-   "nom": "Huile essentielle",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "0,99 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-23",
-   "au": "2026-12-29",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/2580032/huile-essentielle/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2580032_8712628500122-110_01_wdpczg.webp",
-   "description": "15 ml | Divers modèles | 66,00 €/l",
-   "detail": "15 ml | Divers modèles",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "aa1d8ac7c",
    "nom": "Chiffon anti-buée Valma",
    "remise": "Affaire de la semaine",
@@ -26257,7 +26257,7 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-12-22T20:55",
+   "maj": "2026-12-23T12:29",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
   "alertes": [
@@ -26277,7 +26277,7 @@
   }
  },
  "avertissements": [
-  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f388475b410>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
-  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f38835fe120>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
+  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f3286005fa0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
+  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f3286006270>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
  ]
 }
