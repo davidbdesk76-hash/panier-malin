@@ -1,7 +1,7 @@
 {
  "version": 1,
- "genere_le": "2026-12-23T20:36",
- "promos_maj_le": "2026-12-22T12:38",
+ "genere_le": "2026-12-24T12:29",
+ "promos_maj_le": "2026-12-24T12:29",
  "magasins": [
   {
    "id": "houlme",
@@ -56,16 +56,6 @@
    ],
    "du": "2026-12-22",
    "au": "2027-01-02"
-  },
-  {
-   "numero": "26G603W/1376",
-   "titre": "calendrier de l avent 2026 e-catalogue",
-   "url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G603W/1376",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-24"
   }
  ],
  "promos": [
@@ -8428,8 +8418,8 @@
    "rayon_leclerc": "Cave de Noël"
   },
   {
-   "id": "p3fff9727",
-   "nom": "AOC ALSACE RIESLING VIN BLANC SEC RÉSERVE PARTICULIÈRE — HENRI EHRHART",
+   "id": "p166aa617",
+   "nom": "AOC ALSACE RIESLING VIN BLANC SEC RÉSERVE PARTICULIÈRE — HORSTADEN",
    "remise": "-25 %",
    "remise_detail": "4,39 € au lieu de 5,85 € (-25 %).",
    "remise_pct": 25,
@@ -22836,6 +22826,75 @@
    "enseigne": "Action"
   },
   {
+   "id": "a656e20dc",
+   "nom": "Ruban LED Smart",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "8,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-23",
+   "au": "2026-12-29",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3225770/ruban-led-smart/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225770_8712879170327-111_01_cp0uzj.webp",
+   "description": "4 x 50 cm | 8,95 €/pce",
+   "detail": "4 x 50 cm",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "a401264cd",
+   "nom": "Chaussettes thermiques pour enfant",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "2,49 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-23",
+   "au": "2026-12-29",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3225587/chaussettes-thermiques-pour-enfant/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225587_8721282296449-110_01_cqd48h.webp",
+   "description": "3 paires | Oointures 27-38 | Diverses couleurs | 0,83 €/pce",
+   "detail": "3 paires | Oointures 27-38 | Diverses couleurs",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "a8941ba8f",
+   "nom": "Chaussettes",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "2,49 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-23",
+   "au": "2026-12-29",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3217354/chaussettes/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3217354_8718964245680-110_01_qyezdw.webp",
+   "description": "Pointures 35-42 | Divers modèles | 2,49 €/pce",
+   "detail": "Pointures 35-42 | Divers modèles",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
    "id": "af43b6a34",
    "nom": "Huile essentielle",
    "remise": "Affaire de la semaine",
@@ -22855,6 +22914,29 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2580032_8712628500122-110_01_wdpczg.webp",
    "description": "15 ml | Divers modèles | 66,00 €/l",
    "detail": "15 ml | Divers modèles",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "ae1fef29e",
+   "nom": "Chaussettes de randonnée thermiques",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "2,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-23",
+   "au": "2026-12-29",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/2547682/chaussettes-de-randonnee-thermiques/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2547682_8721282302584-110_01_vcg6dj.webp",
+   "description": "Pointures 39-46 | 2 paires | Divers modèles | 1,50 €/pce",
+   "detail": "Pointures 39-46 | 2 paires | Divers modèles",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -23250,29 +23332,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "a656e20dc",
-   "nom": "Ruban LED Smart",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "8,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-23",
-   "au": "2026-12-29",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3225770/ruban-led-smart/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225770_8712879170327-111_01_cp0uzj.webp",
-   "description": "4 x 50 cm | 8,95 €/pce",
-   "detail": "4 x 50 cm",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "aa6cfd7e9",
    "nom": "Lampe d'ambiance connectée",
    "remise": "Affaire de la semaine",
@@ -23384,75 +23443,6 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225597_8721249982774-110_01_pocxmz.webp",
    "description": "Pointures 35-42 | 3 paires | Diverses couleurs | 1,00 €/pce",
    "detail": "Pointures 35-42 | 3 paires | Diverses couleurs",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "a401264cd",
-   "nom": "Chaussettes thermiques pour enfant",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "2,49 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-23",
-   "au": "2026-12-29",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3225587/chaussettes-thermiques-pour-enfant/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225587_8721282296449-110_01_cqd48h.webp",
-   "description": "3 paires | Oointures 27-38 | Diverses couleurs | 0,83 €/pce",
-   "detail": "3 paires | Oointures 27-38 | Diverses couleurs",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "a1cc5870d",
-   "nom": "Accessoires textiles de Noël",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "2,69 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-23",
-   "au": "2026-12-29",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3225507/accessoires-textiles-de-noel/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225507_8053193585474-110_01_hd95ax.webp",
-   "description": "3 pièces | Divers modèles | 0,90 €/pce",
-   "detail": "3 pièces | Divers modèles",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "a9c0bf1d3",
-   "nom": "Sets de table en lurex",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "1,49 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-23",
-   "au": "2026-12-29",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3225475/sets-de-table-en-lurex/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225475_5407010995015-110_01_gxl6si.webp",
-   "description": "2 pièces | 30 x 45 cm | Diverses couleurs | 4,97 €/m2",
-   "detail": "2 pièces | 30 x 45 cm | Diverses couleurs",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -24005,29 +23995,6 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3217382_8718615082169-111_01_u5sqax.webp",
    "description": "Pointures 37 - 41 | Diverses couleurs | 4,95 €/pce",
    "detail": "Pointures 37 - 41 | Diverses couleurs",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "a8941ba8f",
-   "nom": "Chaussettes",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "2,49 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-23",
-   "au": "2026-12-29",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3217354/chaussettes/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3217354_8718964245680-110_01_qyezdw.webp",
-   "description": "Pointures 35-42 | Divers modèles | 2,49 €/pce",
-   "detail": "Pointures 35-42 | Divers modèles",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -25435,29 +25402,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "ae1fef29e",
-   "nom": "Chaussettes de randonnée thermiques",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "2,99 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-23",
-   "au": "2026-12-29",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/2547682/chaussettes-de-randonnee-thermiques/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2547682_8721282302584-110_01_vcg6dj.webp",
-   "description": "Pointures 39-46 | 2 paires | Divers modèles | 1,50 €/pce",
-   "detail": "Pointures 39-46 | 2 paires | Divers modèles",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "ab60ec456",
    "nom": "Collants thermiques 100 deniers",
    "remise": "Affaire de la semaine",
@@ -26326,7 +26270,7 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-12-23T20:36",
+   "maj": "2026-12-24T12:29",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
   "alertes": [
@@ -26346,7 +26290,7 @@
   }
  },
  "avertissements": [
-  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7fc37053c260>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
-  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7fc37053c530>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
+  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7ff58935cd40>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
+  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7ff58935ca40>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
  ]
 }
