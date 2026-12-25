@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-24T20:31",
+ "genere_le": "2026-12-25T12:32",
  "promos_maj_le": "2026-12-24T12:29",
  "magasins": [
   {
@@ -25011,29 +25011,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "a44533c4a",
-   "nom": "Coffret cadeau soin de la barbe",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "3,96 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-23",
-   "au": "2026-12-29",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/2578975/coffret-cadeau-soin-de-la-barbe/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2578975_8721382794869-111_01_svw8i8.webp",
-   "description": "5 pièces | 3,96 €/pce",
-   "detail": "5 pièces",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "ac54c93c5",
    "nom": "Écharpe tissu bouclé",
    "remise": "Affaire de la semaine",
@@ -26270,7 +26247,7 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-12-24T20:31",
+   "maj": "2026-12-25T12:32",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
   "alertes": [
@@ -26290,7 +26267,7 @@
   }
  },
  "avertissements": [
-  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7fb2c7d05010>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
-  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7fb2c7d05280>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
+  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f48f835ff20>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
+  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f48f81901d0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
  ]
 }
