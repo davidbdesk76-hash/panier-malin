@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-27T12:10",
+ "genere_le": "2026-12-27T19:29",
  "promos_maj_le": "2026-12-26T11:59",
  "magasins": [
   {
@@ -21234,7 +21234,7 @@
   },
   {
    "id": "a97d86d4f",
-   "nom": "Figurine Spider-Man Marvel",
+   "nom": "Figurine Marvel",
    "remise": "Affaire de la semaine",
    "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
    "remise_pct": null,
@@ -21248,10 +21248,10 @@
    "du": "2026-12-23",
    "au": "2026-12-29",
    "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3015210/figurine-spider-man-marvel/",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3015210/figurine-marvel/",
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3015210_5010993780655-110_01_gdjmzc.webp",
-   "description": "25,4 cm | 9,95 €/pce",
-   "detail": "25,4 cm",
+   "description": "Divers modèles | 9,95 €/pce",
+   "detail": "Divers modèles",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -22808,7 +22808,7 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-12-27T12:10",
+   "maj": "2026-12-27T19:29",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
   "alertes": [
@@ -22828,7 +22828,8 @@
   }
  },
  "avertissements": [
-  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f12a0a99640>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
-  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f12a0a99940>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
+  "Catalogues Leclerc illisibles : 403 Client Error: Forbidden for url: https://www.e.leclerc/mag/e-leclerc-le-houlme",
+  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f1c7f110680>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
+  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f1c7f110980>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
  ]
 }
