@@ -1,7 +1,7 @@
 {
  "version": 1,
- "genere_le": "2026-12-28T14:09",
- "promos_maj_le": "2026-12-26T11:59",
+ "genere_le": "2026-12-29T00:23",
+ "promos_maj_le": "2026-12-29T00:23",
  "magasins": [
   {
    "id": "houlme",
@@ -46,6 +46,26 @@
    ],
    "du": "2026-12-22",
    "au": "2027-01-02"
+  },
+  {
+   "numero": "26G211G/1376",
+   "titre": "Épiphanie et fromages",
+   "url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09"
+  },
+  {
+   "numero": "27G001P/1376",
+   "titre": "MAGAZINE HIVER",
+   "url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/27G001P/1376",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-23"
   }
  ],
  "promos": [
@@ -239,6 +259,27 @@
    "rayon_leclerc": ""
   },
   {
+   "id": "pc27e3dad",
+   "nom": "6 steaks hachés 15% Mat. Gr. pur bœuf — CHARAL",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "10,37 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "viande_poisson",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/db41ab897c29c94d79010e876140feab",
+   "description": "600 g.Le kg : 17,28 €.\nMême promotion disponible sur d'autres variétés signalées en magasin.",
+   "rayon_leclerc": "Panier Frais"
+  },
+  {
    "id": "p180e033c",
    "nom": "6 verrines Avocat et Cocktail de Crevettes Surimi et Ananas. — MIX BUFFET",
    "remise": "",
@@ -258,6 +299,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/57dad34190ec4c31596abde459688ce4",
    "description": "270 g.Le kg : 25,56 €.\nEgalement disponible au même prix : 6 Verrines duo de saumons et citron pâtes perles et aneth.",
    "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "p7e60b40b",
+   "nom": "8 CORDONS BLEUS DE POULET FORMAT MAXI — PÈRE DODU",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "5,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "viande_poisson",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/20685b68c60e1469728951bca14e622f",
+   "description": "800 g.\nLe kg : 7,44 €.",
+   "rayon_leclerc": ""
   },
   {
    "id": "p2f1f053a",
@@ -302,6 +364,27 @@
    "rayon_leclerc": "Panier Frais"
   },
   {
+   "id": "pde747c82",
+   "nom": "8 Saucisses de Toulouse façon charcutière — SOCOPA",
+   "remise": "Ticket 1,00 €",
+   "remise_detail": "1,00 € crédités en Ticket E.Leclerc. Le montant est crédité sur votre carte E.Leclerc, à utiliser lors d'un prochain passage en magasin.",
+   "remise_pct": 17,
+   "prix": "5,97 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "viande_poisson",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/842b91049f5446377046dc55ae507b5f",
+   "description": "800 g.Le kg : 7,46 €.\nMême promotion disponible sur d'autres variétés signalées en magasin.",
+   "rayon_leclerc": "Panier Frais"
+  },
+  {
    "id": "pf27bbe30",
    "nom": "Aiguillettes de Poulet sauce aux Épices de Noël et ses Marrons",
    "remise": "",
@@ -321,6 +404,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/e04ca5b44e598dee494a6ac3a61e32a6",
    "description": "250 g.Le kg : 15,60 €.",
    "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "pe8534ecd",
+   "nom": "BACON",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "9,50 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "viande_poisson",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/1ebdccdcf9a9b95e2682a756d24c9d24",
+   "description": "",
+   "rayon_leclerc": ""
   },
   {
    "id": "p9efa89db",
@@ -638,6 +742,27 @@
    "rayon_leclerc": "Trafic"
   },
   {
+   "id": "pebb068b4",
+   "nom": "CONFIT DE MANCHONS DE CANARD LE GOURMAND EXPRESS — MAISON MONTFORT",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "15,49 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "viande_poisson",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/ec63ae39a71d55c30347b2e666775070",
+   "description": "1,35 kg.\nLe kg : 11,47 €.",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "p9e794760",
    "nom": "COQUILLE à la NOIX DE SAINT-JACQUES * & Risotto à la Truffe** noire — MIX BUFFET",
    "remise": "",
@@ -680,6 +805,27 @@
    "rayon_leclerc": ""
   },
   {
+   "id": "p93917f3a",
+   "nom": "CREVETTES CUITES",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "7,89 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "viande_poisson",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/4c478ee4362be43487a1695064c0c22a",
+   "description": "Calibre 25/35.",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "p8a53d2cc",
    "nom": "CROISSANT ROLLS VOLAILLE SAUCE FORESTIÈRE AUX MORILLES",
    "remise": "",
@@ -699,6 +845,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/8ac99cc332a9928959d1766b539c7777",
    "description": "120 g.\nLe kg : 24,92 €.",
    "rayon_leclerc": ""
+  },
+  {
+   "id": "p4befd932",
+   "nom": "Cake chorizo et poivron — QUALITÉ TRAITEUR",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "4,50 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "viande_poisson",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/262dd74e0df18822af2dc723cba774c3",
+   "description": "16 tranches.\n230 g.Le kg : 19,57 €.\nMême promotion disponible sur d'autres variétés signalées en magasin.",
+   "rayon_leclerc": "Panier Frais"
   },
   {
    "id": "pb7b21141",
@@ -1163,6 +1330,90 @@
    "rayon_leclerc": ""
   },
   {
+   "id": "p878e7099",
+   "nom": "JAMBON SEC SUPÉRIEUR",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "1,59 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "viande_poisson",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/c5723f70ce4e1526ea89e8ce096fac11",
+   "description": "4 tranches.\n100 g.\nLe kg : 15,90 €.\nÉgalement disponible au même prix en différentes variétés.",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "pa3dbb589",
+   "nom": "Jambon cuit aux herbes \"MONTORSI\" — NEGRONI",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "10,45 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "viande_poisson",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/d26547eabadb97f4ce5cc58dbc9c11e1",
+   "description": "Egalement disponible au même prix kg : Jambon lusso fumé, Jambon paganini.",
+   "rayon_leclerc": "Panier Frais"
+  },
+  {
+   "id": "p5b52948b",
+   "nom": "Jambon le Supérieur -25% de sel conservation sans nitrite — FLEURY MICHON",
+   "remise": "2e à -68 %",
+   "remise_detail": "Le 2e produit identique à -68 % : 2 pour 4,82 € au lieu de 7,30 € (soit -34 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 34,
+   "prix": "3,65 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "viande_poisson",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/513d8ee83d6a9e999d0102814b70eb46",
+   "description": "6 tranches sans couenne.\n210 g.Le kg : 17,38 €.Par 2 (420 g) : 4,82 € au lieu de 7,30 €.Le kg : 11,48 €.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "pfc7d8df1",
+   "nom": "Lapin entier découpé bleu blanc coeur — LOEUL & PIRIOT",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "10,47 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "viande_poisson",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/804d56cf787f7814cc1e543cb85e2e4b",
+   "description": "Environ 1,25 kg.\nEgalement disponible au même prix kg: Demi Lapin Découpé (environ 700g) ou Lapin Entier Barquette (environ 1,25kg).",
+   "rayon_leclerc": "Panier Frais"
+  },
+  {
    "id": "p19da858d",
    "nom": "Les émiettés Thon chorizo — GASTROMER",
    "remise": "-34 %",
@@ -1202,6 +1453,27 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/51db2c509ea3cbf7dd5aac67c52ad35a",
    "description": "200 g.\nLe kg : 26,50 €.\n*Espèce et origine des noix de Saint-Jacques : Chlamys opercularis (Écosse, Grande Bretagne) ou Zygochlamys patagonica (USA, Uruguay, Argentine) ou Argopecten purpuratus (Pérou) ou Chlamys islandica (Islande).",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "pb51b31cf",
+   "nom": "MOULES DE CORDE MOYENNES",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "5,39 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "viande_poisson",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/4654c660621a60c00ff398a41033afd4",
+   "description": "1,4 kg.\nLe kg : 3,85 €.",
    "rayon_leclerc": ""
   },
   {
@@ -1352,6 +1624,27 @@
    "rayon_leclerc": "Trafic"
   },
   {
+   "id": "p5dc0c2d6",
+   "nom": "Pavé de saumon désarêté*",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "1,88 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "viande_poisson",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/2bcca8338eb60517438e7f8707690252",
+   "description": "Pièce de 110g minimum.",
+   "rayon_leclerc": "Panier Frais"
+  },
+  {
    "id": "pfeffc16c",
    "nom": "Pâté croute de saumon farci — MAISON BOLARD",
    "remise": "",
@@ -1392,6 +1685,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/2f5842bc916f1f85796c0264e3cfc62e",
    "description": "180 g.\nLe kg : 18,28 €.",
    "rayon_leclerc": ""
+  },
+  {
+   "id": "pa426f04e",
+   "nom": "RILLETTES DE SARDINE CITRON — RONDE DES MERS",
+   "remise": "2e à -30 %",
+   "remise_detail": "Le 2e produit identique à -30 % : 2 pour 3,01 € au lieu de 3,54 € (soit -15 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 15,
+   "prix": "1,77 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "viande_poisson",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/c213a374e16c2e0fcdd8769a00aa1f8b",
+   "description": "140 g.Le kg : 12,64 €.Par 2 (280 g) : 3,01 € au lieu de 3,54 €.Le kg : 10,75 €.\nMême promotion disponible sur d'autres variétés signalées en magasins",
+   "rayon_leclerc": "Trafic"
   },
   {
    "id": "p31844e46",
@@ -1520,6 +1834,27 @@
    "rayon_leclerc": "Panier Frais"
   },
   {
+   "id": "p41da50fb",
+   "nom": "SAUCISSON CUIT À L’AIL",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "5,90 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "viande_poisson",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/2075fbf40f60e689b5a5456678b566e4",
+   "description": "Également disponible au même prix kg : Fumé (Origine France).",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "p4c8c0f12",
    "nom": "SAUMON D'ÉCOSSE FUMÉ À LA FICELLE — WILLIAM & JAMES",
    "remise": "",
@@ -1625,6 +1960,27 @@
    "rayon_leclerc": "Trafic"
   },
   {
+   "id": "pcda17f45",
+   "nom": "TAGLIATELLES AU SURIMI",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "5,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "viande_poisson",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/c109f749eb9746f0ad23d2054f5f089f",
+   "description": "",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "p766a4e44",
    "nom": "TARTINABLE THON FROMAGE FRAIS CIBOULETTE — CAP OCÉAN",
    "remise": "",
@@ -1643,6 +1999,48 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/336ec67ab5943a8d95a64329f7427b65",
    "description": "250 g.\nLe kg : 9,40 €.",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p2752bb30",
+   "nom": "TERRINE DE CAMPAGNE À L’ANCIENNE, TERRINE À LA BRETONNE ET CONFIT DE FOIE DE VOLAILLE — JEAN FLOC’H",
+   "remise": "2e à -68 %",
+   "remise_detail": "Le 2e produit identique à -68 % : 2 pour 4,62 € au lieu de 7,00 € (soit -34 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 34,
+   "prix": "3,50 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "viande_poisson",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/6e70f377f1328fb9a0a65302699f3ec2",
+   "description": "3 x 170 g (510 g).\nLe kg : 6,86 €.\nPar 2 (1,02 kg) : 4,62 € au lieu de 7 €.\nLe kg : 4,53 €.",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p940c758c",
+   "nom": "THON À LA CATALANE — MOUETTES D’ARVOR",
+   "remise": "2e à -60 %",
+   "remise_detail": "Le 2e produit identique à -60 % : 2 pour 6,99 € au lieu de 9,98 € (soit -30 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 30,
+   "prix": "4,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "viande_poisson",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/9999eeddc6b3b5b58f6c39c660013b9f",
+   "description": "2 x 190 g (380 g).\nLe kg : 13,13 €.\nPar 2 (760 g) : 6,98 € au lieu de 9,98 €.\nLe kg : 9,18 €.",
    "rayon_leclerc": ""
   },
   {
@@ -1814,6 +2212,27 @@
    "rayon_leclerc": "Trafic"
   },
   {
+   "id": "p1ec38b02",
+   "nom": "VIANDE BOVINE : FAUX FILET*** A GRILLER",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "14,27 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "viande_poisson",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/f94d686ecff12113548ce43d85278099",
+   "description": "Caissette de 4 pièces minimum.",
+   "rayon_leclerc": "Panier Frais"
+  },
+  {
    "id": "p39bced7f",
    "nom": "VIANDE BOVINE : PALERON*** A MIJOTER",
    "remise": "",
@@ -1853,6 +2272,48 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/a7265bbbda9f892cab1ba6ada6858b07",
    "description": "Caissette de 4 pièces minimum",
+   "rayon_leclerc": "Panier Frais"
+  },
+  {
+   "id": "pe3212bdb",
+   "nom": "VIANDE BOVINE : PIECE A FONDUE",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "13,47 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "viande_poisson",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/e91db405f5b58b061e34350dfb699f4a",
+   "description": "Caissette d'un kilo minimum.",
+   "rayon_leclerc": "Panier Frais"
+  },
+  {
+   "id": "p12978539",
+   "nom": "VIANDE BOVINE : ROTI**",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "12,67 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "viande_poisson",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/b08c82ac798af5bde45f9698130b8b54",
+   "description": "Caissette d'un kilo minimum.",
    "rayon_leclerc": "Panier Frais"
   },
   {
@@ -1940,6 +2401,27 @@
    "rayon_leclerc": "Trafic"
   },
   {
+   "id": "pd4616bb4",
+   "nom": "2 GALETTES INDIVIDUELLES POMME",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "1,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "fruits_legumes",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/630cdd70a1072e221a9573055e3f72c0",
+   "description": "190 g.\nLe kg : 10,47 €.",
+   "rayon_leclerc": "Epiphanie"
+  },
+  {
    "id": "p49519ae3",
    "nom": "4 Verrines Foie Gras & Confit d'oignons — GUYADER",
    "remise": "",
@@ -1980,6 +2462,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/2a09b7e25a8a39486d9e9c269804e6ec",
    "description": "160 g.Le kg : 28,13 €.\nEgalement disponible au même prix : Verrines Volaille rôtie, Châtaignes & Cèpes.\n*Espèces et origines des Saint-Jacques : Amusium pleuronectes, Argopecten purpuratus, Chlamys albidus, Chlamys circularis, Chlamys islandica, Chlamys opercularis, Pecten maximus, Placopecten magellanicus, Zygochlamys Patagonica : Pérou, Mexique, Russie, Grande Bretagne, Ecosse, France, Iles Feroe , Ile de Man, USA, Argentine, Uruguay.",
    "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "pac4b7bdc",
+   "nom": "Avocat",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "1,50 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "fruits_legumes",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/53a34d51a763256deac4cb921457e187",
+   "description": "Variété : Haas\nCatégorie : 1\nCalibre : 203-243 g.\nSoit 0,75 € la pièce du lot indivisible.",
+   "rayon_leclerc": "Panier Frais"
   },
   {
    "id": "p4635fb19",
@@ -2087,6 +2590,27 @@
    "rayon_leclerc": ""
   },
   {
+   "id": "p83450a09",
+   "nom": "COUPELLES POMME PRUNEAUX SANS SUCRES AJOUTÉS — DOUCEUR DU VERGER",
+   "remise": "2e à -40 %",
+   "remise_detail": "Le 2e produit identique à -40 % : 2 pour 2,22 € au lieu de 2,78 € (soit -20 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 20,
+   "prix": "1,39 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "fruits_legumes",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/94e98ed4d520ce5cb1a22b122af3eba8",
+   "description": "400 g.Le kg : 3,48 €.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
    "id": "p77bf3e53",
    "nom": "Cassolette de Saint-Jacques* et crémeux de poireaux — BIGARD",
    "remise": "",
@@ -2108,6 +2632,27 @@
    "rayon_leclerc": "Trafic"
   },
   {
+   "id": "paba54af8",
+   "nom": "Clémentine Pitufo",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "3,49 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "fruits_legumes",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/db6ac4271cfa1bad1a5b037db9f01672",
+   "description": "Catégorie : 1.\nCalibre : 3/4\nTraitement post-récolte.\nLe kg : 1,52 €.",
+   "rayon_leclerc": "Panier Frais"
+  },
+  {
    "id": "pc2bd57cc",
    "nom": "Cocktail de champignons — SANS MARQUE SP",
    "remise": "",
@@ -2127,6 +2672,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/0ceeaad317da1fb5ea64499cd46e4631",
    "description": "110 g.Le kg : 22,73 €.",
    "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "p97f10b43",
+   "nom": "Couronne des rois briochée aux fruits confits — SANS MARQUE SP",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "4,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "fruits_legumes",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/c68bb87343bc16b5de999955f951a5cf",
+   "description": "A partir de 380 g.\nLe kg : à partir de 13,03 €.\nEgalement disponible : à la fleur d'oranger (à partir de 400 g) (12,38€ le kg).\nSelon approvisionnement en magasin.",
+   "rayon_leclerc": "Epiphanie"
   },
   {
    "id": "p1a70e1f8",
@@ -2276,6 +2842,27 @@
    "rayon_leclerc": ""
   },
   {
+   "id": "p75ae78b7",
+   "nom": "Galette pomme",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "3,90 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "fruits_legumes",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/a4dda2cf4e0ff7f8b060eaca35804885",
+   "description": "6/8 parts.\n440 g. Le kg : 8,86 €.",
+   "rayon_leclerc": "Epiphanie"
+  },
+  {
    "id": "p7ef9a5a2",
    "nom": "Gratin de Pomme de Terre Forestier aux Cèpes",
    "remise": "",
@@ -2295,6 +2882,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/6e930cee30939952c157872f69656d0a",
    "description": "135 g.Le kg : 14,81 €.",
    "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "pd89582f8",
+   "nom": "Kiwi vert",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "1,50 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "fruits_legumes",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/316fa8752bc9f81af797869447d256e2",
+   "description": "Catégorie : 1\nCalibre : 80/85g\nVariété : Hayward.\nSoit 0,30€ la pièce du lot indivisible",
+   "rayon_leclerc": "Panier Frais"
   },
   {
    "id": "pe259ea39",
@@ -2357,6 +2965,27 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/391114f30c1e0dab1656774e63ea4da2",
    "description": "450 g.\nLe kg : 5,53 €\nPar 2 (900 g) : 3,73 € au lieu de 4,98 €\nLe kg : 4,14 €\nEgalement disponible au même prix : Doux. (Origine Portugal)",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p3db3c552",
+   "nom": "OIGNONS JAUNES",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "1,59 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "fruits_legumes",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/925bb1b883382f1a2437759e9c508579",
+   "description": "Catégorie : 1.\nCalibre : 40/60 mm.\nLe kg : 0,53 €.",
    "rayon_leclerc": ""
   },
   {
@@ -2444,6 +3073,27 @@
    "rayon_leclerc": ""
   },
   {
+   "id": "p404d20c5",
+   "nom": "POIRÉ — FOURNIER",
+   "remise": "Ticket -30 %",
+   "remise_detail": "30 % du prix crédités en Ticket E.Leclerc, soit 1,05 € : le produit vous revient à 2,45 €. Le montant est crédité sur votre carte E.Leclerc, à utiliser lors d'un prochain passage en magasin.",
+   "remise_pct": 30,
+   "prix": "3,50 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "fruits_legumes",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/c2a88f6d3d2b2c8a8d4436f6013b6615",
+   "description": "2% vol.\n75 cl.\nLe L : 4,67 €.",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "p208aa7dc",
    "nom": "POMMES DE TERRE RATTE DU TOUQUET — NOS RÉGIONS ONT DU TALENT",
    "remise": "",
@@ -2465,6 +3115,27 @@
    "rayon_leclerc": "Panier Frais"
   },
   {
+   "id": "p64673961",
+   "nom": "PRÉPARATION MOELLEUX SAVEUR CITRON — MAISON JOCK",
+   "remise": "2e à -50 %",
+   "remise_detail": "Le 2e produit identique à -50 % : 2 pour 5,99 € au lieu de 7,98 € (soit -25 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 25,
+   "prix": "3,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "fruits_legumes",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/6eee4113d0ec2299abbbba2beb850dfa",
+   "description": "480 g.\nLe kg : 8,31 €.\nPar 2 (960 g) : 5,98 € au lieu de 7,98 €.\nLe kg : 6,23 €.",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "p9871dfa2",
    "nom": "Préfou à l'ail — PASO",
    "remise": "2e à -68 %",
@@ -2484,6 +3155,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/edd9ca893c89ee50bee3d80692025097",
    "description": "350 g.Le kg : 9,77 €.Par 2 (700 g) : 4,51 € au lieu de 6,84 €.Le kg : 6,44 €.\nEgalement disponible au même prix : Au chèvre ou A la tomate et au basilic ou Au chorizo.",
    "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "p5e85551e",
+   "nom": "RAISIN SANS PÉPINS — PANIER DU PRIMEUR",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "2,49 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "fruits_legumes",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/2ed4744e18b4979e472ce719e7b0a4f8",
+   "description": "Catégorie : 1\nAu choix : Blanc (Variétés : Sweet Globe, Sugar Crisp, Prime ou Timpson), Rosé (Var : Sweet Celebration, Allison ou Crimson) ou Duo (Var : Sweet Globe ou Sugar Crisp et Sweet Celebration, Allison ou Crimson ou Prime/Flame).\nLe kg : 4,98 €.",
+   "rayon_leclerc": "Panier Frais"
   },
   {
    "id": "p61d93240",
@@ -2717,6 +3409,48 @@
    "rayon_leclerc": ""
   },
   {
+   "id": "pa97cca5f",
+   "nom": "CAMEMBERT DE NORMANDIE AOP 20% MAT. GR. — NOS RÉGIONS ONT DU TALENT",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "4,41 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "cremerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/3af39e59dcbd979877c9cdb0ac2d0468",
+   "description": "Au lait cru de vache, moulé à la main selon la tradition.\n250 g.Le kg : 17,64 €.",
+   "rayon_leclerc": "Fromages"
+  },
+  {
+   "id": "pc23b60b4",
+   "nom": "CANCOILLOTTE IGP 11% MAT. GR. — NOS RÉGIONS ONT DU TALENT",
+   "remise": "Ticket -20 %",
+   "remise_detail": "20 % du prix crédités en Ticket E.Leclerc, soit 0,39 € : le produit vous revient à 1,56 €. Le montant est crédité sur votre carte E.Leclerc, à utiliser lors d'un prochain passage en magasin.",
+   "remise_pct": 20,
+   "prix": "1,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "cremerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/042c82f3a5fb8db9e345e24354677571",
+   "description": "Au lait pasteurisé de vache.\n250 g.Le kg : 7,80 €.\nVariétés disponibles : nature, à l'ail, aux noix.",
+   "rayon_leclerc": "Fromages"
+  },
+  {
    "id": "p842fe3dd",
    "nom": "CHEESECAKE CARAMEL BEURRE SALÉ — GÜ",
    "remise": "",
@@ -2778,6 +3512,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/910f59f6b346da13ccc5373faed8c3b3",
    "description": "180 g.Le kg : 25 €.",
    "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "pfbcc7639",
+   "nom": "DUO RACLETTE NATURE ET FUMÉE 26% MAT. GR. — LES CROISÉS",
+   "remise": "Ticket -20 %",
+   "remise_detail": "20 % du prix crédités en Ticket E.Leclerc, soit 1,03 € : le produit vous revient à 4,10 €. Le montant est crédité sur votre carte E.Leclerc, à utiliser lors d'un prochain passage en magasin.",
+   "remise_pct": 20,
+   "prix": "5,13 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "cremerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/0ca08cabe990a3964b51cfe96ce3fdb4",
+   "description": "Au lait de vache pasteurisé.\n400 g.Le kg : 12,83 €.",
+   "rayon_leclerc": "Fromages"
   },
   {
    "id": "p3f208fcf",
@@ -2885,6 +3640,90 @@
    "rayon_leclerc": ""
   },
   {
+   "id": "pcae685ec",
+   "nom": "FROMAGE À PÂTE PERSILLÉE 33% MAT. GR. — SAINT AGUR",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "3,49 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "cremerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/4f4232564375dc52cec0847d191bd2fe",
+   "description": "Au lait pasteurisé de vache.\n190 g + 30% offerts (247 g).\nLe kg : 14,13 €.",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p11062df2",
+   "nom": "Fromage pour Tartiflette 28% Mat.Gr. — PRÉSIDENT",
+   "remise": "-30 %",
+   "remise_detail": "3,69 € au lieu de 5,27 € (-30 %).",
+   "remise_pct": 30,
+   "prix": "3,69 €",
+   "v": 2,
+   "prix_avant": "5,27 €",
+   "categorie": "cremerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/44286a41329381b4de9adf50585da9cd",
+   "description": "4/6 personnes.\nAu lait de vache pasteurisé.\n480 g.Le kg : 7,69 €.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "p004c3aef",
+   "nom": "KIT GALETTE DES ROIS CRÈME FRANGIPANE — VAHINÉ",
+   "remise": "2e à -68 %",
+   "remise_detail": "Le 2e produit identique à -68 % : 2 pour 3,89 € au lieu de 5,90 € (soit -34 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 34,
+   "prix": "2,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "cremerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/e74cce3c1505a6ed34d652216b844cb1",
+   "description": "250 g.Le kg : 11,80 €.Par 2 (500 g) : 3,89 € au lieu de 5,90 €.Le kg : 7,78 €.",
+   "rayon_leclerc": "Epiphanie"
+  },
+  {
+   "id": "p4670b018",
+   "nom": "LAIT DE CROISSANCE ÉVEIL — LACTEL",
+   "remise": "2e à -60 %",
+   "remise_detail": "Le 2e produit identique à -60 % : 2 pour 19,25 € au lieu de 27,50 € (soit -30 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 30,
+   "prix": "13,75 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "cremerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/674dcd5d723cc5524a23060d0348469c",
+   "description": "Nature\n8 x 1 L (8 L).Le L : 1,72 €.Par 2 (16 L) : 19,25 € au lieu de 27,50 €.Le L : 1,20 €.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
    "id": "p12d5a96d",
    "nom": "LAIT EN POUDRE CALISMA — LABORATOIRE GALLIA",
    "remise": "2e à -60 %",
@@ -2903,6 +3742,90 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/6e0f469e94492bacfb80543fb68b1917",
    "description": "Croissance ou Junior\n830 g.Le kg : 13,58 €.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "p57158814",
+   "nom": "LAIT UHT DEMI-ÉCRÉMÉ — LACTEL",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "8,48 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "cremerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/fbefbc94820fea074e3bc7838e652c1d",
+   "description": "8 x 1 L (8 L).\nLe L : 1,06 €.",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p565c71b2",
+   "nom": "La Raclette Saveur d'Antan 29% Mat.Gr. format familial — ENTREMONT",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "5,65 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "cremerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/9f062dcdb679fd97fb032909fc75ee69",
+   "description": "Au lait de vache pasteurisé.\n469 g + 231 g offerts (700 g).Le kg : 8,07 €.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "p56c9c606",
+   "nom": "Le Yaourt à la Grecque Pulpe de Citron — YAOS NESTLE",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "2,09 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "cremerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/a235e62c839449a5e8354bb37516b51e",
+   "description": "4x125 g + 250 g offerts (750 g).\nLe kg : 2,79 €.\nMême promotion disponible sur d'autres variétés signalées en magasin.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "p82e10900",
+   "nom": "Le yaourt gourmand mandarine citron vert — MAMIE NOVA",
+   "remise": "2e à -60 %",
+   "remise_detail": "Le 2e produit identique à -60 % : 2 pour 5,08 € au lieu de 7,26 € (soit -30 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 30,
+   "prix": "3,63 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "cremerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/f5b41a7695178e06d84f6384e3243efd",
+   "description": "6x150 g (900 g).\nLe kg : 4,03 €.Par 2 (1,8 kg) : 5,08 € au lieu de 7,26 €.Le kg : 2,82 €.\nEgalement disponible au même prix : Fraises ou Ananas Passion.",
    "rayon_leclerc": "Trafic"
   },
   {
@@ -2948,6 +3871,27 @@
    "rayon_leclerc": "Trafic"
   },
   {
+   "id": "p5cb1df23",
+   "nom": "PRÉFOU AIL PUR BEURRE — PASO TRAITEUR",
+   "remise": "2e à -60 %",
+   "remise_detail": "Le 2e produit identique à -60 % : 2 pour 5,04 € au lieu de 7,20 € (soit -30 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 30,
+   "prix": "3,60 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "cremerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/42ed605ece9e6e27287ea0b11418c954",
+   "description": "300 g.\nLe kg : 12 €.\nPar 2 (600 g) : 5,04 € au lieu de 7,20 €.\nLe kg : 8,40 €.\nÉgalement disponible au même prix : Savoyard, Chèvre & miel ou Chorizo & piperade (Transformé en France).",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "pae51bfc2",
    "nom": "RACLETTE FUMÉE 26% MAT.GR. — RICHESMONTS",
    "remise": "",
@@ -2988,6 +3932,48 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/6b531f7938162adaf11c0b85e572a55c",
    "description": "100 g.\nLe kg : 22,90 €.\n*Espèce et origine de la truffe : Tuber brumale vitt (origine France)",
    "rayon_leclerc": ""
+  },
+  {
+   "id": "p32b798a4",
+   "nom": "Raclette moutarde 26% Mat.Gr. — SAPIN D'OR",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "12,97 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "cremerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/e43b510a54d377b599a01a8c5644a077",
+   "description": "Au lait de vache pasteurisé.\nMême promotion disponible sur d'autres variétés signalées en magasin.",
+   "rayon_leclerc": "Panier Frais"
+  },
+  {
+   "id": "p2a63e87e",
+   "nom": "Raclette nature 26% Mat.Gr. — RICHESMONTS",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "11,97 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "cremerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/f13b2cbf922df546066c247b5b00cde8",
+   "description": "Au lait de vache pasteurisé.\nEgalement disponible au même prix : Raclette en tranche nature. (700 g) (17,10 € le kg).",
+   "rayon_leclerc": "Panier Frais"
   },
   {
    "id": "p3ee8d872",
@@ -3074,6 +4060,69 @@
    "rayon_leclerc": ""
   },
   {
+   "id": "p553a34b2",
+   "nom": "SECRET DE CRÈME SEMI-ÉPAISSE 25% MAT. GR. — PRÉSIDENT",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "4,08 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "cremerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/cf8a6629be0ef6b6cc472edcacd0face",
+   "description": "3 x 20 cl + 20 cl offerts (80 cl).\nLe L : 5,10 €.",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p851c42c6",
+   "nom": "SKYR SUR LIT DE MYRTILLE & CASSIS 0% MAT.GR. — MALO",
+   "remise": "2e à -60 %",
+   "remise_detail": "Le 2e produit identique à -60 % : 2 pour 2,79 € au lieu de 3,98 € (soit -30 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 30,
+   "prix": "1,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "cremerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/30712520739d3bb3eb70e5798ad819b3",
+   "description": "400 g.\nLe kg : 4,97 €.\nPar 2 (800 g) : 2,78 € au lieu de 3,98 €.\nLe kg : 3,48 €.\nÉgalement disponible au même prix : Mangue & passion ou Nature (Transformé en France).",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p257ada13",
+   "nom": "SUR LES PRODUITS PRÉSENTS EN MAGASIN DE LA GAMME ÉPICERIE \"MOTS D'ENFANTS\" (Hors laits) — MOTS D'ENFANTS",
+   "remise": "Ticket -20 %",
+   "remise_detail": "20 % du prix crédités en Ticket E.Leclerc. Le montant est crédité sur votre carte E.Leclerc, à utiliser lors d'un prochain passage en magasin.",
+   "remise_pct": 20,
+   "prix": "1,59 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "cremerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/7bd460caeca7863d9f9273569c96ad2a",
+   "description": "250 g.Le kg : 6,36 €.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
    "id": "p1a30c1eb",
    "nom": "Secret de crème semi épaisse 25% Mat. Gr. — PRÉSIDENT",
    "remise": "2e à -60 %",
@@ -3135,6 +4184,48 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/6f3b50ac4e3728bf8f6dca6da9ca02fe",
    "description": "125 g.Le kg : 39,20 €.\nEgalement disponible au même prix : Tourbillon Bloc de Foie Gras de Canard au chutney d'oignons (125g) ou Tourbillon de Gambas au Noilly Prat (135g) (36,30 € le kg).\n*Espèce et origine de la Saint-Jacques : Zygochlamys patagonica Argentine.\n**Tuber Melanosporum",
    "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "pd00398f3",
+   "nom": "YAOURT BREBIS NATURE — LE PETIT BASQUE",
+   "remise": "2e à -60 %",
+   "remise_detail": "Le 2e produit identique à -60 % : 2 pour 2,03 € au lieu de 2,90 € (soit -30 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 30,
+   "prix": "1,45 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "cremerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/752decdf0f06979aa007ec5c8c297bc1",
+   "description": "250 g.\nLe kg : 5,80 €.\nPar 2 (500 g) : 2,03 € au lieu de 2,90 €.\nLe kg : 4,06 €.\nÉgalement disponible au même prix : Vanille (Transformé en France).",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p6b2ec0ec",
+   "nom": "YAOURT LE NATURE — DANONE",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "3,13 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "cremerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/1713820fbfc594f6fa95875f05540ea3",
+   "description": "12 pots + 4 offerts (2 kg).\nLe kg : 1,57 €.",
+   "rayon_leclerc": ""
   },
   {
    "id": "p5496da14",
@@ -3263,6 +4354,27 @@
    "rayon_leclerc": ""
   },
   {
+   "id": "p5e1be75d",
+   "nom": "PLAT CUISINÉ L'EMBLÉMATQUE — JEAN LARNAUDIE",
+   "remise": "-34 %",
+   "remise_detail": "7,91 € au lieu de 11,99 € (-34 %).",
+   "remise_pct": 34,
+   "prix": "7,91 €",
+   "v": 2,
+   "prix_avant": "11,99 €",
+   "categorie": "traiteur",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/d90311a62b870f1169277ffb88ab3eb9",
+   "description": "Véritable cassoulet de Castelnaudary au canard, Véritable cassoulet toulousain au porc, Recette façon cassoulet à la volaille ou Petit salé aux lentilles\n1,68 kg.Le kg : 4,71 €.\nÉgalement disponible en variétés Coq au vin de Cahors, Manchons de canard aux haricots, Manchons de canard aux lentilles 1,60 kg (le kg : 4,94 €) ou Manchons de canard cuits dans la graisse de canard 1,40 kg (le kg : 5,65 €)",
+   "rayon_leclerc": "Trafic"
+  },
+  {
    "id": "pfb5a091a",
    "nom": "PLATEAU DE 24 MINI QUICHES ASSORTIES",
    "remise": "",
@@ -3282,6 +4394,48 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/1bb1295f8ec00408a0b1362dbd116b1f",
    "description": "331 g.\nLe kg : 33,08 €.\nComposé de :\n6 x emmental,\n6 x Comté et poitrine fumée,\n6 x oignons cheddar,\n6 x légumes du soleil.",
    "rayon_leclerc": ""
+  },
+  {
+   "id": "p3b78ff51",
+   "nom": "Pâte feuilletée Tarte en Or — HERTA",
+   "remise": "2e à -68 %",
+   "remise_detail": "Le 2e produit identique à -68 % : 2 pour 3,00 € au lieu de 4,54 € (soit -34 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 34,
+   "prix": "2,27 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "traiteur",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/e53c48e8f5c98566ecedb610ab8f28ea",
+   "description": "2 x 230 g (460 g).Le kg : 4,93 €.Par 2 (920 g) : 3 € au lieu de 4,54 €.Le kg : 3,26 €.\nÉgalement disponible au même prix : Pâte brisée.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "p60205ec3",
+   "nom": "SOUPES — ROYCO",
+   "remise": "-30 %",
+   "remise_detail": "2,06 € au lieu de 2,95 € (-30 %).",
+   "remise_pct": 30,
+   "prix": "2,06 €",
+   "v": 2,
+   "prix_avant": "2,95 €",
+   "categorie": "traiteur",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/5c6fc9fe27da7f0051bd903328e72a79",
+   "description": "Gratiné oignons & croûtons, Crémeux asperges & croûtons, Crémeux champignons ou Crémeux volaille\n1,6 L.Le L : 1,29 €",
+   "rayon_leclerc": "Trafic"
   },
   {
    "id": "p5ac95e99",
@@ -3452,6 +4606,27 @@
    "rayon_leclerc": ""
   },
   {
+   "id": "p765a4f45",
+   "nom": "CHIPS DE SHIITAKE SAVEUR TRUFFE — BORDE",
+   "remise": "2e à -68 %",
+   "remise_detail": "Le 2e produit identique à -68 % : 2 pour 3,95 € au lieu de 5,98 € (soit -34 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 34,
+   "prix": "2,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "epicerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/80e04698360a639201e85314fa04c84b",
+   "description": "50 g.\nLe kg : 59,80 €.\nPar 2 (100 g) : 3,94 € au lieu de 5,98 €.\nLe kg : 39,40 €.\nÉgalement disponible au même prix : Original, Saveur ail ou Saveur wasabi.",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "pf542d0ab",
    "nom": "Cake tranché chapon, marrons et cèpes relevé d'une pointe de moutarde à l'ancienne — QUALITÉ TRAITEUR",
    "remise": "",
@@ -3515,6 +4690,48 @@
    "rayon_leclerc": "Trafic"
   },
   {
+   "id": "p40f76e84",
+   "nom": "Galette Excellence",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "7,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "epicerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/a16e14e103defc82593196ba6948a330",
+   "description": "6/8 parts. 510 g.\nLe kg : 15,59 €.",
+   "rayon_leclerc": "Epiphanie"
+  },
+  {
+   "id": "p9b54e045",
+   "nom": "Galettes individuelles frangipane",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "1,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "epicerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/a6b402831985c1954cd340672414f8b8",
+   "description": "210 g.\nLe kg : 9,48 €.",
+   "rayon_leclerc": "Epiphanie"
+  },
+  {
    "id": "pcea5acd7",
    "nom": "HARICOTS — CASSEGRAIN",
    "remise": "2e à -60 %",
@@ -3536,6 +4753,27 @@
    "rayon_leclerc": "Trafic"
   },
   {
+   "id": "pa027eddb",
+   "nom": "KIT GALETTE DES ROIS AMANDES EN POUDRE — SAINTE LUCIE",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "2,69 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "epicerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/9c05122abb23ff766b7e9fa12995fb33",
+   "description": "Licence “One piece”.\n1 fève + 1 couronne offertes.\n125 g.\nLe kg : 21,52 €.\nÉgalement disponible au même prix en licence “Quelle Histoire”.\nExiste aussi en Préparation frangipane (200 g) au prix de 2,99 € (le kg : 14,95 €).",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "pae7fa628",
    "nom": "MAYONNAISE — MAILLE",
    "remise": "2e à -60 %",
@@ -3555,6 +4793,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/c101b1ea160239d9adc0c759e665fb6f",
    "description": "Fins gourmets ou Fine\n320 g.Le kg : 7,31 €.Par 2 (640 g) : 3,28 € au lieu de 4,68 €.Le kg : 5,13 €.",
    "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "p1f1bdf0c",
+   "nom": "MUESLI CROUSTILLANT BIO AMANDE VANILLE — CHARLES VIGNON",
+   "remise": "Ticket -34 %",
+   "remise_detail": "34 % du prix crédités en Ticket E.Leclerc, soit 1,55 € : le produit vous revient à 3,00 €. Le montant est crédité sur votre carte E.Leclerc, à utiliser lors d'un prochain passage en magasin.",
+   "remise_pct": 34,
+   "prix": "4,55 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "epicerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/c5e16eb8bc6860231961812c149285fc",
+   "description": "375 g.\nLe kg : 12,13 €.\nExiste aussi : 3 chocolat (375 g), Protéiné chocolat (350 g), Protéiné cranberry cassis fraise (350 g) ou Overnight oats chocolat noisette protéiné (315 g) à des prix différents.",
+   "rayon_leclerc": ""
   },
   {
    "id": "peb186159",
@@ -3851,6 +5110,27 @@
    "rayon_leclerc": "Trafic"
   },
   {
+   "id": "p9b7671d3",
+   "nom": "PÂTES — DE CECCO",
+   "remise": "-33 % par 3",
+   "remise_detail": "Par 3 : 3,18 € au lieu de 4,77 €, soit 1,59 € d'économie (-33 % sur le lot).",
+   "remise_pct": 33,
+   "prix": "1,59 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "epicerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/c83267bd05c6c50393eb66b4be621010",
+   "description": "Linguine n°7, Spaghetti n°12 ou Fusilli n°34\n500 g.Le kg : 3,18 €.Par 3 (1,5 kg) : 3,18 € au lieu de 4,77 €.Le kg : 2,12 €.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
    "id": "p307c8887",
    "nom": "Pâté croute de chapon avec pistache — MAISON BOLARD",
    "remise": "",
@@ -3912,6 +5192,69 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/dabe441c0f476aec3832825e64b7c07f",
    "description": "100 g.Le kg : 20 €.",
    "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "p308c5788",
+   "nom": "SAUCE PIQUANTE ARRABBIATA — SACLÀ",
+   "remise": "2e à -60 %",
+   "remise_detail": "Le 2e produit identique à -60 % : 2 pour 2,45 € au lieu de 3,50 € (soit -30 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 30,
+   "prix": "1,75 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "epicerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/e2d39950e07501fecba0bf886abfb5b3",
+   "description": "190 g.\nLe kg : 9,21 €.\nPar 2 (380 g) : 2,45 € au lieu de 3,50 €.\nLe kg : 6,45 €.\nExiste aussi : Arrabbiata forte ou Arrabbiata extra-forte à des prix différents.",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "pce976685",
+   "nom": "SHIRATAKI DE KONJAC — GAYELORD HAUSER",
+   "remise": "-34 %",
+   "remise_detail": "1,18 € au lieu de 1,79 € (-34 %).",
+   "remise_pct": 34,
+   "prix": "1,18 €",
+   "v": 2,
+   "prix_avant": "1,79 €",
+   "categorie": "epicerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/cdac3f9f92d9ab83cd1792d788ef5a68",
+   "description": "160 g.Le kg : 7,38 €.\nÉgalement disponible en variétés Perles de Konjac ou Tagliatelles de Konjac 160 g (le kg : 7,38 €).",
+   "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "p71386bc5",
+   "nom": "SUCRE EXTRA FIN — SAINT LOUIS",
+   "remise": "2e à -68 %",
+   "remise_detail": "Le 2e produit identique à -68 % : 2 pour 1,98 € au lieu de 3,00 € (soit -34 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 34,
+   "prix": "1,50 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "epicerie",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/c5b7f58988008f8816229a286a70720f",
+   "description": "650 g.Le kg : 2,31 €.Par 2 (1,300 kg) : 1,98 € au lieu de 3 €.Le kg : 1,52 €.",
+   "rayon_leclerc": "Epiphanie"
   },
   {
    "id": "p8316784b",
@@ -4229,6 +5572,48 @@
    "rayon_leclerc": "Panier Frais"
   },
   {
+   "id": "pb048577b",
+   "nom": "BISCUITS CHOCOLAT AU LAIT — GRANOLA",
+   "remise": "2e à -60 %",
+   "remise_detail": "Le 2e produit identique à -60 % : 2 pour 7,84 € au lieu de 11,20 € (soit -30 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 30,
+   "prix": "5,60 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "sucre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/ace7152de506650491a6e2872b5e17aa",
+   "description": "4 x 200 g (800 g).Le kg : 7 €.Par 2 (1,600 kg) : 7,84 € au lieu de 11,20 €.Le kg : 4,90 €.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "p6b32ae8b",
+   "nom": "Brioche fourrée au saucisson de Lyon aux pistaches — ROGER DE LYON",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "4,50 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "sucre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/b6ef87f92e6479a6647f9f779f715e69",
+   "description": "400 g.Le kg : 11,25 €.\nEgalement disponible au même prix : Friand au comté (440g) (10,23€ le kg).",
+   "rayon_leclerc": "Panier Frais"
+  },
+  {
    "id": "p5879fd1c",
    "nom": "Brioche sapin aux pépites de chocolat",
    "remise": "",
@@ -4502,6 +5887,27 @@
    "rayon_leclerc": "Trafic"
   },
   {
+   "id": "p424959c7",
+   "nom": "CŒUR COULANT AU CHOCOLAT — BONNE MAMAN",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "3,75 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "sucre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/aedaaa9cfb94acd218cab6ed0d2a68c5",
+   "description": "3 + 1 offert (400 g).\nLe kg : 9,38 €.",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "p2250dfff",
    "nom": "Danette Chocolat Offre Plaisir — DANONE",
    "remise": "Ticket -60 % par 2",
@@ -4535,11 +5941,11 @@
    "magasins": [
     "houlme"
    ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/283e588cf2d88fd054cac64fc446794d",
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/59db3ccad26ab505be9f81e711271444",
    "description": "520 g.\nLe kg : 24,90 €.",
    "rayon_leclerc": ""
   },
@@ -4607,6 +6013,48 @@
    "rayon_leclerc": ""
   },
   {
+   "id": "pf79bc784",
+   "nom": "Galette pistache chocolat DUBAI STYLE",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "4,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "sucre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/4b50ed5380183e2de4feb58ea8f70ac9",
+   "description": "325 g.\nLe kg : 15,23 €.",
+   "rayon_leclerc": "Epiphanie"
+  },
+  {
+   "id": "p60669493",
+   "nom": "Galette pâte à tartiner",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "4,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "sucre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/a5788692c0fe008d51d5a1260d09c04e",
+   "description": "6 parts. 425 g.\nLe kg : 11,65 €.",
+   "rayon_leclerc": "Epiphanie"
+  },
+  {
    "id": "p8b2638a2",
    "nom": "GÂTEAUX — BONNE MAMAN",
    "remise": "",
@@ -4626,6 +6074,69 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/d14d8a2802b9a8f821df956376f93332",
    "description": "Le petit quatre-quarts, Petits marbrés au chocolat ou Petits cakes aux fruits\n400 g + 200 g offerts (600 g)Le kg : 6,75 €.",
    "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "p48615bce",
+   "nom": "MIEL D'ACACIA DE FRANCE — FAMILLE VACHER",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "6,30 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "sucre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/4b63bceef60f2a2b744b675df3453119",
+   "description": "375 g.Le kg : 16,80 €.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "pae2041f1",
+   "nom": "MIEL DE NORMANDIE CRÉMEUX ET FLEURI — LE MANOIR DES ABEILLES",
+   "remise": "Ticket -20 %",
+   "remise_detail": "20 % du prix crédités en Ticket E.Leclerc, soit 1,20 € : le produit vous revient à 4,79 €. Le montant est crédité sur votre carte E.Leclerc, à utiliser lors d'un prochain passage en magasin.",
+   "remise_pct": 20,
+   "prix": "5,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "sucre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/655ffe12ef872ad6ec39f1dff2d4fecb",
+   "description": "350 g.\nLe kg : 17,11 €.",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "pd23546bf",
+   "nom": "MIEL D’ACACIA DE BRESSE — VOS ABEILLES CHÉRIES",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "8,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "sucre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/b66c40c5e26fbf1fc7ddb2f853133002",
+   "description": "500 g.\nLe kg : 17,98 €.",
+   "rayon_leclerc": ""
   },
   {
    "id": "p1713a929",
@@ -4649,6 +6160,27 @@
    "rayon_leclerc": ""
   },
   {
+   "id": "p01ebd594",
+   "nom": "MINI GÂCHES NATURE — NOS RÉGIONS ONT DU TALENT",
+   "remise": "Ticket -20 %",
+   "remise_detail": "20 % du prix crédités en Ticket E.Leclerc, soit 0,43 € : le produit vous revient à 1,70 €. Le montant est crédité sur votre carte E.Leclerc, à utiliser lors d'un prochain passage en magasin.",
+   "remise_pct": 20,
+   "prix": "2,13 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "sucre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/312c0f3d913ff0230fc9d1693fe9a09b",
+   "description": "Pur beurre.\n360 g.Le kg : 5,92 €.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
    "id": "pc630f9ae",
    "nom": "MOUSSE AU CHOCOLAT À L'ANCIENNE — MARIE MORIN",
    "remise": "Ticket -30 %",
@@ -4668,6 +6200,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/652b5c85b0046878b91588c67cf23925",
    "description": "400 g.\nLe kg : 16,23 €",
    "rayon_leclerc": ""
+  },
+  {
+   "id": "p00935d08",
+   "nom": "Mousse chocolat — DANETTE",
+   "remise": "Ticket -60 % par 2",
+   "remise_detail": "60 % du prix crédités en Ticket E.Leclerc par 2. Le montant est crédité sur votre carte E.Leclerc, à utiliser lors d'un prochain passage en magasin.",
+   "remise_pct": 60,
+   "prix": "1,62 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "sucre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/e28b477999140fac3e63307178ea4832",
+   "description": "4x60 g (240 g).\nLe kg : 6,75 €.Par 2 (480 g) : 3,24 € avec 0,97 € en Ticket E.Leclerc\nMême promotion disponible sur d'autres variétés signalées en magasin.",
+   "rayon_leclerc": "Trafic"
   },
   {
    "id": "pce8fae8b",
@@ -4880,6 +6433,27 @@
    "rayon_leclerc": ""
   },
   {
+   "id": "pe586c226",
+   "nom": "6 CRÊPES SURGELÉES — NUTELLA",
+   "remise": "Ticket -30 %",
+   "remise_detail": "30 % du prix crédités en Ticket E.Leclerc, soit 1,32 € : le produit vous revient à 3,08 €. Le montant est crédité sur votre carte E.Leclerc, à utiliser lors d'un prochain passage en magasin.",
+   "remise_pct": 30,
+   "prix": "4,40 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "surgeles",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/3b45fdc6e23453a7776969c672cd236b",
+   "description": "240 g.\nLe kg : 18,33 €.\nÉgalement disponible au même prix : Croissants (340 g) (le kg : 12,94 €), Donut (240 g) (le kg : 18,33 €) ou Muffin (264 g) (le kg : 16,67 €).",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "p041695e3",
    "nom": "6 FEUILLETÉS SAINT-JACQUES* SURGELÉS — ARTIK & CIE",
    "remise": "",
@@ -4922,6 +6496,27 @@
    "rayon_leclerc": ""
   },
   {
+   "id": "p7cf7878b",
+   "nom": "8 Coquilles Saint-Jacques à la Bretonne surgelées Format spécial — COMPTOIR DES MAREES",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "8,80 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "surgeles",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/51db3bb79a1e3635f6c298553e2a4ea7",
+   "description": "720 g.Le kg : 12,22 €.\nÉgalement disponible au même prix : Sauce au Riesling.\nEspèces et origines des noix : Zygochlamys patagonica : Argentine (A), Chlamys opercularis : Iles Féroé (B).",
+   "rayon_leclerc": "Trafic"
+  },
+  {
    "id": "pa47eb379",
    "nom": "ASSORTIMENTS DE MINI PÂTISSERIES SURGELÉES — MAISON PROLAINAT",
    "remise": "",
@@ -4940,6 +6535,27 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/87f8babaa79e36370bd49c698683faaa",
    "description": "260 g.\nLe kg : 34,42 €.",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p139b56c2",
+   "nom": "CREVETTES NATURES DÉCORTIQUÉES SURGELÉES — COSTA",
+   "remise": "2e à -68 %",
+   "remise_detail": "Le 2e produit identique à -68 % : 2 pour 7,26 € au lieu de 11,00 € (soit -34 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 34,
+   "prix": "5,50 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "surgeles",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/e919bd2047511367a5d69818abc997e2",
+   "description": "200 g.\nLe kg : 27,50 €.\nPar 2 (400 g) : 7,26 € au lieu de 11 €.\nLe kg : 18,15 €.\nÉgalement disponible au même prix : Crevettes panure croustillante (225 g)(le kg à l’unité : 24,44 €), Crevettes ail et fines herbes (225 g) (le kg à l’unité : 24,44 €) ou Pick & snack Saint-Jacques* (140 g) (le kg à l’unité : 39,29 €).\n*Espèce et origine des noix de Saint-Jacques : Zygochlamys\npatagonica (origine Atlantique Sud-Ouest).",
    "rayon_leclerc": ""
   },
   {
@@ -4962,6 +6578,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/6cb5fd25812061444e51a29ea3f15564",
    "description": "230 g.Le kg : 13,61 €.Par 2 (460 g) : 4,13 € au lieu de 6,26 €.Le kg : 8,98 €.\nMême promotion disponible sur d'autres variétés signalées en magasin.",
    "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "pc7b0c104",
+   "nom": "CÔNE GLACÉ L’ORIGINAL VANILLE DE MADAGASCAR PÉPITES DE NOUGATINE — EXTRÊME",
+   "remise": "Ticket -30 %",
+   "remise_detail": "30 % du prix crédités en Ticket E.Leclerc, soit 1,02 € : le produit vous revient à 2,38 €. Le montant est crédité sur votre carte E.Leclerc, à utiliser lors d'un prochain passage en magasin.",
+   "remise_pct": 30,
+   "prix": "3,40 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "surgeles",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/9a1c03603efb4905f87304de18d4e9db",
+   "description": "426 g.\nLe kg : 7,98 €.\nÉgalement disponible au même prix : Chocolat intense pépites de nougatine ou Fraise vanille onctueuse sauce aux fruits rouges.",
+   "rayon_leclerc": ""
   },
   {
    "id": "p7e17afb6",
@@ -5046,6 +6683,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/9430bd2b04a990e3bf2deeff6738b2df",
    "description": "780 g.\nLe kg : 3,65 €.\nPar 2 (1,56 kg): 4,27 € au lieu de 5,70 €.\nLe kg : 2,74 €.\nEgalement disponible au même prix : Délice vert courgette, céleri, brocolis et pois ou Carottes, potiron et crème.",
    "rayon_leclerc": ""
+  },
+  {
+   "id": "p143a49f8",
+   "nom": "Pommes de terre Paysannes au beurre surgelées — POM BISTRO",
+   "remise": "-30 %",
+   "remise_detail": "2,08 € au lieu de 2,97 € (-30 %).",
+   "remise_pct": 30,
+   "prix": "2,08 €",
+   "v": 2,
+   "prix_avant": "2,97 €",
+   "categorie": "surgeles",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/7d682b2728c30590e6354c04f0eed1fe",
+   "description": "500 g.Le kg : 4,16 €.\nEgalement disponible au même prix : Frites de Ch'Nord à la graisse de boeuf (500 g) ou Ecrasé de pommes de terre façon grand mère ou Pommes de terre grenaille (450 g) (4,62 € le kg).",
+   "rayon_leclerc": "Trafic"
   },
   {
    "id": "paab3731c",
@@ -5174,6 +6832,27 @@
    "rayon_leclerc": ""
   },
   {
+   "id": "p79bc5362",
+   "nom": "4 Cuisses de canard confites du Sud-Ouest IGP — LE DOMAINE D'ANET",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "13,88 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/6d2dab35160d7654dbaa3fdb08924170",
+   "description": "1 kg.\nEgalement disponible au même prix : Manchons de Canard Confits du Sud-Ouest IGP (1,6 kg) (8,41 € le kg).",
+   "rayon_leclerc": "Panier Frais"
+  },
+  {
    "id": "p4eb5e1b6",
    "nom": "AOC ALSACE GEWURZTRAMINER BLANC MOELLEUX — WOLFBERGER",
    "remise": "-25 %",
@@ -5237,6 +6916,27 @@
    "rayon_leclerc": "Cave de Noël"
   },
   {
+   "id": "pf49c50db",
+   "nom": "AOC CHAMPAGNE BRUT — CARPENTIER",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "16,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/51515fb230c55de5631c707ab152c95e",
+   "description": "75 cl.Le L : 22,60 €.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
    "id": "p92416167",
    "nom": "AOC CRÉMANT DE BOURGOGNE BRUT — COUVENT DES VISITANDINES",
    "remise": "",
@@ -5279,6 +6979,27 @@
    "rayon_leclerc": "Cave de Noël"
   },
   {
+   "id": "p1c3187e0",
+   "nom": "AOP ALSACE GEWURZTRAMINER — REBMANN",
+   "remise": "Ticket 0,60 €",
+   "remise_detail": "0,60 € crédités en Ticket E.Leclerc. Le montant est crédité sur votre carte E.Leclerc, à utiliser lors d'un prochain passage en magasin.",
+   "remise_pct": 10,
+   "prix": "5,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/3400b22feccd344909280c701ac882ef",
+   "description": "75 cl.Le L : 7,99 €.\nD’autres millésimes peuvent être proposés en magasin.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
    "id": "p74958d24",
    "nom": "AOP BORDEAUX VIN ROUGE — MALESAN",
    "remise": "-34 %",
@@ -5298,6 +7019,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/f78c80a0445c36c543c405f381ea834e",
    "description": "75 cl.Le L : 3,92 €.\nExiste aussi : Rosé.",
    "rayon_leclerc": "Cave de Noël"
+  },
+  {
+   "id": "pab307f7a",
+   "nom": "AOP BORDEAUX VIN ROUGE — MISSION SAINT VINCENT",
+   "remise": "2e à -68 %",
+   "remise_detail": "Le 2e produit identique à -68 % : 2 pour 5,27 € au lieu de 7,98 € (soit -34 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 34,
+   "prix": "3,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/a8617150fe3c58a665abf1634c53cc83",
+   "description": "75 cl.Le L : 5,32 €.Par 2 (1,5 L) : 5,27 € au lieu de 7,98 €.Le L : 3,51 €.\nExiste aussi : Rosé, blanc sec ou blanc moelleux.",
+   "rayon_leclerc": "Trafic"
   },
   {
    "id": "pb73999c2",
@@ -5384,6 +7126,27 @@
    "rayon_leclerc": "Cave de Noël"
   },
   {
+   "id": "p9a1af473",
+   "nom": "AOP CHAMPAGNE ROSÉ Avec étui. — PIPER HEIDSIECK",
+   "remise": "-10 %",
+   "remise_detail": "26,90 € au lieu de 29,90 € (-10 %).",
+   "remise_pct": 10,
+   "prix": "26,90 €",
+   "v": 2,
+   "prix_avant": "29,90 €",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/1dd35089e163607cffe847b932bffe3b",
+   "description": "75 cl.Le L : 35,87 €.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
    "id": "p2a19231b",
    "nom": "AOP CORBIÈRES ROUGE — HERESIE",
    "remise": "2e à -50 %",
@@ -5466,6 +7229,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/e8d5498b55a45b548ecc2160df529e52",
    "description": "75 cl.Le L : 4,49 €.\nExiste aussi : Différentes variétés à des prix différents.",
    "rayon_leclerc": "Cave de Noël"
+  },
+  {
+   "id": "p033aef35",
+   "nom": "BIÈRE AROMATISÉE MANGUE PASSION — SLASH",
+   "remise": "-30 %",
+   "remise_detail": "6,12 € au lieu de 8,75 € (-30 %).",
+   "remise_pct": 30,
+   "prix": "6,12 €",
+   "v": 2,
+   "prix_avant": "8,75 €",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/c26f0d2f807e0aec9c870716a7e0984b",
+   "description": "8% vol.\n6 x 33 cl (1,98 L).\nLe L : 3,09 €.\nExiste aussi : Bière sans alcool aromatisée mangue passion 3 x 33 cl (99 cl) ou Bière sans alcool aromatisée framboise cassis mûre 3 x 33 cl (99 cl) au prix de 3,99 € avec 30% d’avantage immédiat soit 2,79 € (le L : 2,82 €).",
+   "rayon_leclerc": ""
   },
   {
    "id": "p5606b42e",
@@ -5615,6 +7399,27 @@
    "rayon_leclerc": ""
   },
   {
+   "id": "p9f05e94f",
+   "nom": "BLENDED SCOTCH WHISKY — SIR EDWARD’S",
+   "remise": "-10 %",
+   "remise_detail": "15,32 € au lieu de 17,03 € (-10 %).",
+   "remise_pct": 10,
+   "prix": "15,32 €",
+   "v": 2,
+   "prix_avant": "17,03 €",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/861c9e848b633d90df65ec07c1e76b43",
+   "description": "40% vol.\n1 L.",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "peb6eb062",
    "nom": "BOISSON AROMATISÉE À BASE DE VIN ROSÉ SAVEUR PAMPLEMOUSSE — VERYLY",
    "remise": "-34 %",
@@ -5634,6 +7439,69 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/3db3540f48d4b2414fb80d31794ab5b7",
    "description": "10.00% vol.\n75 cl.Le L : 2,55 €.\nExiste aussi : Différentes variétés à des prix différents.",
    "rayon_leclerc": "Cave de Noël"
+  },
+  {
+   "id": "p90da926b",
+   "nom": "BOISSON ENERGISANTE CERISE — CRAZY TIGER",
+   "remise": "2e à -50 %",
+   "remise_detail": "Le 2e produit identique à -50 % : 2 pour 4,49 € au lieu de 5,98 € (soit -25 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 25,
+   "prix": "2,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/be2e2cc4a852db90a66d0ae8ee411978",
+   "description": "1,50 L.Le L : 1,99 €.\nExiste aussi : Différentes variétés avec un format différent.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "pdc0b4ee8",
+   "nom": "BOISSON ENERGISANTE ORIGINALE — CRAZY TIGER",
+   "remise": "2e à -50 %",
+   "remise_detail": "Le 2e produit identique à -50 % : 2 pour 2,98 € au lieu de 3,98 € (soit -25 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 25,
+   "prix": "1,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/4ffd854cd3fbcf5eaf146d6cb2dcaa05",
+   "description": "1 L.\nLe L : 1,99 €.\nExiste aussi : Différentes variétés avec un format différent.",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p209db719",
+   "nom": "BOISSON SHOT IMMUNITÉ GINGEMBRE MANGUE ORANGE — JOKER",
+   "remise": "-34 %",
+   "remise_detail": "1,31 € au lieu de 1,99 € (-34 %).",
+   "remise_pct": 34,
+   "prix": "1,31 €",
+   "v": 2,
+   "prix_avant": "1,99 €",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/19211c18e9cdbbd313defc3f80fc0336",
+   "description": "33 cl.Le L : 3,97 €.\nExiste aussi : Recharge ou boost.",
+   "rayon_leclerc": "Trafic"
   },
   {
    "id": "p75358a96",
@@ -5699,6 +7567,48 @@
    "rayon_leclerc": "Cave de Noël"
   },
   {
+   "id": "p1ef5cc9d",
+   "nom": "BOISSON ÉNERGISANTE BERRY ADDICT — CRAZY TIGER",
+   "remise": "2e à -50 %",
+   "remise_detail": "Le 2e produit identique à -50 % : 2 pour 2,98 € au lieu de 3,98 € (soit -25 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 25,
+   "prix": "1,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/bbdb529b72b05d2bfa82b56f580c9d56",
+   "description": "1 L.\nExiste aussi : Différentes variétés avec un format différent.",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p885309c5",
+   "nom": "BOISSON ÉNERGISANTE MYRTILLE — CRAZY TIGER",
+   "remise": "2e à -50 %",
+   "remise_detail": "Le 2e produit identique à -50 % : 2 pour 2,98 € au lieu de 3,98 € (soit -25 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 25,
+   "prix": "1,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/0a69eb259fdb281a883333688c3e1b2b",
+   "description": "1 L.\nExiste aussi : Différentes variétés avec un format différent.",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "pd692ffa7",
    "nom": "BOISSON ÉNERGISANTE ORIGINAL — MONSTER",
    "remise": "2e à -50 %",
@@ -5718,6 +7628,111 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/497cbb0877f1b9d109a3e54cd216ccf3",
    "description": "4 x 50 cl (2 L).Le L : 2,70 €.\nExiste aussi : Mango loco, ultra zéro ou punch.",
    "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "p7a737e73",
+   "nom": "BOISSON ÉNERGISANTE PASTÈQUE — CRAZY TIGER",
+   "remise": "2e à -50 %",
+   "remise_detail": "Le 2e produit identique à -50 % : 2 pour 2,98 € au lieu de 3,98 € (soit -25 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 25,
+   "prix": "1,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/c2db179f83db7a510a4f5ade970f006b",
+   "description": "1 L.",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p6f008cd2",
+   "nom": "BOISSON ÉNERGISANTE POMME STAR — CRAZY TIGER",
+   "remise": "2e à -50 %",
+   "remise_detail": "Le 2e produit identique à -50 % : 2 pour 2,98 € au lieu de 3,98 € (soit -25 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 25,
+   "prix": "1,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/9e43805ff2e6b30246d413851d4a9b08",
+   "description": "1 L.\nExiste aussi : Différentes variétés avec un format différent.",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p4d56450e",
+   "nom": "BOISSON ÉNERGISANTE PÊCHE — CRAZY TIGER",
+   "remise": "2e à -50 %",
+   "remise_detail": "Le 2e produit identique à -50 % : 2 pour 2,98 € au lieu de 3,98 € (soit -25 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 25,
+   "prix": "1,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/62d95569e76c79bac924373af4160f11",
+   "description": "1 L.\nExiste aussi : Différentes variétés avec un format différent.",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "pfe6a2100",
+   "nom": "BOISSON ÉNERGISANTE REGULAR — CRAZY TIGER",
+   "remise": "2e à -50 %",
+   "remise_detail": "Le 2e produit identique à -50 % : 2 pour 4,49 € au lieu de 5,98 € (soit -25 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 25,
+   "prix": "2,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/d36d67be4395da65269d90d2193883fb",
+   "description": "1.5 L",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p839b283c",
+   "nom": "BOISSON ÉNERGISANTE TIKI MANGO — CRAZY TIGER",
+   "remise": "2e à -50 %",
+   "remise_detail": "Le 2e produit identique à -50 % : 2 pour 2,98 € au lieu de 3,98 € (soit -25 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 25,
+   "prix": "1,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/4fb0dda76acc806e2a7775737093a438",
+   "description": "1 L.\nExiste aussi : Différentes variétés avec un format différent.",
+   "rayon_leclerc": ""
   },
   {
    "id": "p92a79a79",
@@ -5825,6 +7840,27 @@
    "rayon_leclerc": "Trafic"
   },
   {
+   "id": "pbe7d6234",
+   "nom": "CAFÉ MOULU — SAN MARCO",
+   "remise": "2e à -60 %",
+   "remise_detail": "Le 2e produit identique à -60 % : 2 pour 14,98 € au lieu de 21,40 € (soit -30 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 30,
+   "prix": "10,70 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/3bd7a887317dfb085fb625edf2bbf5a6",
+   "description": "2 x 250 g (500 g).Le kg : 21,40 €.Par 2 (1 kg) : 14,98 € au lieu de 21,40 €.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
    "id": "p07cd68d9",
    "nom": "CAFÉ SPÉCIAL FILTRE — NESCAFÉ",
    "remise": "",
@@ -5865,6 +7901,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/8493e6588e8c4faaff5ecbdfec8d94b5",
    "description": "40% vol.\nAvec étui.\n70 cl.\nLe L : 42,71 €",
    "rayon_leclerc": ""
+  },
+  {
+   "id": "pff0d1d2a",
+   "nom": "CAPSULES DE CAFÉ — L'OR ESPRESSO",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "9,85 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/870aafb11cff2b6933cb6aab9d2b6ff8",
+   "description": "Forza, Ristretto, Supremo, Delizioso ou Splendente\n182 g + 78 g offerts (260 g).Le kg : 37,88 €.",
+   "rayon_leclerc": "Trafic"
   },
   {
    "id": "p47326f21",
@@ -5948,6 +8005,111 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/6c60e793b84304bd7b0c1465dc3c954c",
    "description": "Organisme certificateur : Certipaq.\nDurée d'élevage: 150 jours minimum.\nAlimentation : 100% végétale, complémentée en vitamines et minéraux, dont 75% de céréales minimum.\nEgalement disponible au même prix kg : Jaune. (Origine France)",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "pe3b9ef92",
+   "nom": "CIDRE ARTISANAL BRUT — SAINT PIERRE",
+   "remise": "-10 %",
+   "remise_detail": "2,16 € au lieu de 2,40 € (-10 %).",
+   "remise_pct": 10,
+   "prix": "2,16 €",
+   "v": 2,
+   "prix_avant": "2,40 €",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/ac8b3599be25badac85e37a334625b8e",
+   "description": "4,5% vol.\n75 cl.\nLe L : 2,88 €.\nÉgalement disponible au même prix : Doux (4,5% vol.).",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p50a5bbbb",
+   "nom": "CIDRE BRETON DOUX IGP — LES GOELLERIES",
+   "remise": "Ticket -20 %",
+   "remise_detail": "20 % du prix crédités en Ticket E.Leclerc, soit 0,76 € : le produit vous revient à 3,03 €. Le montant est crédité sur votre carte E.Leclerc, à utiliser lors d'un prochain passage en magasin.",
+   "remise_pct": 20,
+   "prix": "3,79 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/9239382fe015c8a7beb27638225dffc3",
+   "description": "2.00% vol.\n2 x 75 cl (1.5 L).Le L : 2,53 €.\nDifférentes variétés",
+   "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "pf1b4d0cf",
+   "nom": "CIDRE DOUX ENVIES DE... — VAL DE RANCE",
+   "remise": "-34 %",
+   "remise_detail": "1,64 € au lieu de 2,49 € (-34 %).",
+   "remise_pct": 34,
+   "prix": "1,64 €",
+   "v": 2,
+   "prix_avant": "2,49 €",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/8c43b7118303bf5711373300ae02b58e",
+   "description": "2.00% vol.\n75 cl.Le L : 2,19 €.\nExiste aussi : Brut, rosé ou poire à des degrés d'alcool différents.",
+   "rayon_leclerc": "Epiphanie"
+  },
+  {
+   "id": "pa188831d",
+   "nom": "CIDRE PUR JUS DOUX FRUITÉ — LOÏC RAISON",
+   "remise": "-34 %",
+   "remise_detail": "3,23 € au lieu de 4,90 € (-34 %).",
+   "remise_pct": 34,
+   "prix": "3,23 €",
+   "v": 2,
+   "prix_avant": "4,90 €",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/2178324d28342c5ff29d443e36934bbc",
+   "description": "3% vol.\n2 x 75 cl (1,5 L).\nLe L : 2,15 €.\nÉgalement disponible au même prix : Brut intense (6% vol.) ou Cidre et houblons (6% vol.).",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p095b29cc",
+   "nom": "CIDRE TRADITION BRUT — CIDRERIE DUJARDIN",
+   "remise": "Ticket -34 %",
+   "remise_detail": "34 % du prix crédités en Ticket E.Leclerc, soit 1,91 € : le produit vous revient à 3,69 €. Le montant est crédité sur votre carte E.Leclerc, à utiliser lors d'un prochain passage en magasin.",
+   "remise_pct": 34,
+   "prix": "5,60 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/15906bf754b8c4168ed951de15914349",
+   "description": "5% vol.\n3 x 1 L (3 L).\nLe L : 1,87 €.",
    "rayon_leclerc": ""
   },
   {
@@ -6075,6 +8237,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/856b54bcfd59b4efc626eb51d5aa143f",
    "description": "75 cl.Le L : 6,29 €.\nExiste aussi : Brut millesimato à un prix différent.",
    "rayon_leclerc": "Cave de Noël"
+  },
+  {
+   "id": "p4903a254",
+   "nom": "DOSETTES DE CAFÉ — SENSEO",
+   "remise": "2e à -68 %",
+   "remise_detail": "Le 2e produit identique à -68 % : 2 pour 7,22 € au lieu de 10,94 € (soit -34 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 34,
+   "prix": "5,47 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/8f331f07ed86db93c3dfd343bc32d655",
+   "description": "222 g.Le kg : 24,64 €.Par 2 (444 g) : 7,22 € au lieu de 10,94 €.Le kg : 16,26 €.\nDifférentes variétés",
+   "rayon_leclerc": "Trafic"
   },
   {
    "id": "p5ac0cd0d",
@@ -6308,6 +8491,27 @@
    "rayon_leclerc": "Cave de Noël"
   },
   {
+   "id": "pa423f891",
+   "nom": "LIQUEUR DE BANANE — PISANG AMBON",
+   "remise": "-20 %",
+   "remise_detail": "8,72 € au lieu de 10,90 € (-20 %).",
+   "remise_pct": 20,
+   "prix": "8,72 €",
+   "v": 2,
+   "prix_avant": "10,90 €",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/14198cef78d20baa594f2c07ad817188",
+   "description": "17% vol.\n70 cl.\nLe L : 12,46 €.",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "pd5fd10b4",
    "nom": "LIQUEUR MENTHE — GET 27",
    "remise": "Ticket -34 %",
@@ -6539,6 +8743,27 @@
    "rayon_leclerc": ""
   },
   {
+   "id": "p2e6d8d28",
+   "nom": "POMMES DE TERRE DE CONSOMMATION À CHAIR FERME BLANCHE OU ROUGE",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "2,35 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/24bdee01f4a628a5c8eea3546e28a6af",
+   "description": "Variété : Annabelle, Charlène, Aubaine, Franceline ou Pomroll.\nTraitement anti-germinatif.\nCatégorie 1.\nCalibre : 35/55 mm.\nLe kg : 0,94 €.",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "p742ecf4c",
    "nom": "PONT-L'ÉVÊQUE AOP 24% MAT.GR. — FLEURON DU PLESSIS",
    "remise": "",
@@ -6623,6 +8848,27 @@
    "rayon_leclerc": "Cave de Noël"
   },
   {
+   "id": "p30ef105f",
+   "nom": "RHUM AMBRÉ DES ÎLES — OLD NICK",
+   "remise": "-16 %",
+   "remise_detail": "10,50 € au lieu de 12,50 € (-16 %).",
+   "remise_pct": 16,
+   "prix": "10,50 €",
+   "v": 2,
+   "prix_avant": "12,50 €",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/7f7490fa17c58dfc54027385a2488d66",
+   "description": "40% vol.\n70 cl.\nLe L : 15 €.",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "ped07e790",
    "nom": "ROUGE A LEVRES LIQUIDE MAT",
    "remise": "",
@@ -6642,6 +8888,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/b670083996fed808002a439397e1ae3d",
    "description": "Rose Discret.\n1 pce.",
    "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "p4097b2b4",
+   "nom": "RUM BLACK SPICED — THE KRAKEN",
+   "remise": "-20 %",
+   "remise_detail": "19,92 € au lieu de 24,90 € (-20 %).",
+   "remise_pct": 20,
+   "prix": "19,92 €",
+   "v": 2,
+   "prix_avant": "24,90 €",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/2aaaae74499ce24c6befd63bc6a5129d",
+   "description": "40% vol.\n70 cl.\nLe L : 28,46 €.\nÉgalement disponible au même prix : Roast coffee (40% vol.).",
+   "rayon_leclerc": ""
   },
   {
    "id": "pbb883309",
@@ -6683,6 +8950,27 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/f5b68866cb8e349b369b10c4daaa8a80",
    "description": "1 L.\nPar 3 (3 L) : 4,70 € au lieu de 7,05 €.\nLe L : 1,57 €.\nEgalement disponible au même prix : Le tonic ou Pamplemousse rose.",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p6b90de4b",
+   "nom": "SODA COLA SAVEUR VANILLE ET CRÈME — COCA COLA",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "1,89 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/dd0dd309224d3d4dda1f85c399897329",
+   "description": "Zéro sucres.\n1,25 L.\nLe L : 1,51 €.\nExiste aussi en : Format 6 x 33 cl (1,98 L) au prix de 3,89 € (le L : 1,96 €).",
    "rayon_leclerc": ""
   },
   {
@@ -6833,6 +9121,48 @@
    "rayon_leclerc": "Cave de Noël"
   },
   {
+   "id": "p7ec801f4",
+   "nom": "Saucisse de Montbéliard IGP — JEAN-LOUIS AMIOTTE",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "13,90 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/83b4d465c68acd247d7413cc3a6720b1",
+   "description": "Egalement disponible au même prix kg en sachet de 2 au rayon frais emballé.\nEgalement disponible au même prix kg au rayon coupe et en sachet à l'unité (400g) au rayon frais emballé : Saucisse de Morteau IGP.",
+   "rayon_leclerc": "Panier Frais"
+  },
+  {
+   "id": "p6e88e754",
+   "nom": "TARTIFLETTE AU REBLOCHON AOP",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "7,50 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/029839d3e5078f93391bfcd6c2a4de24",
+   "description": "Également disponible au même prix kg : Gratin de pommes de terre, jambon, poireaux et chèvre (Transformé en France).",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "p784121a8",
    "nom": "TOURAINE AOC — DOMAINE DU GRAND CERF",
    "remise": "Ticket -20 %",
@@ -6914,6 +9244,27 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/007b48042f2b6ac46999b5319428b058",
    "description": "Existe aussi : Boissons spiritueuses lime, tropical ou cherry à un degré d'alcool & prix différents.",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p7d33d0d9",
+   "nom": "WHISKY FRANÇAIS PUR MALT HÉRITAGE — FONDAUDÈGE",
+   "remise": "-17 %",
+   "remise_detail": "24,50 € au lieu de 29,50 € (-17 %).",
+   "remise_pct": 17,
+   "prix": "24,50 €",
+   "v": 2,
+   "prix_avant": "29,50 €",
+   "categorie": "boissons",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/729616c1a2425d1eeec4e33aa63df036",
+   "description": "40% vol.\nAvec étui.\n70 cl.\nLe L : 35 €.",
    "rayon_leclerc": ""
   },
   {
@@ -7064,6 +9415,27 @@
    "rayon_leclerc": "Trafic"
   },
   {
+   "id": "pac4f5e8e",
+   "nom": "RASOIRS JETABLES XTREME 3 BLACK — WILKINSON SWORD",
+   "remise": "-40 %",
+   "remise_detail": "5,21 € au lieu de 8,69 € (-40 %).",
+   "remise_pct": 40,
+   "prix": "5,21 €",
+   "v": 2,
+   "prix_avant": "8,69 €",
+   "categorie": "hygiene_maison",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/717b75a66c308444d9fb61ebebfe6dc4",
+   "description": "10 pièces.",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "pe7008f3f",
    "nom": "SHAMPOOING \"OGX\"",
    "remise": "-40 %",
@@ -7104,6 +9476,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/dc5ea2c1dc945f8281093027d8d5cd87",
    "description": "Au choix : Pomme, Fleur de Cerisier, Mandarine, Spray Rapide Salle de Bain, Citron, Salle de Bain, Cuisine ou Bicarbonate.\n800ml.Le L : 3,48 €.Par 2 (1,6 L) : 3,34€ € au lieu de 5,56 €. Le L : 2,09€.\nÉgalement disponible au même prix en variété : Gomme Magique Original x3 ou Gomme Magique Ultra x2.",
    "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "pecea85e6",
+   "nom": "TABLETTES LAVE-VAISSELLE TOUT-EN-UN CITRON — SUN",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "9,59 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "hygiene_maison",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/a8caf58b9dfb5b24dd1140ae8bf7c7e4",
+   "description": "48 tablettes + 26 offertes (74 tablettes).\n1,221 kg.\nLe kg : 7,85 €.",
+   "rayon_leclerc": ""
   },
   {
    "id": "p6fea356d",
@@ -7232,6 +9625,27 @@
    "rayon_leclerc": "Panier Frais"
   },
   {
+   "id": "p0a71a221",
+   "nom": "BOÎTE BONBONS HAPPY’ BOX — HARIBO",
+   "remise": "2e à -50 %",
+   "remise_detail": "Le 2e produit identique à -50 % : 2 pour 8,77 € au lieu de 11,70 € (soit -25 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 25,
+   "prix": "5,85 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/ec2d7360912b0d012aa5609c5ff3024b",
+   "description": "850 g.\nLe kg : 6,88 €.\nPar 2 (1,7 kg) : 8,77 € au lieu de 11,70 €.\nLe kg : 5,16 €.\nExiste aussi en d’autres variétés à des prix différents.",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "p77d04095",
    "nom": "Bouquet de 10 roses pailletées",
    "remise": "",
@@ -7251,6 +9665,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/ed8fc3a40878dcf656673b5672560eb8",
    "description": "Hauteur 50cm\nColoris variés",
    "rayon_leclerc": "Panier Frais"
+  },
+  {
+   "id": "p62582dd7",
+   "nom": "\"ST HUBERT\" Omega 3 doux 52% Mat. Gr. — SAINT HUBERT OMEGA",
+   "remise": "Ticket -34 %",
+   "remise_detail": "34 % du prix crédités en Ticket E.Leclerc, soit 0,68 € : le produit vous revient à 1,31 €. Le montant est crédité sur votre carte E.Leclerc, à utiliser lors d'un prochain passage en magasin.",
+   "remise_pct": 34,
+   "prix": "1,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/7b13322ad27b4173211fade045751cd2",
+   "description": "255 g.Le kg : 7,80 €.\nEgalement disponible au même prix : Demi sel 52% Mat. Gr.",
+   "rayon_leclerc": "Trafic"
   },
   {
    "id": "pfc7243f6",
@@ -7988,6 +10423,48 @@
    "rayon_leclerc": "Trafic"
   },
   {
+   "id": "p55503fd8",
+   "nom": "BULLES DE MUSCAT SANS ALCOOL — JAILLANCE",
+   "remise": "-25 %",
+   "remise_detail": "2,69 € au lieu de 3,59 € (-25 %).",
+   "remise_pct": 25,
+   "prix": "2,69 €",
+   "v": 2,
+   "prix_avant": "3,59 €",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/55ac60c9ec9f774231e8cba1454b3379",
+   "description": "75 cl.\nLe L : 3,59 €.",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "pb259da03",
+   "nom": "BURRATA 24% MAT. GR. — CASA AZZURRA",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "2,44 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/945364d77694c54709074b6d9bf6e3df",
+   "description": "Au lait pasteurisé de vache.\n125 g.\nLe kg : 19,52 €.",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "p42e8a1bd",
    "nom": "Bouquet bulle 12 Tiges",
    "remise": "",
@@ -8198,6 +10675,27 @@
    "rayon_leclerc": ""
   },
   {
+   "id": "p79c42902",
+   "nom": "CROÛTONS",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "1,60 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/05949126eb68e72cf3d5ecfe773e103a",
+   "description": "250 g.\nLe kg : 6,40 €.",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "p2040442c",
    "nom": "Cassolette de Saint-jacques* et homard — BIGARD",
    "remise": "",
@@ -8216,6 +10714,27 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/eea15a14997386051145d3e8764db090",
    "description": "130 g.Le kg : 45,38 €.\n*Espèces et origines des Noix de St-Jacques : Zygochlamys Patagonica : Origine Argentine.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "pb8163e55",
+   "nom": "Choucroute garnie d'Alsace FORMAT FAMILIAL — STŒFFLER",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "10,87 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/20e3bab440fd204bc20187aec7b040e9",
+   "description": "1,40 kg.Le kg : 7,76 €.",
    "rayon_leclerc": "Trafic"
   },
   {
@@ -8259,6 +10778,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/a16e66c5595b05c2f0b55078691d6fef",
    "description": "180 g.Le kg : 27,22 €.\n*Espèce et origine de la Saint-Jacques : Pecten Maximus (France).",
    "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "p099f46b4",
+   "nom": "DEMI-COPPA DES PYRÉNÉES — MICHEL DUPUY",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "12,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/ecee3dd15a4acda1b19e92a68367bc66",
+   "description": "",
+   "rayon_leclerc": ""
   },
   {
    "id": "p29d5f843",
@@ -8322,6 +10862,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/7c7157d1d710e3abe400fe7717860aef",
    "description": "Au choix : Beige, Bronze ou Rose Tendre. 1 pce.",
    "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "p5e742720",
+   "nom": "FEUILLETÉ DE MOUSSE VANILLE DE MADAGASCAR — LA LAITIÈRE",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "1,25 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/424221b53e45dd8fbcf6e033388e3293",
+   "description": "3 + 1 pot offert (228 g).\nLe kg : 5,48 €.\nÉgalement disponible au même prix : Chocolat, Saveur pistache ou Chocolat noir (Transformé en France).",
+   "rayon_leclerc": ""
   },
   {
    "id": "p4565405a",
@@ -8429,6 +10990,27 @@
    "rayon_leclerc": "Trafic"
   },
   {
+   "id": "p87a74994",
+   "nom": "HUITRE CREUSE DE BRETAGNE SPECIALE N3 — NOS RÉGIONS ONT DU TALENT",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "15,97 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/7cf2e6d941b3cc3c3d829341423b2a86",
+   "description": "24 huîtres minimum\n2 kg.Le kg : 7,99 €.",
+   "rayon_leclerc": "Panier Frais"
+  },
+  {
    "id": "p2c7b896d",
    "nom": "Homard américain cuit",
    "remise": "",
@@ -8441,11 +11023,11 @@
    "magasins": [
     "houlme"
    ],
-   "du": "2026-12-22",
-   "au": "2027-01-02",
-   "catalogue": "Les réveillons",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/b335f9ca3ee3e9f0960af272edef1162",
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/da780be16fb00390eae39d242d4df790",
    "description": "Pièce de 300 g minimum.",
    "rayon_leclerc": "Panier Frais"
   },
@@ -8576,6 +11158,27 @@
    "rayon_leclerc": "Trafic"
   },
   {
+   "id": "pfa6ca45e",
+   "nom": "LE FONDANT NORMAND 22% MAT. GR. — E.GRAINDORGE",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "3,99 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/233dcb84d4a3952ecb5d3a135871be22",
+   "description": "Au lait thermisé de vache.\n270 g.\nLe kg : 14,78 €.",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "p42145eed",
    "nom": "LE NOISETIER — AOSTE",
    "remise": "",
@@ -8660,6 +11263,27 @@
    "rayon_leclerc": "Trafic"
   },
   {
+   "id": "pc3c63a9c",
+   "nom": "Le festif fines et fondantes serrano STG maxi format — AOSTE",
+   "remise": "Ticket -34 %",
+   "remise_detail": "34 % du prix crédités en Ticket E.Leclerc, soit 3,02 € : le produit vous revient à 5,85 €. Le montant est crédité sur votre carte E.Leclerc, à utiliser lors d'un prochain passage en magasin.",
+   "remise_pct": 34,
+   "prix": "8,87 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/5c772f7ff198a297f26d40ca14268e36",
+   "description": "16 tranches environ.\n270 g.Le kg : 32,85 €.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
    "id": "pc913cbba",
    "nom": "MENU DÉLICE",
    "remise": "",
@@ -8741,6 +11365,27 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/f477819aa87013c38c2d0601c6627169",
    "description": "1ÈRE ENTRÉE\nTranche de foie gras de canard (30% morceaux) (40 g)\n2ÈME ENTRÉE\nCoquille Saint-Jacques* à la Normande (150 g)\nPLAT (1 plat à choisir parmi les 2 suivants)\n• Chapon sauce foie gras (180 g) ou\n• Duo de saumons & crevettes, sauce crémée au bouillon de coquillages (160 g)\nACCOMPAGNEMENT (1 accompagnement à choisir parmi les 2 suivants)\n• Écrasé de carottes au cumin (100 g) ou\n• Écrasé de pommes de terre au beurre d’Isigny (110 g)\nEspèce et origine des noix de Saint-Jacques : Zygochlamys patagonica (Argentine).",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p3e5a961b",
+   "nom": "MEULE DU BESAC 30% MAT. GR.",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "3,00 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/86f47996a2534bc7c62663742eb370ff",
+   "description": "Au lait pasteurisé de vache.\n190 g.\nLe kg : 15,79 €.\nÉgalement disponible au même prix en différentes variétés.",
    "rayon_leclerc": ""
   },
   {
@@ -8846,6 +11491,27 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/3a796af3e595a283bfb688531ea145dc",
    "description": "12 rouleaux + 6 offerts.",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p06def0fb",
+   "nom": "PAPIER HYGIÉNIQUE COUSSINÉ — KLEENEX",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "13,49 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/cf90c589c213a6ebaab1bcfb5af63728",
+   "description": "28 rouleaux + 12 offerts (40 rouleaux).",
    "rayon_leclerc": ""
   },
   {
@@ -9185,6 +11851,27 @@
    "rayon_leclerc": "Trafic"
   },
   {
+   "id": "p1bd13c26",
+   "nom": "SUPRÊME SAVEUR CHEDDAR VÉGAN — VIOLIFE",
+   "remise": "Ticket -34 %",
+   "remise_detail": "34 % du prix crédités en Ticket E.Leclerc, soit 1,21 € : le produit vous revient à 2,35 €. Le montant est crédité sur votre carte E.Leclerc, à utiliser lors d'un prochain passage en magasin.",
+   "remise_pct": 34,
+   "prix": "3,56 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/52d9eabeabe6b3e9f0763a5cfc0f740a",
+   "description": "200 g.\nLe kg : 17,80 €.",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "p7fc998a8",
    "nom": "SUR LES PRODUITS PRÉSENTS EN MAGASIN DE LA GAMME \"AIRWAVES\" — AIRWAVES",
    "remise": "2e à -60 %",
@@ -9227,6 +11914,153 @@
    "rayon_leclerc": "Trafic"
   },
   {
+   "id": "p2827a1eb",
+   "nom": "SUR LES PRODUITS PRÉSENTS EN MAGASIN DE LA GAMME \"BADOIT\". — BADOIT",
+   "remise": "2e à -50 %",
+   "remise_detail": "Le 2e produit identique à -50 % : 2 pour 5,42 € au lieu de 7,22 € (soit -25 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 25,
+   "prix": "3,61 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/3d1163f915448e08ed5d3f5789d9e728",
+   "description": "6 x 1 L (6 L).Le L : 0,60 €.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "pbadaf821",
+   "nom": "SUR LES PRODUITS PRÉSENTS EN MAGASIN DE LA GAMME \"CIDOU\".",
+   "remise": "Produits offerts",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "0,00 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/b83d06adf476b9895d7d6ef43f3fb59b",
+   "description": "",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p9bf06319",
+   "nom": "SUR LES PRODUITS PRÉSENTS EN MAGASIN DE LA GAMME CACAHUETES \"TOKAPI\" — TOKAPI",
+   "remise": "Ticket -20 %",
+   "remise_detail": "20 % du prix crédités en Ticket E.Leclerc, soit 0,28 € : le produit vous revient à 1,10 €. Le montant est crédité sur votre carte E.Leclerc, à utiliser lors d'un prochain passage en magasin.",
+   "remise_pct": 20,
+   "prix": "1,38 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/8cefcc202c342dd08eecd1aa4c73dcb5",
+   "description": "500 g.Le kg : 2,76 €.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "p06d5b477",
+   "nom": "SUR LES PRODUITS PRÉSENTS EN MAGASIN DE LA GAMME “CREAM HEROES”",
+   "remise": "Remise immédiate",
+   "remise_detail": "Remise déduite directement en caisse.",
+   "remise_pct": 0,
+   "prix": "0,00 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/f68ff563503f7a088348a1a400ba09ef",
+   "description": "",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p539c3291",
+   "nom": "SUR LES PRODUITS PRÉSENTS EN MAGASIN DE LA GAMME “GLADE”.",
+   "remise": "Ticket -40 %",
+   "remise_detail": "40 % du prix crédités en Ticket E.Leclerc. Le montant est crédité sur votre carte E.Leclerc, à utiliser lors d'un prochain passage en magasin.",
+   "remise_pct": 40,
+   "prix": "0,00 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/20454f5f77209b962a2921ec89b06cd8",
+   "description": "",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "p19233bd3",
+   "nom": "SUR LES PRODUITS PRÉSENTS EN MAGASIN DE LA GAMME “HÉ! MATÉ”",
+   "remise": "Remise immédiate",
+   "remise_detail": "Remise déduite directement en caisse.",
+   "remise_pct": 0,
+   "prix": "0,00 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/94f6c6589591f5cd7a831eada2a4e55a",
+   "description": "",
+   "rayon_leclerc": ""
+  },
+  {
+   "id": "pdef88192",
+   "nom": "SUR LES PRODUITS PRÉSENTS EN MAGASIN DE LA GAMME “LES ARRANGÉS DIVINS”",
+   "remise": "Remise immédiate",
+   "remise_detail": "Remise déduite directement en caisse.",
+   "remise_pct": 0,
+   "prix": "0,00 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/dddb29d2efe4b03145f9087aa7034cf2",
+   "description": "",
+   "rayon_leclerc": ""
+  },
+  {
    "id": "pbdead2d6",
    "nom": "SUR LES PRODUITS PRÉSENTS EN MAGASIN DE LA GAMME “X-TENSE”. — X-TENSE",
    "remise": "Ticket -20 %",
@@ -9267,6 +12101,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/b617a2d35dcdb9255d7f4ba917f24429",
    "description": "Au lait de vache pasteurisé.\n150 g.Le kg : 13,27 €.Par 2 (300 g) : 2,79 € au lieu de 3,98 €.Le kg : 9,30 €.\nEgalement disponible au même prix : Léger 8% Mat.Gr. , Sel réduit -25% 17% Mat.Gr. Ou Bio 22% Mat.Gr.",
    "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "pf2e1e76a",
+   "nom": "TRANCHES PROTÉINÉES SUPRÊME SAVEUR CHEDDAR VÉGAN — VIOLIFE",
+   "remise": "Ticket -34 %",
+   "remise_detail": "34 % du prix crédités en Ticket E.Leclerc, soit 0,86 € : le produit vous revient à 1,66 €. Le montant est crédité sur votre carte E.Leclerc, à utiliser lors d'un prochain passage en magasin.",
+   "remise_pct": 34,
+   "prix": "2,52 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/344fb43c624e76c62fe3592939bb761b",
+   "description": "140 g.\nLe kg : 18 €.\nÉgalement disponible au même prix : Tranches saveur cheddar (200 g) (le kg : 12,60 €) ou Tranches saveur emmental (200 g) (le kg : 12,60 €) (Origine Grèce).",
+   "rayon_leclerc": ""
   },
   {
    "id": "p6f941652",
@@ -9353,6 +12208,27 @@
    "rayon_leclerc": "Trafic"
   },
   {
+   "id": "pb7a7465f",
+   "nom": "VINAIGRETTE LÉGÈRE — MAILLE",
+   "remise": "2e à -60 %",
+   "remise_detail": "Le 2e produit identique à -60 % : 2 pour 4,13 € au lieu de 5,90 € (soit -30 % sur le lot). Avantage appliqué en caisse.",
+   "remise_pct": 30,
+   "prix": "2,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/faff9feda5b856f1f8c0e292022f1f7c",
+   "description": "Basilic, Huile de sésame & sauce soja ou Agrumes miel\n36 cl.Le L : 8,19 €.Par 2 (72 CL) : 4,13 € au lieu de 5,90 €.Le L : 5,74 €.",
+   "rayon_leclerc": "Trafic"
+  },
+  {
    "id": "pa8d6fbce",
    "nom": "ÉCRIN DE CHAPON",
    "remise": "",
@@ -9393,6 +12269,27 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/29f25678dcedbd9470321debf5fbab57",
    "description": "150 g.Le kg : 12,60 €.Par 2 (300 g) : 2,49 € au lieu de 3,78 €.Le kg : 8,30 €.\nDifférentes variétés.",
    "rayon_leclerc": "Trafic"
+  },
+  {
+   "id": "p73875b52",
+   "nom": "“VACHE QUI RIT” ORIGINAL 19% MAT. GR.",
+   "remise": "",
+   "remise_detail": "",
+   "remise_pct": 0,
+   "prix": "3,83 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "autre",
+   "magasins": [
+    "houlme"
+   ],
+   "du": "2026-12-29",
+   "au": "2027-01-09",
+   "catalogue": "Épiphanie et fromages",
+   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/6bfd93204b9cbb741690ec93241f0e3b",
+   "description": "Au lait pasteurisé de vache.\n24 portions + 8 offertes (512 g).\nLe kg : 7,48 €.",
+   "rayon_leclerc": ""
   },
   {
    "id": "l5cbee0c6",
@@ -13796,7 +16693,7 @@
    "au": "2026-12-29",
    "catalogue": "Les affaires du moment",
    "catalogue_url": "https://www.action.com/fr-fr/p/2539524/housse-pour-mange-debout/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/38631931.webp",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2539524_8721461477874-111_01_i3xrjz.webp",
    "description": "Ø 80 x 110 cm | 3,99 €/m2",
    "detail": "Ø 80 x 110 cm",
    "rayon_leclerc": "",
@@ -16487,7 +19384,7 @@
    "au": "2026-12-29",
    "catalogue": "Les affaires du moment",
    "catalogue_url": "https://www.action.com/fr-fr/p/2581630/rideau-de-fete/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2581630_8715275410011-111_01_fdgv20.webp",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2581630_8715275412565-111_01_gmts5n.webp",
    "description": "200 x 100 cm | diverses variantes | 0,79 €/pce",
    "detail": "200 x 100 cm | diverses variantes",
    "rayon_leclerc": "",
@@ -17084,6 +19981,86 @@
  ],
  "recettes": [
   {
+   "id": "rea8f9761",
+   "titre": "Salade niçoise",
+   "temps_min": 20,
+   "personnes": 4,
+   "nb_promos": 5,
+   "prix_revient": "8,76 €",
+   "prix_par_personne": "2,19 €",
+   "economie": "2,42 €",
+   "prix_approximatif": true,
+   "images": [
+    "https://nos-catalogues-promos-v2.e.leclerc/media/9999eeddc6b3b5b58f6c39c660013b9f",
+    "https://nos-catalogues-promos-v2.e.leclerc/media/ef564dbe502f70ae45180ba85825a5ca",
+    "https://nos-catalogues-promos-v2.e.leclerc/media/aba93256bcdf356d0680a90d67f93427"
+   ],
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Salade_ni%C3%A7oise_001.jpg/960px-Salade_ni%C3%A7oise_001.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "photo_credit": "Photo : Wikimédia Commons",
+   "note_prix": "Prix de revient approximatif : les ingrédients hors promo sont estimés (moyennes Open Prices ou estimations), sauf ceux relevés sur vos tickets de caisse.",
+   "ingredients": [
+    {
+     "nom": "Thon en boîte",
+     "quantite": "2 boîtes",
+     "promo_id": "p940c758c",
+     "en_promo": true,
+     "prix": "2,80 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    },
+    {
+     "nom": "Œufs",
+     "quantite": "4",
+     "promo_id": "",
+     "en_promo": false,
+     "prix": "1,20 €",
+     "prix_approximatif": true,
+     "prix_source": "estimation"
+    },
+    {
+     "nom": "Tomates",
+     "quantite": "4",
+     "promo_id": "l4dd37bb6",
+     "en_promo": true,
+     "prix": "1,58 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    },
+    {
+     "nom": "Haricots verts",
+     "quantite": "300 g",
+     "promo_id": "p500b9d5d",
+     "en_promo": true,
+     "prix": "1,20 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    },
+    {
+     "nom": "Olives",
+     "quantite": "80 g",
+     "promo_id": "p3a7dccf2",
+     "en_promo": true,
+     "prix": "0,78 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    },
+    {
+     "nom": "Salade",
+     "quantite": "1",
+     "promo_id": "l9707471f",
+     "en_promo": true,
+     "prix": "1,20 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    }
+   ],
+   "etapes": [
+    "Cuire les œufs 10 min et les haricots 8 min.",
+    "Disposer salade, tomates, haricots, thon, œufs et olives.",
+    "Assaisonner de vinaigrette."
+   ]
+  },
+  {
    "id": "rb86ab510",
    "titre": "Croque-monsieur et salade",
    "temps_min": 20,
@@ -17155,82 +20132,134 @@
    ]
   },
   {
-   "id": "rea8f9761",
-   "titre": "Salade niçoise",
+   "id": "r3fccd587",
+   "titre": "Salade de pâtes au thon",
    "temps_min": 20,
    "personnes": 4,
    "nb_promos": 4,
-   "prix_revient": "9,96 €",
-   "prix_par_personne": "2,49 €",
-   "economie": "1,22 €",
+   "prix_revient": "5,86 €",
+   "prix_par_personne": "1,47 €",
+   "economie": "2,13 €",
    "prix_approximatif": true,
    "images": [
-    "https://nos-catalogues-promos-v2.e.leclerc/media/ef564dbe502f70ae45180ba85825a5ca",
-    "https://nos-catalogues-promos-v2.e.leclerc/media/aba93256bcdf356d0680a90d67f93427"
+    "https://nos-catalogues-promos-v2.e.leclerc/media/c83267bd05c6c50393eb66b4be621010",
+    "https://nos-catalogues-promos-v2.e.leclerc/media/9999eeddc6b3b5b58f6c39c660013b9f",
+    "https://nos-catalogues-promos-v2.e.leclerc/media/c101b1ea160239d9adc0c759e665fb6f"
    ],
-   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Salade_ni%C3%A7oise_001.jpg/960px-Salade_ni%C3%A7oise_001.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Pasta_salad_closeup.JPG/960px-Pasta_salad_closeup.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "photo_credit": "Photo : Wikimédia Commons",
    "note_prix": "Prix de revient approximatif : les ingrédients hors promo sont estimés (moyennes Open Prices ou estimations), sauf ceux relevés sur vos tickets de caisse.",
    "ingredients": [
     {
-     "nom": "Thon en boîte",
-     "quantite": "2 boîtes",
-     "promo_id": "",
-     "en_promo": false,
-     "prix": "4,00 €",
+     "nom": "Pâtes",
+     "quantite": "300 g",
+     "promo_id": "p9b7671d3",
+     "en_promo": true,
+     "prix": "0,47 €",
      "prix_approximatif": true,
-     "prix_source": "estimation"
+     "prix_source": "promo"
     },
     {
-     "nom": "Œufs",
-     "quantite": "4",
-     "promo_id": "",
-     "en_promo": false,
-     "prix": "1,20 €",
+     "nom": "Thon",
+     "quantite": "2 boîtes",
+     "promo_id": "p940c758c",
+     "en_promo": true,
+     "prix": "2,80 €",
      "prix_approximatif": true,
-     "prix_source": "estimation"
+     "prix_source": "promo"
     },
     {
      "nom": "Tomates",
-     "quantite": "4",
+     "quantite": "3",
      "promo_id": "l4dd37bb6",
      "en_promo": true,
-     "prix": "1,58 €",
+     "prix": "1,19 €",
      "prix_approximatif": true,
      "prix_source": "promo"
     },
     {
-     "nom": "Haricots verts",
-     "quantite": "300 g",
-     "promo_id": "p500b9d5d",
-     "en_promo": true,
+     "nom": "Maïs",
+     "quantite": "1 boîte",
+     "promo_id": "",
+     "en_promo": false,
      "prix": "1,20 €",
      "prix_approximatif": true,
-     "prix_source": "promo"
+     "prix_source": "estimation"
     },
     {
-     "nom": "Olives",
-     "quantite": "80 g",
-     "promo_id": "p3a7dccf2",
+     "nom": "Mayonnaise",
+     "quantite": "3 c. à soupe",
+     "promo_id": "pae7fa628",
      "en_promo": true,
-     "prix": "0,78 €",
-     "prix_approximatif": true,
-     "prix_source": "promo"
-    },
-    {
-     "nom": "Salade",
-     "quantite": "1",
-     "promo_id": "l9707471f",
-     "en_promo": true,
-     "prix": "1,20 €",
+     "prix": "0,21 €",
      "prix_approximatif": true,
      "prix_source": "promo"
     }
    ],
    "etapes": [
-    "Cuire les œufs 10 min et les haricots 8 min.",
-    "Disposer salade, tomates, haricots, thon, œufs et olives.",
-    "Assaisonner de vinaigrette."
+    "Cuire et refroidir les pâtes.",
+    "Mélanger avec thon, tomates en dés, maïs et mayonnaise."
+   ]
+  },
+  {
+   "id": "rdb3a449d",
+   "titre": "Saucisses, purée maison",
+   "temps_min": 35,
+   "personnes": 4,
+   "nb_promos": 4,
+   "prix_revient": "7,32 €",
+   "prix_par_personne": "1,83 €",
+   "economie": "0,96 €",
+   "prix_approximatif": true,
+   "images": [
+    "https://nos-catalogues-promos-v2.e.leclerc/media/842b91049f5446377046dc55ae507b5f",
+    "https://nos-catalogues-promos-v2.e.leclerc/media/9cc6be6b07c1c67d42359f0c426308d8",
+    "https://nos-catalogues-promos-v2.e.leclerc/media/fbefbc94820fea074e3bc7838e652c1d"
+   ],
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/68/Bangers_and_mash_1.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "photo_credit": "Photo : Wikimédia Commons",
+   "note_prix": "Prix de revient approximatif : les ingrédients hors promo sont estimés (moyennes Open Prices ou estimations), sauf ceux relevés sur vos tickets de caisse.",
+   "ingredients": [
+    {
+     "nom": "Saucisses",
+     "quantite": "8",
+     "promo_id": "pde747c82",
+     "en_promo": true,
+     "prix": "3,98 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    },
+    {
+     "nom": "Pommes de terre",
+     "quantite": "1 kg",
+     "promo_id": "p208aa7dc",
+     "en_promo": true,
+     "prix": "2,75 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    },
+    {
+     "nom": "Lait",
+     "quantite": "20 cl",
+     "promo_id": "p57158814",
+     "en_promo": true,
+     "prix": "0,25 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    },
+    {
+     "nom": "Beurre",
+     "quantite": "40 g",
+     "promo_id": "p63435f74",
+     "en_promo": true,
+     "prix": "0,33 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    }
+   ],
+   "etapes": [
+    "Cuire les pommes de terre 20 min, les écraser avec le lait chaud et le beurre.",
+    "Cuire les saucisses à la poêle 15 min en les retournant."
    ]
   },
   {
@@ -17239,13 +20268,13 @@
    "temps_min": 20,
    "personnes": 4,
    "nb_promos": 4,
-   "prix_revient": "9,87 €",
-   "prix_par_personne": "2,47 €",
-   "economie": "0,54 €",
+   "prix_revient": "9,56 €",
+   "prix_par_personne": "2,39 €",
+   "economie": "0,84 €",
    "prix_approximatif": true,
    "images": [
     "https://nos-catalogues-promos-v2.e.leclerc/media/5229dee641e7d0706b0eb45a5ea07149",
-    "https://nos-catalogues-promos-v2.e.leclerc/media/07751ac246f4d6a4029b81b57684f7b5",
+    "https://nos-catalogues-promos-v2.e.leclerc/media/c83267bd05c6c50393eb66b4be621010",
     "https://nos-catalogues-promos-v2.e.leclerc/media/5b3ba0dcef1d0268ac0eb131b182f0c0"
    ],
    "photo": "",
@@ -17264,9 +20293,9 @@
     {
      "nom": "Pâtes",
      "quantite": "400 g",
-     "promo_id": "p307c8887",
+     "promo_id": "p9b7671d3",
      "en_promo": true,
-     "prix": "0,93 €",
+     "prix": "0,62 €",
      "prix_approximatif": true,
      "prix_source": "promo"
     },
@@ -17293,6 +20322,148 @@
     "Cuire les pâtes.",
     "Couper le saumon en dés, le cuire 3 min dans la crème.",
     "Ajouter le zeste de citron, mélanger avec les pâtes."
+   ]
+  },
+  {
+   "id": "r57cb2754",
+   "titre": "Salade de fruits frais",
+   "temps_min": 15,
+   "personnes": 4,
+   "nb_promos": 4,
+   "prix_revient": "6,35 €",
+   "prix_par_personne": "1,59 €",
+   "economie": "0,13 €",
+   "prix_approximatif": true,
+   "images": [
+    "https://nos-catalogues-promos-v2.e.leclerc/media/9a3b6eddffec6c60aeb42f5b1fe169fa",
+    "https://nos-catalogues-promos-v2.e.leclerc/media/316fa8752bc9f81af797869447d256e2",
+    "https://nos-catalogues-promos-v2.e.leclerc/media/2ed4744e18b4979e472ce719e7b0a4f8"
+   ],
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Fruitsalad_2.jpg/960px-Fruitsalad_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "photo_credit": "Photo : Wikimédia Commons",
+   "note_prix": "Prix de revient approximatif : les ingrédients hors promo sont estimés (moyennes Open Prices ou estimations), sauf ceux relevés sur vos tickets de caisse.",
+   "ingredients": [
+    {
+     "nom": "Oranges",
+     "quantite": "2",
+     "promo_id": "p7241d453",
+     "en_promo": true,
+     "prix": "1,16 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    },
+    {
+     "nom": "Bananes",
+     "quantite": "2",
+     "promo_id": "",
+     "en_promo": false,
+     "prix": "0,60 €",
+     "prix_approximatif": true,
+     "prix_source": "open_prices"
+    },
+    {
+     "nom": "Kiwis",
+     "quantite": "3",
+     "promo_id": "pd89582f8",
+     "en_promo": true,
+     "prix": "1,32 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    },
+    {
+     "nom": "Pommes",
+     "quantite": "2",
+     "promo_id": "l4fe7b5aa",
+     "en_promo": true,
+     "prix": "0,77 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    },
+    {
+     "nom": "Raisin",
+     "quantite": "1 grappe",
+     "promo_id": "p5e85551e",
+     "en_promo": true,
+     "prix": "2,50 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    }
+   ],
+   "etapes": [
+    "Éplucher et couper tous les fruits.",
+    "Arroser d'un jus d'orange, servir frais."
+   ]
+  },
+  {
+   "id": "r44f8662a",
+   "titre": "Croziflette",
+   "temps_min": 40,
+   "personnes": 4,
+   "nb_promos": 3,
+   "prix_revient": "10,66 €",
+   "prix_par_personne": "2,66 €",
+   "economie": "1,09 €",
+   "prix_approximatif": true,
+   "images": [
+    "https://nos-catalogues-promos-v2.e.leclerc/media/c83267bd05c6c50393eb66b4be621010",
+    "https://nos-catalogues-promos-v2.e.leclerc/media/925bb1b883382f1a2437759e9c508579",
+    "https://nos-catalogues-promos-v2.e.leclerc/media/5b3ba0dcef1d0268ac0eb131b182f0c0"
+   ],
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Tartiflette.jpg/960px-Tartiflette.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "photo_credit": "Photo : Wikimédia Commons",
+   "note_prix": "Prix de revient approximatif : les ingrédients hors promo sont estimés (moyennes Open Prices ou estimations), sauf ceux relevés sur vos tickets de caisse.",
+   "ingredients": [
+    {
+     "nom": "Crozets ou pâtes",
+     "quantite": "400 g",
+     "promo_id": "p9b7671d3",
+     "en_promo": true,
+     "prix": "1,61 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    },
+    {
+     "nom": "Reblochon",
+     "quantite": "1",
+     "promo_id": "",
+     "en_promo": false,
+     "prix": "6,00 €",
+     "prix_approximatif": true,
+     "prix_source": "estimation"
+    },
+    {
+     "nom": "Lardons",
+     "quantite": "200 g",
+     "promo_id": "",
+     "en_promo": false,
+     "prix": "1,83 €",
+     "prix_approximatif": true,
+     "prix_source": "open_prices"
+    },
+    {
+     "nom": "Oignon",
+     "quantite": "1",
+     "promo_id": "p3db3c552",
+     "en_promo": true,
+     "prix": "0,32 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    },
+    {
+     "nom": "Crème fraîche",
+     "quantite": "20 cl",
+     "promo_id": "pa22348f1",
+     "en_promo": true,
+     "prix": "0,90 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    }
+   ],
+   "etapes": [
+    "Cuire les crozets.",
+    "Faire revenir oignon et lardons, ajouter la crème.",
+    "Mélanger avec les crozets dans un plat, couvrir de reblochon.",
+    "Gratiner 15 min à 200 °C."
    ]
   },
   {
@@ -17356,110 +20527,102 @@
    ]
   },
   {
-   "id": "r3fccd587",
-   "titre": "Salade de pâtes au thon",
-   "temps_min": 20,
+   "id": "re59b2557",
+   "titre": "Crumble aux pommes",
+   "temps_min": 45,
    "personnes": 4,
    "nb_promos": 3,
-   "prix_revient": "7,29 €",
-   "prix_par_personne": "1,82 €",
-   "economie": "0,70 €",
+   "prix_revient": "3,16 €",
+   "prix_par_personne": "0,79 €",
+   "economie": "0,72 €",
    "prix_approximatif": true,
    "images": [
-    "https://nos-catalogues-promos-v2.e.leclerc/media/07751ac246f4d6a4029b81b57684f7b5",
-    "https://nos-catalogues-promos-v2.e.leclerc/media/c101b1ea160239d9adc0c759e665fb6f"
+    "https://nos-catalogues-promos-v2.e.leclerc/media/854bc6e17a404d4c4f1eaa0ae50b7b99",
+    "https://nos-catalogues-promos-v2.e.leclerc/media/c5b7f58988008f8816229a286a70720f"
    ],
-   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Pasta_salad_closeup.JPG/960px-Pasta_salad_closeup.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Crumble_%C3%A0_la_rhubarbe.jpg/960px-Crumble_%C3%A0_la_rhubarbe.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "photo_credit": "Photo : Wikimédia Commons",
    "note_prix": "Prix de revient approximatif : les ingrédients hors promo sont estimés (moyennes Open Prices ou estimations), sauf ceux relevés sur vos tickets de caisse.",
    "ingredients": [
     {
-     "nom": "Pâtes",
-     "quantite": "300 g",
-     "promo_id": "p307c8887",
+     "nom": "Pommes",
+     "quantite": "6",
+     "promo_id": "l4fe7b5aa",
      "en_promo": true,
-     "prix": "0,70 €",
+     "prix": "2,29 €",
      "prix_approximatif": true,
      "prix_source": "promo"
     },
     {
-     "nom": "Thon",
-     "quantite": "2 boîtes",
+     "nom": "Farine",
+     "quantite": "100 g",
      "promo_id": "",
      "en_promo": false,
-     "prix": "4,00 €",
+     "prix": "0,15 €",
      "prix_approximatif": true,
-     "prix_source": "estimation"
+     "prix_source": "open_prices"
     },
     {
-     "nom": "Tomates",
-     "quantite": "3",
-     "promo_id": "l4dd37bb6",
+     "nom": "Beurre",
+     "quantite": "80 g",
+     "promo_id": "p63435f74",
      "en_promo": true,
-     "prix": "1,19 €",
+     "prix": "0,67 €",
      "prix_approximatif": true,
      "prix_source": "promo"
     },
     {
-     "nom": "Maïs",
-     "quantite": "1 boîte",
-     "promo_id": "",
-     "en_promo": false,
-     "prix": "1,20 €",
-     "prix_approximatif": true,
-     "prix_source": "estimation"
-    },
-    {
-     "nom": "Mayonnaise",
-     "quantite": "3 c. à soupe",
-     "promo_id": "pae7fa628",
+     "nom": "Sucre",
+     "quantite": "80 g",
+     "promo_id": "p71386bc5",
      "en_promo": true,
-     "prix": "0,21 €",
+     "prix": "0,05 €",
      "prix_approximatif": true,
      "prix_source": "promo"
     }
    ],
    "etapes": [
-    "Cuire et refroidir les pâtes.",
-    "Mélanger avec thon, tomates en dés, maïs et mayonnaise."
+    "Couper les pommes en dés dans un plat.",
+    "Sabler farine, sucre et beurre du bout des doigts.",
+    "Recouvrir les pommes, cuire 30 min à 180 °C."
    ]
   },
   {
-   "id": "r2f29391e",
-   "titre": "Gratin de pâtes au jambon",
-   "temps_min": 35,
+   "id": "r26c4c8e0",
+   "titre": "Poulet à la crème et aux champignons",
+   "temps_min": 30,
    "personnes": 4,
    "nb_promos": 3,
-   "prix_revient": "4,64 €",
-   "prix_par_personne": "1,16 €",
+   "prix_revient": "13,96 €",
+   "prix_par_personne": "3,49 €",
    "economie": "0,30 €",
    "prix_approximatif": true,
    "images": [
-    "https://nos-catalogues-promos-v2.e.leclerc/media/07751ac246f4d6a4029b81b57684f7b5",
-    "https://nos-catalogues-promos-v2.e.leclerc/media/94858dcc8ba15e29181513fc59f38cf8",
-    "https://nos-catalogues-promos-v2.e.leclerc/media/5b3ba0dcef1d0268ac0eb131b182f0c0"
+    "https://nos-catalogues-promos-v2.e.leclerc/media/5b3ba0dcef1d0268ac0eb131b182f0c0",
+    "https://nos-catalogues-promos-v2.e.leclerc/media/925bb1b883382f1a2437759e9c508579",
+    "https://nos-catalogues-promos-v2.e.leclerc/media/dabe441c0f476aec3832825e64b7c07f"
    ],
-   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Original_Mac_n_Cheese_.jpg/960px-Original_Mac_n_Cheese_.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Poulet_Gaston_G%C3%A9rard_03.jpg/960px-Poulet_Gaston_G%C3%A9rard_03.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "photo_credit": "Photo : Wikimédia Commons",
    "note_prix": "Prix de revient approximatif : les ingrédients hors promo sont estimés (moyennes Open Prices ou estimations), sauf ceux relevés sur vos tickets de caisse.",
    "ingredients": [
     {
-     "nom": "Pâtes",
-     "quantite": "400 g",
-     "promo_id": "p307c8887",
-     "en_promo": true,
-     "prix": "0,93 €",
+     "nom": "Filets de poulet",
+     "quantite": "600 g",
+     "promo_id": "",
+     "en_promo": false,
+     "prix": "8,23 €",
      "prix_approximatif": true,
-     "prix_source": "promo"
+     "prix_source": "open_prices"
     },
     {
-     "nom": "Jambon blanc",
-     "quantite": "4 tranches",
-     "promo_id": "p36fd41cc",
-     "en_promo": true,
-     "prix": "2,00 €",
+     "nom": "Champignons de Paris",
+     "quantite": "400 g",
+     "promo_id": "",
+     "en_promo": false,
+     "prix": "3,19 €",
      "prix_approximatif": true,
-     "prix_source": "promo"
+     "prix_source": "open_prices"
     },
     {
      "nom": "Crème fraîche",
@@ -17471,56 +20634,13 @@
      "prix_source": "promo"
     },
     {
-     "nom": "Emmental râpé",
-     "quantite": "100 g",
-     "promo_id": "",
-     "en_promo": false,
-     "prix": "0,82 €",
-     "prix_approximatif": true,
-     "prix_source": "open_prices"
-    }
-   ],
-   "etapes": [
-    "Cuire les pâtes.",
-    "Mélanger avec le jambon coupé et la crème, saler, poivrer.",
-    "Couvrir de fromage et gratiner 15 min à 200 °C."
-   ]
-  },
-  {
-   "id": "r1d31c3f3",
-   "titre": "Pavés de saumon, riz et brocolis",
-   "temps_min": 25,
-   "personnes": 4,
-   "nb_promos": 3,
-   "prix_revient": "18,44 €",
-   "prix_par_personne": "4,61 €",
-   "economie": "0,16 €",
-   "prix_approximatif": true,
-   "images": [
-    "https://nos-catalogues-promos-v2.e.leclerc/media/5229dee641e7d0706b0eb45a5ea07149",
-    "https://nos-catalogues-promos-v2.e.leclerc/media/dabe441c0f476aec3832825e64b7c07f"
-   ],
-   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Sashimi_-_Maguro_Restaurant%2C_Bangna%2C_Bangkok_%2844856596864%29.jpg/960px-Sashimi_-_Maguro_Restaurant%2C_Bangna%2C_Bangkok_%2844856596864%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "photo_credit": "Photo : Wikimédia Commons",
-   "note_prix": "Prix de revient approximatif : les ingrédients hors promo sont estimés (moyennes Open Prices ou estimations), sauf ceux relevés sur vos tickets de caisse.",
-   "ingredients": [
-    {
-     "nom": "Pavés de saumon",
-     "quantite": "4",
-     "promo_id": "pd73a0ae7",
+     "nom": "Oignon",
+     "quantite": "1",
+     "promo_id": "p3db3c552",
      "en_promo": true,
-     "prix": "14,00 €",
+     "prix": "0,32 €",
      "prix_approximatif": true,
      "prix_source": "promo"
-    },
-    {
-     "nom": "Brocoli",
-     "quantite": "1",
-     "promo_id": "",
-     "en_promo": false,
-     "prix": "2,80 €",
-     "prix_approximatif": true,
-     "prix_source": "open_prices"
     },
     {
      "nom": "Riz",
@@ -17530,211 +20650,13 @@
      "prix": "1,33 €",
      "prix_approximatif": true,
      "prix_source": "promo"
-    },
-    {
-     "nom": "Citron",
-     "quantite": "1",
-     "promo_id": "l3bcbe3a8",
-     "en_promo": true,
-     "prix": "0,32 €",
-     "prix_approximatif": true,
-     "prix_source": "promo"
     }
    ],
    "etapes": [
-    "Cuire le riz et le brocoli à la vapeur.",
-    "Cuire le saumon 4 min par face à la poêle.",
-    "Arroser de jus de citron."
-   ]
-  },
-  {
-   "id": "rdb3a449d",
-   "titre": "Saucisses, purée maison",
-   "temps_min": 35,
-   "personnes": 4,
-   "nb_promos": 3,
-   "prix_revient": "8,14 €",
-   "prix_par_personne": "2,03 €",
-   "economie": "0,14 €",
-   "prix_approximatif": true,
-   "images": [
-    "https://nos-catalogues-promos-v2.e.leclerc/media/9cc6be6b07c1c67d42359f0c426308d8",
-    "https://nos-catalogues-promos-v2.e.leclerc/media/854bc6e17a404d4c4f1eaa0ae50b7b99"
-   ],
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/68/Bangers_and_mash_1.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "photo_credit": "Photo : Wikimédia Commons",
-   "note_prix": "Prix de revient approximatif : les ingrédients hors promo sont estimés (moyennes Open Prices ou estimations), sauf ceux relevés sur vos tickets de caisse.",
-   "ingredients": [
-    {
-     "nom": "Saucisses",
-     "quantite": "8",
-     "promo_id": "l118df3d3",
-     "en_promo": true,
-     "prix": "4,80 €",
-     "prix_approximatif": true,
-     "prix_source": "promo"
-    },
-    {
-     "nom": "Pommes de terre",
-     "quantite": "1 kg",
-     "promo_id": "p208aa7dc",
-     "en_promo": true,
-     "prix": "2,75 €",
-     "prix_approximatif": true,
-     "prix_source": "promo"
-    },
-    {
-     "nom": "Lait",
-     "quantite": "20 cl",
-     "promo_id": "",
-     "en_promo": false,
-     "prix": "0,25 €",
-     "prix_approximatif": true,
-     "prix_source": "open_prices"
-    },
-    {
-     "nom": "Beurre",
-     "quantite": "40 g",
-     "promo_id": "p63435f74",
-     "en_promo": true,
-     "prix": "0,33 €",
-     "prix_approximatif": true,
-     "prix_source": "promo"
-    }
-   ],
-   "etapes": [
-    "Cuire les pommes de terre 20 min, les écraser avec le lait chaud et le beurre.",
-    "Cuire les saucisses à la poêle 15 min en les retournant."
-   ]
-  },
-  {
-   "id": "r57cb2754",
-   "titre": "Salade de fruits frais",
-   "temps_min": 15,
-   "personnes": 4,
-   "nb_promos": 3,
-   "prix_revient": "6,35 €",
-   "prix_par_personne": "1,59 €",
-   "economie": "0,13 €",
-   "prix_approximatif": true,
-   "images": [
-    "https://nos-catalogues-promos-v2.e.leclerc/media/9a3b6eddffec6c60aeb42f5b1fe169fa",
-    "https://nos-catalogues-promos-v2.e.leclerc/media/f61dbad51f0bfd12c16f306e837453e7"
-   ],
-   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Fruitsalad_2.jpg/960px-Fruitsalad_2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "photo_credit": "Photo : Wikimédia Commons",
-   "note_prix": "Prix de revient approximatif : les ingrédients hors promo sont estimés (moyennes Open Prices ou estimations), sauf ceux relevés sur vos tickets de caisse.",
-   "ingredients": [
-    {
-     "nom": "Oranges",
-     "quantite": "2",
-     "promo_id": "p7241d453",
-     "en_promo": true,
-     "prix": "1,16 €",
-     "prix_approximatif": true,
-     "prix_source": "promo"
-    },
-    {
-     "nom": "Bananes",
-     "quantite": "2",
-     "promo_id": "",
-     "en_promo": false,
-     "prix": "0,60 €",
-     "prix_approximatif": true,
-     "prix_source": "open_prices"
-    },
-    {
-     "nom": "Kiwis",
-     "quantite": "3",
-     "promo_id": "",
-     "en_promo": false,
-     "prix": "1,32 €",
-     "prix_approximatif": true,
-     "prix_source": "open_prices"
-    },
-    {
-     "nom": "Pommes",
-     "quantite": "2",
-     "promo_id": "l4fe7b5aa",
-     "en_promo": true,
-     "prix": "0,77 €",
-     "prix_approximatif": true,
-     "prix_source": "promo"
-    },
-    {
-     "nom": "Raisin",
-     "quantite": "1 grappe",
-     "promo_id": "p30a350df",
-     "en_promo": true,
-     "prix": "2,50 €",
-     "prix_approximatif": true,
-     "prix_source": "promo"
-    }
-   ],
-   "etapes": [
-    "Éplucher et couper tous les fruits.",
-    "Arroser d'un jus d'orange, servir frais."
-   ]
-  },
-  {
-   "id": "rb94947a0",
-   "titre": "Raclette",
-   "temps_min": 20,
-   "personnes": 4,
-   "nb_promos": 3,
-   "prix_revient": "22,76 €",
-   "prix_par_personne": "5,69 €",
-   "economie": "",
-   "prix_approximatif": true,
-   "images": [
-    "https://nos-catalogues-promos-v2.e.leclerc/media/58b6f838dcfd8e794589429a4362f019",
-    "https://nos-catalogues-promos-v2.e.leclerc/media/9cc6be6b07c1c67d42359f0c426308d8",
-    "https://nos-catalogues-promos-v2.e.leclerc/media/94858dcc8ba15e29181513fc59f38cf8"
-   ],
-   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Raclette_20040817_140816.jpg/960px-Raclette_20040817_140816.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "photo_credit": "Photo : Wikimédia Commons",
-   "note_prix": "Prix de revient approximatif : les ingrédients hors promo sont estimés (moyennes Open Prices ou estimations), sauf ceux relevés sur vos tickets de caisse.",
-   "ingredients": [
-    {
-     "nom": "Fromage à raclette",
-     "quantite": "800 g",
-     "promo_id": "pae51bfc2",
-     "en_promo": true,
-     "prix": "10,26 €",
-     "prix_approximatif": true,
-     "prix_source": "promo"
-    },
-    {
-     "nom": "Pommes de terre",
-     "quantite": "1,2 kg",
-     "promo_id": "p208aa7dc",
-     "en_promo": true,
-     "prix": "3,30 €",
-     "prix_approximatif": true,
-     "prix_source": "promo"
-    },
-    {
-     "nom": "Charcuterie",
-     "quantite": "400 g",
-     "promo_id": "p36fd41cc",
-     "en_promo": true,
-     "prix": "7,20 €",
-     "prix_approximatif": true,
-     "prix_source": "promo"
-    },
-    {
-     "nom": "Cornichons",
-     "quantite": "1 bocal",
-     "promo_id": "",
-     "en_promo": false,
-     "prix": "2,00 €",
-     "prix_approximatif": true,
-     "prix_source": "estimation"
-    }
-   ],
-   "etapes": [
-    "Cuire les pommes de terre en robe des champs 25 min.",
-    "Servir avec le fromage fondu à l'appareil, la charcuterie et les cornichons."
+    "Cuire le riz.",
+    "Couper le poulet en morceaux et le dorer 5 min à la poêle.",
+    "Ajouter l'oignon émincé et les champignons tranchés, cuire 10 min.",
+    "Verser la crème, saler, poivrer et laisser mijoter 5 min."
    ]
   }
  ],
@@ -17748,7 +20670,7 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-12-28T14:09",
+   "maj": "2026-12-29T00:23",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
   "alertes": [
@@ -17768,7 +20690,7 @@
   }
  },
  "avertissements": [
-  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f9b408903b0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
-  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f9b40890620>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
+  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7fafd8049880>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
+  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7fafd8049a90>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
  ]
 }
