@@ -1,18 +1,18 @@
 {
  "version": 2,
- "date": "2026-12-20",
+ "date": "2026-12-28",
  "prix": {
   "Pâtes": {
-   "kg": 2.92
+   "kg": 2.32
   },
   "Spaghetti": {
-   "kg": 1.48
+   "kg": 1.55
   },
   "Tagliatelles": {
    "kg": 3.71
   },
   "Crozets ou pâtes": {
-   "kg": 2.92
+   "kg": 2.32
   },
   "Feuilles de lasagne": {
    "kg": 2.58
@@ -30,11 +30,11 @@
    "kg": 1.0
   },
   "Lait": {
-   "l": 1.25
+   "l": 1.27
   },
   "Crème": {
-   "kg": 4.89,
-   "l": 6.8
+   "kg": 4.75,
+   "l": 6.63
   },
   "Beurre": {
    "kg": 11.92
@@ -55,20 +55,20 @@
    "kg": 13.76
   },
   "Lardons": {
-   "kg": 9.18
+   "kg": 9.15
   },
   "Filets de poulet": {
-   "kg": 12.8
+   "kg": 13.71
   },
   "Escalopes de dinde": {
    "kg": 21.13
   },
   "Coulis de tomate": {
-   "kg": 3.89,
+   "kg": 6.17,
    "l": 5.2
   },
   "Sauce tomate": {
-   "kg": 3.89,
+   "kg": 6.17,
    "l": 5.2
   },
   "Lentilles": {
@@ -84,7 +84,7 @@
    "kg": 8.5
   },
   "Olives": {
-   "kg": 14.6
+   "kg": 14.7
   },
   "Pommes de terre": {
    "kg": 2.75,
@@ -98,10 +98,10 @@
    "kg": 7.98
   },
   "Champignons": {
-   "kg": 7.39
+   "kg": 7.98
   },
   "Champignons de Paris": {
-   "kg": 7.39
+   "kg": 7.98
   },
   "Carotte": {
    "kg": 1.99,
@@ -112,12 +112,12 @@
    "piece": 0.2
   },
   "Oignon": {
-   "kg": 2.6,
-   "piece": 0.31
+   "kg": 2.7,
+   "piece": 0.32
   },
   "Oignons": {
-   "kg": 2.6,
-   "piece": 0.31
+   "kg": 2.7,
+   "piece": 0.32
   },
   "Tomates": {
    "kg": 4.99,
