@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-29T21:47",
+ "genere_le": "2026-12-30T12:54",
  "promos_maj_le": "2026-12-29T00:23",
  "magasins": [
   {
@@ -17367,6 +17367,52 @@
    "enseigne": "Action"
   },
   {
+   "id": "a6258ba74",
+   "nom": "Lay's Mama Mia's",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "1,29 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-30",
+   "au": "2027-01-05",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3228324/lay-s-mama-mia-s/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3228324_8710398502292-111_01_lmbxoy.webp",
+   "description": "125 grammes | 10,32 €/kg",
+   "detail": "125 grammes",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "a6eb1907d",
+   "nom": "Legging",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "4,95 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-30",
+   "au": "2027-01-05",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3225994/legging/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225994_5411504316828-110_01_qu7elh.webp",
+   "description": "Tailles S - XL | divers modèles | 4,95 €/pce",
+   "detail": "Tailles S - XL | divers modèles",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
    "id": "a71f2014f",
    "nom": "Parure de lit en satin de coton Hotel Royal",
    "remise": "Affaire de la semaine",
@@ -17386,6 +17432,75 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3222153_8721059212382-111_01_kuco09.webp",
    "description": "220 x 240 cm | Divers modèles | 4,33 €/m2",
    "detail": "220 x 240 cm | Divers modèles",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "aed5bc81a",
+   "nom": "Partybox Haribo Starmix",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "5,49 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "epicerie",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-30",
+   "au": "2027-01-05",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3219734/partybox-haribo-starmix/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3219734_5012035973339-111_01_x1itgh.webp",
+   "description": "800 g | 6,86 €/kg",
+   "detail": "800 g",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "a18c20048",
+   "nom": "Livre de coloriage DécoTime",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "1,49 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-30",
+   "au": "2027-01-05",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3207650/livre-de-coloriage-decotime/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3207650_8721617170932-111_01_lylubv.webp",
+   "description": "Divers modèles | 1,49 €/pce",
+   "detail": "Divers modèles",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
+   "id": "aa8aaa02d",
+   "nom": "Bombe de bain",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "1,29 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-30",
+   "au": "2027-01-05",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/3011467/bombe-de-bain/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3011467_8719238078195-111_01_vxeojh.webp",
+   "description": "Diverses variantes | 12,90 €/kg",
+   "detail": "Diverses variantes",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -17432,29 +17547,6 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3228907_8710398533555-111_01_mddwqn.webp",
    "description": "85 grammes | 10,47 €/kg",
    "detail": "85 grammes",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "a6258ba74",
-   "nom": "Lay's Mama Mia's",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "1,29 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-30",
-   "au": "2027-01-05",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3228324/lay-s-mama-mia-s/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3228324_8710398502292-111_01_lmbxoy.webp",
-   "description": "125 grammes | 10,32 €/kg",
-   "detail": "125 grammes",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -17639,29 +17731,6 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3226050_8718633051567-111_01_jzldfu.webp",
    "description": "27 x 15 x 15 cm | Diverses couleurs | 5,97 €/pce",
    "detail": "27 x 15 x 15 cm | Diverses couleurs",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "a6eb1907d",
-   "nom": "Legging",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "4,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-30",
-   "au": "2027-01-05",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3225994/legging/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3225994_5411504316828-110_01_qu7elh.webp",
-   "description": "Tailles S - XL | divers modèles | 4,95 €/pce",
-   "detail": "Tailles S - XL | divers modèles",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -18379,29 +18448,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "aed5bc81a",
-   "nom": "Partybox Haribo Starmix",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "5,49 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-30",
-   "au": "2027-01-05",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3219734/partybox-haribo-starmix/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3219734_5012035973339-111_01_x1itgh.webp",
-   "description": "800 g | 6,86 €/kg",
-   "detail": "800 g",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "aed56b25c",
    "nom": "Chocolat Sunrice Original 2.0",
    "remise": "Affaire de la semaine",
@@ -18927,29 +18973,6 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3207983_5714988113267-110_01_q7zord.webp",
    "description": "15 x 15 x 6 cm | 1,49 €/pce",
    "detail": "15 x 15 x 6 cm",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "a18c20048",
-   "nom": "Livre de coloriage DécoTime",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "1,49 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-30",
-   "au": "2027-01-05",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3207650/livre-de-coloriage-decotime/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3207650_8721617170932-111_01_lylubv.webp",
-   "description": "Divers modèles | 1,49 €/pce",
-   "detail": "Divers modèles",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -19502,29 +19525,6 @@
    "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3012133_8711568141167-110_01_awgbly.webp",
    "description": "240-en-1 | Diverses couleurs | 5,95 €/pce",
    "detail": "240-en-1 | Diverses couleurs",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
-   "id": "aa8aaa02d",
-   "nom": "Bombe de bain",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "1,29 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-30",
-   "au": "2027-01-05",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/3011467/bombe-de-bain/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/3011467_8719238078195-111_01_vxeojh.webp",
-   "description": "Diverses variantes | 12,90 €/kg",
-   "detail": "Diverses variantes",
    "rayon_leclerc": "",
    "enseigne": "Action"
   },
@@ -20716,7 +20716,7 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-12-29T21:47",
+   "maj": "2026-12-30T12:54",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
   "alertes": [
@@ -20736,7 +20736,8 @@
   }
  },
  "avertissements": [
-  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f561dd27b30>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
-  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f561dd27dd0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
+  "Catalogues Leclerc illisibles : 403 Client Error: Forbidden for url: https://www.e.leclerc/mag/e-leclerc-le-houlme",
+  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7fb5b8e897f0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
+  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7fb5b8e89a90>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
  ]
 }
