@@ -1,7 +1,7 @@
 {
  "version": 1,
- "genere_le": "2026-12-30T21:15",
- "promos_maj_le": "2026-12-29T00:23",
+ "genere_le": "2026-12-31T13:21",
+ "promos_maj_le": "2026-12-31T13:21",
  "magasins": [
   {
    "id": "houlme",
@@ -26,16 +26,6 @@
    ],
    "du": "2026-12-26",
    "au": "2027-01-09"
-  },
-  {
-   "numero": "26G091G/1376",
-   "titre": "Carte traiteur festive",
-   "url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31"
   },
   {
    "numero": "26G129G/1376",
@@ -69,27 +59,6 @@
   }
  ],
  "promos": [
-  {
-   "id": "paa3c2cbd",
-   "nom": "12 MINI BOUDINS BLANCS FEUILLETÉS",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,99 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/3d925e6138c61f5804d758be5715f32c",
-   "description": "240 g.\nLe kg : 20,79 €.",
-   "rayon_leclerc": ""
-  },
   {
    "id": "pa57fb0c1",
    "nom": "16 MINI SAUCISSES COSTUMÉES NATURE, MOUTARDE ET PAVOT",
@@ -130,69 +99,6 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/9a30f07a130d4dbea1b9404b446bd237",
    "description": "280 g.Le kg : 10,32 €.\nÉgalement disponible au même prix : Feuilletés épinards chèvre 300 g (le kg : 9,63 € ) et Feuilletés fromage 240 g (le kg : 12,04 € ).",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p334b2f31",
-   "nom": "4 VERRINES POULET, PESTO DE COURGETTE & CRÈME CITRONNÉE",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "3,65 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/822553eaedf4099c79abe1154e569bc5",
-   "description": "160 g.\nLe kg : 22,81 €.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "pc13d0cb2",
-   "nom": "5 Mini Burgers bloc de foie gras de canard et 5 saumon — PASO",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "10,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/988d045a584d46a668733682267dd87d",
-   "description": "330 g.Le kg : 33,03 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pe23efbbd",
-   "nom": "5 Mini Burgers cheese et 5 bloc de foie gras de canard — PASO",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "10,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/2757ce0fd894ca3f3893a887ac79bd3c",
-   "description": "380 g.Le kg : 28,68 €.",
    "rayon_leclerc": "Trafic"
   },
   {
@@ -238,27 +144,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "p364b189d",
-   "nom": "6 VERRINES SAUMON, DÉLICE D’AVOCAT, FROMAGE FRAIS",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "6,80 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/ed882285575773164ed360901f97784f",
-   "description": "270 g.\nLe kg : 25,19 €.",
-   "rayon_leclerc": ""
-  },
-  {
    "id": "pc27e3dad",
    "nom": "6 steaks hachés 15% Mat. Gr. pur bœuf — CHARAL",
    "remise": "",
@@ -280,27 +165,6 @@
    "rayon_leclerc": "Panier Frais"
   },
   {
-   "id": "p180e033c",
-   "nom": "6 verrines Avocat et Cocktail de Crevettes Surimi et Ananas. — MIX BUFFET",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "6,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/57dad34190ec4c31596abde459688ce4",
-   "description": "270 g.Le kg : 25,56 €.\nEgalement disponible au même prix : 6 Verrines duo de saumons et citron pâtes perles et aneth.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "p7e60b40b",
    "nom": "8 CORDONS BLEUS DE POULET FORMAT MAXI — PÈRE DODU",
    "remise": "",
@@ -320,27 +184,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/20685b68c60e1469728951bca14e622f",
    "description": "800 g.\nLe kg : 7,44 €.",
    "rayon_leclerc": ""
-  },
-  {
-   "id": "p2f1f053a",
-   "nom": "8 Mini financiers saumon / parmesan — BIGARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "3,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/68335937486b070573641cf73a1bfb3f",
-   "description": "144 g.Le kg : 27,08 €.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "p9dfe8d44",
@@ -383,27 +226,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/842b91049f5446377046dc55ae507b5f",
    "description": "800 g.Le kg : 7,46 €.\nMême promotion disponible sur d'autres variétés signalées en magasin.",
    "rayon_leclerc": "Panier Frais"
-  },
-  {
-   "id": "pf27bbe30",
-   "nom": "Aiguillettes de Poulet sauce aux Épices de Noël et ses Marrons",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "3,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/e04ca5b44e598dee494a6ac3a61e32a6",
-   "description": "250 g.Le kg : 15,60 €.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "pe8534ecd",
@@ -511,48 +333,6 @@
    "rayon_leclerc": "Trafic"
   },
   {
-   "id": "pb629628f",
-   "nom": "BOUCHÉE AUX RIS DE VEAU",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "3,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/1f19a683eb94cdac9d519abe24c8facf",
-   "description": "200 g.\nLe kg : 19,75 €.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p4d3ba035",
-   "nom": "Ballotin de veau aux marrons sauce aux cèpes",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "6,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/cfc5337754da2092c183127f1a8831aa",
-   "description": "287 g.Le kg : 22,65 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "p05fb11b7",
    "nom": "Bloc de Foie Gras de Canard avec morceaux - Dégustation — Labeyrie",
    "remise": "-34 %",
@@ -616,27 +396,6 @@
    "rayon_leclerc": "Trafic"
   },
   {
-   "id": "pb5717fb4",
-   "nom": "Bouchée poulet, champignons de Paris, cèpes, morilles",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/8b32d60e3c88f1d0fe2c577c0c3f11a2",
-   "description": "150 g.Le kg : 19,33 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "p2bf60470",
    "nom": "Boudin blanc à l'ancienne — JEAN BRIENT",
    "remise": "",
@@ -658,90 +417,6 @@
    "rayon_leclerc": "Panier Frais"
   },
   {
-   "id": "p83a19414",
-   "nom": "CABILLAUD SAUCE SABAYON AUX MORILLES",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "6,40 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/e92a38a3d48de8652dad74b16136bfa4",
-   "description": "180 g.\nLe kg : 35,56 €.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "pe6f51180",
-   "nom": "CASSOLETTE DE GAMBAS & NOIX DE SAINT-JACQUES* SAUCE CHORIZO",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/05af28bb6bab885d6138bebc595e64ca",
-   "description": "140 g.\nLe kg : 35,36 €.\n*Espèces et origines des noix de Saint-Jacques : Chlamys islandica (Islande), Chlamys opercularis (Iles Féroé et/ou Royaume Uni).",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p0ee67e8a",
-   "nom": "CASSOLETTE DE RIS DE VEAU",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "3,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/6160e166bda7569ac76308e124fe3960",
-   "description": "100 g.\nLe kg : 39,50 €.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p20758256",
-   "nom": "CASSOLETTE au POULET, MORILLES et Champignons de Paris — MIX BUFFET",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/2800440ebd8b9b2f55200106d9791a7e",
-   "description": "130 g.Le kg : 37,69 €.\nEgalement disponible au même prix kg en barquette de 2.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "pebb068b4",
    "nom": "CONFIT DE MANCHONS DE CANARD LE GOURMAND EXPRESS — MAISON MONTFORT",
    "remise": "",
@@ -761,27 +436,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/ec63ae39a71d55c30347b2e666775070",
    "description": "1,35 kg.\nLe kg : 11,47 €.",
    "rayon_leclerc": ""
-  },
-  {
-   "id": "p9e794760",
-   "nom": "COQUILLE à la NOIX DE SAINT-JACQUES * & Risotto à la Truffe** noire — MIX BUFFET",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/9340f2b8d80be197189c88d8b2015e91",
-   "description": "100 g.Le kg : 49 €.\nEgalement disponible au même prix kg en barquette de 2.\n*Espèce et origine de la Saint-Jacques : Pecten maximus - France pêché en océan Atlantique Nord.\n**Espèce et origine de la truffe : Tuber melanosporum.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "pea97784d",
@@ -826,27 +480,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "p8a53d2cc",
-   "nom": "CROISSANT ROLLS VOLAILLE SAUCE FORESTIÈRE AUX MORILLES",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,99 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/8ac99cc332a9928959d1766b539c7777",
-   "description": "120 g.\nLe kg : 24,92 €.",
-   "rayon_leclerc": ""
-  },
-  {
    "id": "p4befd932",
    "nom": "Cake chorizo et poivron — QUALITÉ TRAITEUR",
    "remise": "",
@@ -866,90 +499,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/262dd74e0df18822af2dc723cba774c3",
    "description": "16 tranches.\n230 g.Le kg : 19,57 €.\nMême promotion disponible sur d'autres variétés signalées en magasin.",
    "rayon_leclerc": "Panier Frais"
-  },
-  {
-   "id": "pb7b21141",
-   "nom": "Cake tranché au Foie gras de canard — GUYADER",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/48f558fd510b0c4f6e0bf2f991b6e996",
-   "description": "180 g.Le kg : 27,22 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pdaf2a517",
-   "nom": "Cassolette de Saumon — MAISON SAPRESTI",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/3c99854ed9eeaea85f467786578a196f",
-   "description": "100 g.Le kg : 45 €.\nEgalement disponible au même prix kg en barquette de 2.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p4ba5a23f",
-   "nom": "Chapon sauce crème morilles et bloc de foie gras de canard",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/6c7dee4f7d64e2f5cda2bbe43a6b99c4",
-   "description": "250 g.Le kg : 23,60 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pfb4873c7",
-   "nom": "Coquille Noix de Saint-Jacques* sauce Sancerre blanc — MAISON SAPRESTI",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "3,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/eaac7c577c8f6f3b78b19996041c58f4",
-   "description": "140 g.Le kg : 25 €.\nEgalement disponible au même prix kg en barquette de 2.\n*Espèce et origine de la Saint-Jacques : Zygochlamys Patagonica : Argentine.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "pb40a65a6",
@@ -973,48 +522,6 @@
    "rayon_leclerc": "Panier Frais"
   },
   {
-   "id": "pd3eea8bd",
-   "nom": "Duo de 24 saucisses costumées — MIX BUFFET",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "10,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/5e9829ded911d14a2a425b762ed240f8",
-   "description": "340 g.Le kg : 32,06 €.\n2 variétés :\nSaucisses costumées nature\nSaucisses costumées moutarde pavot.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p25c4ef41",
-   "nom": "Duo de saumon et gambas sauce sabayon au riesling et girolles — AGIS",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "6,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/75c3566d4abe9280aeb717982764f4e7",
-   "description": "250 g.\nLe kg : 27,60 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "p1687be78",
    "nom": "Duo de saumon et gambas, sauce sabayon au Riesling et Girolles — AGIS",
    "remise": "",
@@ -1034,48 +541,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/bfd9b419e0b08de2b4bc65778c683138",
    "description": "Existe aussi au même prix kg en barquette de 800g.\nMême promotion disponible sur d'autres variétés signalées en magasin.",
    "rayon_leclerc": "Panier Frais"
-  },
-  {
-   "id": "p244748e3",
-   "nom": "Délice de saumon — BIGARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "3,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/d35f2a3593a636eb998ef3a5b16075f4",
-   "description": "80 g.Le kg : 48,75 €.\nEgalement disponible au même prix : Délice de Saint-Jacques*\n*Espèce et origine des Saint-Jacques : Zygochlamys patagonica : Argentine.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p4573d6ca",
-   "nom": "FILET DE SANDRE SAUCE BEURRE BLANC",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "6,85 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/9946e7ff604ce9d9bbaf82a589b9f1d3",
-   "description": "250 g.\nLe kg : 27,40 €.",
-   "rayon_leclerc": ""
   },
   {
    "id": "p408af366",
@@ -1141,48 +606,6 @@
    "rayon_leclerc": "Trafic"
   },
   {
-   "id": "pfc0f13d8",
-   "nom": "Filet de daurade royale sauce hollandaise — AGIS",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "6,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/cadf49a9f4a55ea0196772b40ef2a597",
-   "description": "160 g.Le kg : 40,63 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p5982afa2",
-   "nom": "Filet de lotte à l'américaine",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "7,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/bf633f41c860826275612b2a4e7b56cd",
-   "description": "240 g.Le kg : 32,92 €.\nEgalement disponible au même prix kg en barquette de 240g.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "pa9415e50",
    "nom": "Filet de saumon désarêté*",
    "remise": "",
@@ -1202,48 +625,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/e575c7bb45ce35e18219a7d472265c45",
    "description": "",
    "rayon_leclerc": "Panier Frais"
-  },
-  {
-   "id": "pb9f236f0",
-   "nom": "Filet de saumon farci à la mousseline de crevettes — AMAND TRAITEUR",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/51fbb356687387a44ca39cff5e932faa",
-   "description": "100 g.\nLe kg : 29 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pd8d2ffe5",
-   "nom": "Filet de st pierre à la sauce beurre blanc et aux queues de gambas décortiquées — SANS MARQUE SP",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "7,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/cc0801451c9641ba9c8be6cfa7741e3b",
-   "description": "220 g.Le kg : 35,91 €.\nEgalement disponible au même prix kg en barquette de 220g.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "pef7185f2",
@@ -1286,27 +667,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/b32303dc6b57a91f0175cf25ecae375a",
    "description": "300 g.Le kg : 8,30 €.\nÉgalement disponible au même prix : Gésiers de volaille confits et Foies de volaille confits.",
    "rayon_leclerc": "Panier Frais"
-  },
-  {
-   "id": "p500b9d5d",
-   "nom": "Haricots verts aux amandes cuits à la graisse de canard — SANS MARQUE SP",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,00 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/ef564dbe502f70ae45180ba85825a5ca",
-   "description": "125 g.Le kg : 16 €.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "p36fd41cc",
@@ -1435,27 +795,6 @@
    "rayon_leclerc": "Trafic"
   },
   {
-   "id": "pf8aa17b2",
-   "nom": "MIJOTÉ DE NOIX DE SAINT-JACQUES* ET GAMBAS, SAUCE RIESLING",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,30 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/51db2c509ea3cbf7dd5aac67c52ad35a",
-   "description": "200 g.\nLe kg : 26,50 €.\n*Espèce et origine des noix de Saint-Jacques : Chlamys opercularis (Écosse, Grande Bretagne) ou Zygochlamys patagonica (USA, Uruguay, Argentine) ou Argopecten purpuratus (Pérou) ou Chlamys islandica (Islande).",
-   "rayon_leclerc": ""
-  },
-  {
    "id": "pb51b31cf",
    "nom": "MOULES DE CORDE MOYENNES",
    "remise": "",
@@ -1498,90 +837,6 @@
    "rayon_leclerc": "Panier Frais"
   },
   {
-   "id": "p8b9ece66",
-   "nom": "Mijoté de Noix de Saint-Jacques* et gambas, sauce au Riesling",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/5f26c66d57f680f975aa75fe89d1089d",
-   "description": "200 g.Le kg : 29,50 €.\n* Espèces et origines de la Saint-Jacques : Chlamys opercularis : Ecosse, Grande Bretagne ou Zygochlamys patagonica : USA, Uruguay, Argentine ou Argopecten purpuratus : Pérou, ou Chlamys islandica : Islande",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pe5bfdf52",
-   "nom": "PETIT CANARD EN GALANTINE",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "1,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/bee0477aacaff2851993cbcdd9b086f0",
-   "description": "60 g.\nLe kg : 32,50 €.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "pd6057557",
-   "nom": "PETIT PÂTE EN CROUTE AU FOIE DE CANARD ET AUX RAISINS SECS — MAISON BOLARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "9,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/3e93b2903e536725e28afbf0f0d63906",
-   "description": "390 g.Le kg : 25,38 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pda181ef0",
-   "nom": "PLATEAU DE 24 MINI BURGERS AU BŒUF",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "14,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/3edf82e186c32ad9d606719d4af574d1",
-   "description": "430 g.\nLe kg : 34,77 €.",
-   "rayon_leclerc": ""
-  },
-  {
    "id": "p11f20061",
    "nom": "POULET AUX MORILLES CHATAÎGNES & POMMES DE TERRE — AVON & RAGOBERT",
    "remise": "Ticket -25 %",
@@ -1603,27 +858,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "pd73a0ae7",
-   "nom": "Pavé de saumon Atlantique sauce Montbazillac et son émincé de poireaux",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "6,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/5229dee641e7d0706b0eb45a5ea07149",
-   "description": "287 g.Le kg : 22,65 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "p5dc0c2d6",
    "nom": "Pavé de saumon désarêté*",
    "remise": "",
@@ -1643,27 +877,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/2bcca8338eb60517438e7f8707690252",
    "description": "Pièce de 110g minimum.",
    "rayon_leclerc": "Panier Frais"
-  },
-  {
-   "id": "pfeffc16c",
-   "nom": "Pâté croute de saumon farci — MAISON BOLARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,00 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/3fe4e6281459a323a774472286ed521a",
-   "description": "100 g.Le kg : 20 €.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "p8a241e7a",
@@ -1727,27 +940,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/5a998c41bb28a830d1c4ac22c51ee41b",
    "description": "Même promotion disponible sur d'autres variétés signalées en magasin.\n*Viande de Porc et de Dinde : Origine France - Foie Gras : Origine Union Européenne.",
    "rayon_leclerc": "Panier Frais"
-  },
-  {
-   "id": "pd62c3cf1",
-   "nom": "Ris de veau sauce morilles",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "7,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/7c4bf144c3f07920daf4dff9cecda6d8",
-   "description": "194 g.Le kg : 40,72 €.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "p2605ba90",
@@ -1939,27 +1131,6 @@
    "rayon_leclerc": "Trafic"
   },
   {
-   "id": "p4847bf0f",
-   "nom": "Sauté de Porc sauce Orange et ses Abricots",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "3,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/d25e5412222421494babe56ad61c9b7e",
-   "description": "250 g.Le kg : 15,60 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "pcda17f45",
    "nom": "TAGLIATELLES AU SURIMI",
    "remise": "",
@@ -2044,111 +1215,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "pdb64f1c8",
-   "nom": "TRANCHE DE FOIE GRAS DE CANARD ENTIER",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "3,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/72b50b29628a32c9f5666d3687e4bf74",
-   "description": "40 g.\nLe kg : 98,75 €.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "pe3945fcb",
-   "nom": "TRANCHE DE PÂTÉ EN CROÛTE DE CANARD AUX FIGUES",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "1,45 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/514dd0ea7b75d4e226edf3a169329912",
-   "description": "100 g.\nLe kg : 14,50 €.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p8c7420eb",
-   "nom": "TRANCHE DE PÂTÉ EN CROÛTE SAUMON ATLANTIQUE FARCI À LA MOUSSELINE DE POISSONS ET LÉGUMES",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "1,39 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/781c188a36ab0d1e562d112700916dda",
-   "description": "100 g.\nLe kg : 13,90 €.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "pf11969d5",
-   "nom": "TRANCHE DE TERRINE AUX DEUX SAUMONS EN MILLEFEUILLE",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "1,35 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/e16073761ac6d73038a6f22c1f31e30e",
-   "description": "60 g.\nLe kg : 22,50 €.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p879e5a20",
-   "nom": "TRUITE DE BRETAGNE FARCIE A LA MOUSSELINE DE HOMARD — AMAND TRAITEUR",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,70 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/75d9c8a5632a5c51999e8ed16e88150f",
-   "description": "100 g.Le kg : 27 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "p0b3b14ce",
    "nom": "TRUITE DE NORMANDIE — WILLIAM & JAMES",
    "remise": "",
@@ -2168,48 +1234,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/71b352d03133f80d3fc31157b396589b",
    "description": "6 tranches.\n150 g.\nLe kg : 46,60 €.\nEgalement disponible au même prix : Truite au Calvados & basilic. (Elevé en France)",
    "rayon_leclerc": ""
-  },
-  {
-   "id": "p5f33af44",
-   "nom": "Terrine aux gambas et bar au citron et piment d'Espelette — AGIS",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "3,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/66541796cfa17b818d66506a2793a720",
-   "description": "100 g.Le kg : 39 €.\nEgalement disponible au même prix : Terrine a la truite et aux Noix de Saint Jacques* a l'aneth.\n* Espèce et origine des Saint-Jacques : Zygochlamys Patagonica : Argentine, USA, Argopecten purpuratus : Pérou, Chili, Chlamys nobilis : Vietnam, Philippines, Argopecten circularis : USA, Chlamys opercularis : Ecosse, Irlande, Europe, Canada, Placopecten magellanicus : Canada, USA, Pecten Maximus : Grande Bretagne, Ecosse.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p8086eb9f",
-   "nom": "Tourte Pintade & Bloc de Foie Gras de Canard. — MAISON SAPRESTI",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "3,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "viande_poisson",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/d94394df5de4d59e98d675af79b3a3fc",
-   "description": "120 g.Le kg : 32,50 €.\nExiste aussi au même prix kg en barquette de 2.\nEgalement disponible au même prix kg et en barquette de 2 : Tourte aux 2 saumons.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "p1ec38b02",
@@ -2380,27 +1404,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "p632a9ce3",
-   "nom": "16 choux gourmands Saint-Jacques*",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "12,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "fruits_legumes",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/0f445a5a35738ae62c7296bf768394be",
-   "description": "180 g.Le kg : 71,67 €.\n*Espèce et origine de la Saint Jacques : Zygochlamys patagonica : Argentine.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "pd4616bb4",
    "nom": "2 GALETTES INDIVIDUELLES POMME",
    "remise": "",
@@ -2420,48 +1423,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/630cdd70a1072e221a9573055e3f72c0",
    "description": "190 g.\nLe kg : 10,47 €.",
    "rayon_leclerc": "Epiphanie"
-  },
-  {
-   "id": "p49519ae3",
-   "nom": "4 Verrines Foie Gras & Confit d'oignons — GUYADER",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "fruits_legumes",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/c504a0875a498713658aecd4f5ab3eaa",
-   "description": "160 g.Le kg : 34,38 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pdb068333",
-   "nom": "4 Verrines Saint-Jacques*, Carottes et Pommes Fondantes — GUYADER",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "fruits_legumes",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/2a09b7e25a8a39486d9e9c269804e6ec",
-   "description": "160 g.Le kg : 28,13 €.\nEgalement disponible au même prix : Verrines Volaille rôtie, Châtaignes & Cèpes.\n*Espèces et origines des Saint-Jacques : Amusium pleuronectes, Argopecten purpuratus, Chlamys albidus, Chlamys circularis, Chlamys islandica, Chlamys opercularis, Pecten maximus, Placopecten magellanicus, Zygochlamys Patagonica : Pérou, Mexique, Russie, Grande Bretagne, Ecosse, France, Iles Feroe , Ile de Man, USA, Argentine, Uruguay.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "pac4b7bdc",
@@ -2485,48 +1446,6 @@
    "rayon_leclerc": "Panier Frais"
   },
   {
-   "id": "p4635fb19",
-   "nom": "BOUCHÉE AUX FRUITS DE MER*",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,29 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "fruits_legumes",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/0b372973844fdc974cb9e087dbf926a3",
-   "description": "130 g.\nLe kg : 17,62 €.\n*Espèce et origine des noix de Saint-Jacques : Zygochlamys Patagonica (Argentine).",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p6ec97169",
-   "nom": "Boule aux fruits",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "3,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "fruits_legumes",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/434b539d2e1d9a598b1e84b78c1e4769",
-   "description": "775 g.Le kg : 5,10 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "p636a4ef1",
    "nom": "BÛCHE POMME D'AMOUR",
    "remise": "",
@@ -2545,27 +1464,6 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/5d991a39d4fba014cb33de758d3fbbce",
    "description": "530 g.\nLe kg : 28,11 €.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "pa54d27bc",
-   "nom": "CAILLE FARCIE AUX RAISINS ET COGNAC, SAUCE FOIE GRAS",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,40 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "fruits_legumes",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/d0bf18db335d264df43720cae3522aee",
-   "description": "250 g.\nLe kg : 21,60 €.",
    "rayon_leclerc": ""
   },
   {
@@ -2611,29 +1509,8 @@
    "rayon_leclerc": "Trafic"
   },
   {
-   "id": "p77bf3e53",
-   "nom": "Cassolette de Saint-Jacques* et crémeux de poireaux — BIGARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "fruits_legumes",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/4373ffc0e41aa9673a293c7df47cca5c",
-   "description": "100 g.Le kg : 45 €.\nEgalement disponible au même prix : Cassolette de Gambas sauce crustacés ou Cassolette de Ris de Veau et Morilles.\n*Espèce et origine des Saint-Jacques : Zygochlamys patagonica : Argentine.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "paba54af8",
-   "nom": "Clémentine Pitufo",
+   "id": "pbf6a642f",
+   "nom": "Clémentine",
    "remise": "",
    "remise_detail": "",
    "remise_pct": 0,
@@ -2651,27 +1528,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/db6ac4271cfa1bad1a5b037db9f01672",
    "description": "Catégorie : 1.\nCalibre : 3/4\nTraitement post-récolte.\nLe kg : 1,52 €.",
    "rayon_leclerc": "Panier Frais"
-  },
-  {
-   "id": "pc2bd57cc",
-   "nom": "Cocktail de champignons — SANS MARQUE SP",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "fruits_legumes",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/0ceeaad317da1fb5ea64499cd46e4631",
-   "description": "110 g.Le kg : 22,73 €.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "p97f10b43",
@@ -2716,27 +1572,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "p32e3f25b",
-   "nom": "Ecrasé de pomme de terre à la truffe* blanche d'été — SANS MARQUE SP",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "fruits_legumes",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/5a54905d64195c42fdfed59189811a76",
-   "description": "350 g.Le kg : 14 €.\n*Tuber Aestivum.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "p1620f469",
    "nom": "FINES BULLES DE FRUITS FRAMBOISE & POMME — CŒUR DE POM",
    "remise": "-20 %",
@@ -2756,27 +1591,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/cd2e80c0e836c2db94e660e6d24474e0",
    "description": "75 cl.\nLe L : 4,69 €\nÉgalement disponible en 100% pommes au prix de 3,85 € avec -20% d'avantage immédiat soit 3,08 € (Le L : 4,11 €).",
    "rayon_leclerc": ""
-  },
-  {
-   "id": "p7ce345a1",
-   "nom": "Fondue de poireaux — AGIS",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "fruits_legumes",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/09dca8cba59d91cc83f5d9ae76b904fb",
-   "description": "100 g.Le kg : 25 €.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "pe1fd7c77",
@@ -2800,48 +1614,6 @@
    "rayon_leclerc": "Panier Frais"
   },
   {
-   "id": "p65f8b287",
-   "nom": "GRATIN BUTTERNUT, PATATE DOUCE ET MARRONS",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "1,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "fruits_legumes",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/6507962793481693ad53196a7276e16b",
-   "description": "90 g.\nLe kg : 21,67 €.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p2ae7c2bc",
-   "nom": "GRATIN DE LÉGUMES OUBLIÉS",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,19 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "fruits_legumes",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/12194b4aee95a1d2e4ede923fd9ce3a5",
-   "description": "110 g.\nLe kg : 19,91 €.",
-   "rayon_leclerc": ""
-  },
-  {
    "id": "p75ae78b7",
    "nom": "Galette pomme",
    "remise": "",
@@ -2861,27 +1633,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/a4dda2cf4e0ff7f8b060eaca35804885",
    "description": "6/8 parts.\n440 g. Le kg : 8,86 €.",
    "rayon_leclerc": "Epiphanie"
-  },
-  {
-   "id": "p7ef9a5a2",
-   "nom": "Gratin de Pomme de Terre Forestier aux Cèpes",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,00 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "fruits_legumes",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/6e930cee30939952c157872f69656d0a",
-   "description": "135 g.Le kg : 14,81 €.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "pd89582f8",
@@ -2924,27 +1675,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/2edc46bc2d4cccec22d4c4f350c141d5",
    "description": "Ratatouille\n3 x 380 g (1.14 kg).Le kg : 7,45 €.Par 2 (2,28 kg) : 11,21 € au lieu de 16,98 €.Le kg : 4,92 €.\nÉgalement disponible en variétés Aubergines, Courgettes ou Haricots verts plats 1,125 kg (le kg à l'unité : 7,55 €)",
    "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p77c65117",
-   "nom": "L’ASSIETTE DE FRUITS DE MER",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "9,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "fruits_legumes",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/dbafa4fb369db02b56fa315fc54ab71f",
-   "description": "• 2 pinces de tourteaux cuites calibre 12/20 (pêchés en Atlantique nord-est)\n• Bulots cuits 150 g (pêchés en Atlantique nord-est)\n• Bigorneaux gros cuits 50 g (pêchés en Atlantique nord-est)\n• 3 langoustines cuites calibre 20/30 (pêchées en Atlantique nord-est)\n• 6 crevettes roses cuites calibre 30/50 (élevées en Équateur ou autres pays)\n• 1/2 citron, rince-doigts",
-   "rayon_leclerc": ""
   },
   {
    "id": "p186ea870",
@@ -3029,48 +1759,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/aba93256bcdf356d0680a90d67f93427",
    "description": "150 g.Le kg : 9,87 €.\nMême promotion disponible sur d'autres variétés signalées en magasin.",
    "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pac412cbb",
-   "nom": "PART DE FRUITS DE MER 1/2 HOMARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "19,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "fruits_legumes",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/63a9edd273b8419fb9f3cd5e9967432c",
-   "description": "• 1/2 homard cuit US calibre 350/500 (pêché en Atlantique nord-ouest)\n• Bulots cuits 150 g (pêchés en Atlantique nord-est)\n• 4 langoustines cuites calibre 20/30 (pêchées en Atlantique nord-est)\n• 4 huîtres creuses de Normandie IGP n°3 (élevées en France)\n• 10 crevettes roses cuites calibre 30/50 (élevées en Équateur ou autres pays)\n• Grosses crevettes grises cuites 50 g (pêchées en Atlantique nord-est)\n• 1/2 citron, rince-doigts",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p9a55a91d",
-   "nom": "PART DE FRUITS DE MER 1/2 TOURTEAU",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "13,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "fruits_legumes",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/ef50e38020f6efca9179390d4b17e433",
-   "description": "• 1/2 tourteau cuit calibre 4/600 (pêché en Atlantique nord-est)\n• Bulots cuits 150 g (pêchés en Atlantique nord-est)\n• 4 langoustines cuites calibre 20/30 (pêchées en Atlantique nord-est)\n• 4 huîtres creuses de Normandie IGP n°3 (élevées en France)\n• 8 crevettes roses cuites calibre 30/50 (élevées en Équateur ou autres pays)\n• Grosses crevettes grises cuites 50 g (pêchées en Atlantique nord-est)\n• 1/2 citron, rince-doigts",
-   "rayon_leclerc": ""
   },
   {
    "id": "p404d20c5",
@@ -3176,132 +1864,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/2ed4744e18b4979e472ce719e7b0a4f8",
    "description": "Catégorie : 1\nAu choix : Blanc (Variétés : Sweet Globe, Sugar Crisp, Prime ou Timpson), Rosé (Var : Sweet Celebration, Allison ou Crimson) ou Duo (Var : Sweet Globe ou Sugar Crisp et Sweet Celebration, Allison ou Crimson ou Prime/Flame).\nLe kg : 4,98 €.",
    "rayon_leclerc": "Panier Frais"
-  },
-  {
-   "id": "p61d93240",
-   "nom": "SAUTÉ DE CERF SAUCE PINOT NOIR ET POMMES",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "fruits_legumes",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/97229d885f4d9667d1811bec75d7713a",
-   "description": "250 g.\nLe kg : 19,80 €.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p229a4c49",
-   "nom": "Saint jacques* façon tartare à la mandarine — MAISON SAPRESTI",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "fruits_legumes",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/b9556b5b84400f185e40f51c7e530e90",
-   "description": "90 g.Le kg : 50 €.\nEgalement disponible au même prix : Gambas façon tartare à la mangue.\n*Espèces et origines des Saint-Jacques : Zygochlamys Patagonica (Argentine).",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p8bf5609a",
-   "nom": "TRAINEAU CROUSTILLANT PASSION FRAMBOISE",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "16,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "fruits_legumes",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/a08593868eb277bd760355728144b078",
-   "description": "450 g.\nLe kg : 37,67 €.\nÉgalement disponible au même prix : Traîneau croustillant 3 chocolats (400 g) (le kg : 42,38 €) (Transformé en France).",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "pb68a6c25",
-   "nom": "Verrine tartare de homard, chutney d'oignon à l'orange et butternut — BIGARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,20 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "fruits_legumes",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/bf5717854ae820abfd8e791105278b57",
-   "description": "45 g.Le kg : 48,89 €.\nEgalement disponible au même prix : Verrine Saint-Jacques*, crème de tomate et crème aux fines herbes.\n*Espèce et origine des Saint-Jacques : Zygochlamys Patagonica : Argentine.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pc7f97962",
-   "nom": "16 MINI PAINS CŒUR FONDANT BRIE",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "7,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "cremerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/72e8091a5e1dc200ecfda4bf42ce4586",
-   "description": "210 g.Le kg : 37,62 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p8206cf14",
-   "nom": "20 gougères au fromage",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "cremerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/14cca21a51920235c194853ca966dd9f",
-   "description": "220 g.Le kg : 22,27 €.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "pd5846999",
@@ -3493,27 +2055,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "pede44de3",
-   "nom": "Cake cheesy fromage raclette tranché — GUYADER",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "cremerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/910f59f6b346da13ccc5373faed8c3b3",
-   "description": "180 g.Le kg : 25 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "pfbcc7639",
    "nom": "DUO RACLETTE NATURE ET FUMÉE 26% MAT. GR. — LES CROISÉS",
    "remise": "Ticket -20 %",
@@ -3533,48 +2074,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/0ca08cabe990a3964b51cfe96ce3fdb4",
    "description": "Au lait de vache pasteurisé.\n400 g.Le kg : 12,83 €.",
    "rayon_leclerc": "Fromages"
-  },
-  {
-   "id": "p3f208fcf",
-   "nom": "Ecrasé de Pommes de Terre au Comté — AGIS",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,00 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "cremerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/076f9b72b4408b45d851e5421fa883b4",
-   "description": "100 g.Le kg : 20 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p2f2853b1",
-   "nom": "Ecrasé de pommes de terre au beurre d'Isigny",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,00 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "cremerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/203d14013498ce63bc562a0ef2da8c2b",
-   "description": "110 g.Le kg : 18,18 €.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "p4618125d",
@@ -3913,27 +2412,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "pc13e0922",
-   "nom": "RISOTTO AU MASCARPONE ET TRUFFE* BRUMALE",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,29 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "cremerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/6b531f7938162adaf11c0b85e572a55c",
-   "description": "100 g.\nLe kg : 22,90 €.\n*Espèce et origine de la truffe : Tuber brumale vitt (origine France)",
-   "rayon_leclerc": ""
-  },
-  {
    "id": "p32b798a4",
    "nom": "Raclette moutarde 26% Mat.Gr. — SAPIN D'OR",
    "remise": "",
@@ -3972,29 +2450,8 @@
    "catalogue": "Épiphanie et fromages",
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/f13b2cbf922df546066c247b5b00cde8",
-   "description": "Au lait de vache pasteurisé.\nEgalement disponible au même prix : Raclette en tranche nature. (700 g) (17,10 € le kg).",
+   "description": "Au lait de vache pasteurisé.\nEgalement disponible au même prix kg : Raclette en tranche nature. (700 g).",
    "rayon_leclerc": "Panier Frais"
-  },
-  {
-   "id": "p3ee8d872",
-   "nom": "Reblochon gourmand pommes de terre et champignons cuisinés — BIGARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "3,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "cremerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/133cd96a27698943af0b4867d942d57e",
-   "description": "150 g.Le kg : 26 €.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "p5c219f85",
@@ -4016,48 +2473,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/0a957bf746fc963b55c4ee05021ccdc7",
    "description": "430 g.Le kg : 22,77 €.",
    "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pe6431cfd",
-   "nom": "SAUTÉ DE BICHE CRÈME AUX PETITES GIROLLES",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,70 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "cremerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/a9c1c3cc52f13815adb8327e22b7c860",
-   "description": "250 g.\nLe kg : 22,80 €.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p6a48e7af",
-   "nom": "SAUTÉ DE KANGOUROU, CRÈME DE CÈPES ET TROMPETTES",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,75 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "cremerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/7f2b1dd04d5379494feb0a9c95318609",
-   "description": "250 g.\nLe kg : 19 €.",
-   "rayon_leclerc": ""
   },
   {
    "id": "p553a34b2",
@@ -4144,48 +2559,6 @@
    "rayon_leclerc": "Trafic"
   },
   {
-   "id": "p01193ca4",
-   "nom": "Tarte fine Saint-Jacques* et crème citronnée — BIGARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "cremerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/c7488ce50158266defb57ccaf3868b4f",
-   "description": "100 g.Le kg : 29 €.\nEgalement disponible au même prix : Tarte fine Saumon et cuisiné de poireaux\n*Espèces et origines des Saint-Jacques : Zygochlamys Patagonica (Argentine).",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pd2bd5455",
-   "nom": "Tourbillon de saint-jacques*, crème à la truffe** noire — MAISON SAPRESTI",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "cremerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/6f3b50ac4e3728bf8f6dca6da9ca02fe",
-   "description": "125 g.Le kg : 39,20 €.\nEgalement disponible au même prix : Tourbillon Bloc de Foie Gras de Canard au chutney d'oignons (125g) ou Tourbillon de Gambas au Noilly Prat (135g) (36,30 € le kg).\n*Espèce et origine de la Saint-Jacques : Zygochlamys patagonica Argentine.\n**Tuber Melanosporum",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "pd00398f3",
    "nom": "YAOURT BREBIS NATURE — LE PETIT BASQUE",
    "remise": "2e à -60 %",
@@ -4226,111 +2599,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/1713820fbfc594f6fa95875f05540ea3",
    "description": "12 pots + 4 offerts (2 kg).\nLe kg : 1,57 €.",
    "rayon_leclerc": ""
-  },
-  {
-   "id": "p5496da14",
-   "nom": "Œuf mollet et crumble de parmesan — BIGARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "cremerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/707dd1403a774d6e8c80dfe32432a8b5",
-   "description": "130 g.Le kg : 37,69 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p59b77bd4",
-   "nom": "Œuf mollet langoustines, crème aux truffes* — BIGARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "cremerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/53ed845fa09431393ddc89f3302188e3",
-   "description": "130 g.Le kg : 34,62 €.\nEgalement disponible au même prix : Œuf mollet et tartare de homard.\n*Brisures de Truffes Tuber Melanosporum.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p79cd83cd",
-   "nom": "16 MINI QUICHES SAINT-JACQUES*",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "9,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "traiteur",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/74e7d2fc373d8e65260a2d4b098875b1",
-   "description": "285 g.\nLe kg : 34,91 €.\n*Espèce et origines des noix de Saint-Jacques : Argopecten purpuratus (Pérou, Argentine, Vietnam, Îles Féroé).",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p3b2d3f99",
-   "nom": "16 mini paniers feuilletés — MIX BUFFET",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "6,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "traiteur",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/de077c3c22869e1acf71603aaccb5dfd",
-   "description": "200 g.Le kg : 34,50 €.\n4 variétés :\nJambon Ail & Ciboulette.\nChèvre Epinard.\nSaumon fumé Petits Légumes.\nChorizo Oignons.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pddff9f01",
-   "nom": "9 SANDWICHS GOURMANDS",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "10,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "traiteur",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/213a89eb518c27542bc6d580bdf629a5",
-   "description": "215 g.Le kg : 50,70 €.\n3 Mini pavés aux céréales et graines, bacon et pickles de courgettes.\n3 Mini bagels au pavot, saumon citron et aneth.\n3 Mini buns briochés tomate marinée et houmous.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "pbeaad0bc",
@@ -4375,27 +2643,6 @@
    "rayon_leclerc": "Trafic"
   },
   {
-   "id": "pfb5a091a",
-   "nom": "PLATEAU DE 24 MINI QUICHES ASSORTIES",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "10,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "traiteur",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/1bb1295f8ec00408a0b1362dbd116b1f",
-   "description": "331 g.\nLe kg : 33,08 €.\nComposé de :\n6 x emmental,\n6 x Comté et poitrine fumée,\n6 x oignons cheddar,\n6 x légumes du soleil.",
-   "rayon_leclerc": ""
-  },
-  {
    "id": "p3b78ff51",
    "nom": "Pâte feuilletée Tarte en Or — HERTA",
    "remise": "2e à -68 %",
@@ -4412,7 +2659,7 @@
    "au": "2027-01-09",
    "catalogue": "Épiphanie et fromages",
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G211G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/e53c48e8f5c98566ecedb610ab8f28ea",
+   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/fa5555ad68a2134f73c49c1ea3f23e2a",
    "description": "2 x 230 g (460 g).Le kg : 4,93 €.Par 2 (920 g) : 3 € au lieu de 4,54 €.Le kg : 3,26 €.\nÉgalement disponible au même prix : Pâte brisée.",
    "rayon_leclerc": "Trafic"
   },
@@ -4480,48 +2727,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "p9a9c112f",
-   "nom": "5 PETITS PAINS TRADITION",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "0,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/94b45044bc92c5bdc1cf75405c90d6b3",
-   "description": "250 g.\nLe kg : 3,80 €.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p004a935d",
-   "nom": "54 Canapés Apéritif",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "26,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/19ebaab016a255ab6118ee478342281c",
-   "description": "385 g.Le kg : 69,87 €.\n5 variétés :\nDélice de courgette.\nFromage de chèvre.\nBacon fumé.\nFromage frais.\nSaumon fumé.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "p8acd18db",
    "nom": "AMANDES EN POUDRE — TABLIER BLANC",
    "remise": "Ticket -20 %",
@@ -4543,69 +2748,6 @@
    "rayon_leclerc": "Trafic"
   },
   {
-   "id": "pcff56521",
-   "nom": "Assortiment de 3 mini préfous à l'huile d'olive — MIX BUFFET",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "7,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/a30c258da5e1c561eda49ae07ec5d4ff",
-   "description": "375 g.Le kg : 21,07 €.\n3 variétés :\nChorizo herbes de Provences\nTomate basilic\nAil et persil",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pa98f68d0",
-   "nom": "Braisé d'autruche sauce rossini",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/20df938d4d43ed03d0d1f461c0338562",
-   "description": "215 g.Le kg : 22,79 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pb64cfd10",
-   "nom": "CHAPON BRAISÉ SAUCE FOIE GRAS",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "6,45 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/33faaae0f3935811ed2b0ea51236328a",
-   "description": "250 g.\nLe kg : 25,80 €.",
-   "rayon_leclerc": ""
-  },
-  {
    "id": "p765a4f45",
    "nom": "CHIPS DE SHIITAKE SAVEUR TRUFFE — BORDE",
    "remise": "2e à -68 %",
@@ -4625,69 +2767,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/80e04698360a639201e85314fa04c84b",
    "description": "50 g.\nLe kg : 59,80 €.\nPar 2 (100 g) : 3,94 € au lieu de 5,98 €.\nLe kg : 39,40 €.\nÉgalement disponible au même prix : Original, Saveur ail ou Saveur wasabi.",
    "rayon_leclerc": ""
-  },
-  {
-   "id": "pf542d0ab",
-   "nom": "Cake tranché chapon, marrons et cèpes relevé d'une pointe de moutarde à l'ancienne — QUALITÉ TRAITEUR",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/c7a58aa8a267bf81622f0d5a8b4bebc1",
-   "description": "230 g.Le kg : 23,91 €.\nEgalement disponible au même prix : Cake Saumon et ses Petits Légumes ou Cake Noix Saint-Jacques* Brunoise de Légumes et ses Tomates Mi-Séchées.\n*Zygochlamys Patagonica (Amerique du sud, USA) ou Argopecten Purpuratus (Perou, Chili, Mexique) ou Chlamys Opercularis (Ecosse, Irlande, Iles Feroe) ou Argopecten Irradians (Indonesie, Philippines) ou Argopecten Circularis (USA, Mexique).",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pdff397ea",
-   "nom": "Chevreuil sauce grand veneur — AGIS",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/cb1bd249a97d01921d6b13b7c58abd94",
-   "description": "200 g.\nLe kg : 22,50 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p814b0142",
-   "nom": "DEMI LANGOUSTE CARAÏBE SAUCE A L'AMERICAINE",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "19,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/cebce9cab98a670929e69ccfff86cf0f",
-   "description": "550 g.Le kg : 36,18 €.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "p40f76e84",
@@ -4858,153 +2937,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "p5b8522bc",
-   "nom": "PAIN SURPISE GOURMAND",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "21,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/454970a2faf7ac02192423672b511f04",
-   "description": "950 g.Le kg : 23,05 €.\n60 Mini Sandwiches.\n5 variétés :\nSaumon fumé et crème citron / ciboulette.\nMousse de canard, figues et chutney oignons.\nTomates mi séchées et roquette.\nJambon supérieur et fromage frais au basilic.\nFromage de chèvre, noix et miel.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p15066d49",
-   "nom": "PAIN SURPRISE CAMPAGNE 32 SANDWICHES",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "8,45 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/7eff187616ef439b79dd61e3b98ea8ac",
-   "description": "450 g.\nLe kg : 18,78 €.\nComposé de :\n8 x mousse au saumon fumé et aneth,\n8 x mousse de canard au Porto,\n8 x fromage ail et fines herbes,\n8 x préparation à la tomate et olive.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p648c1f34",
-   "nom": "PAIN SURPRISE CHARCUTIER",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "22,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/71b92275f12085cf59907a496991b23e",
-   "description": "950 g.Le kg : 24,11 €.\n50 Mini Sandwiches 5 variétés :\nJambon Serrano fromage et poivre.\nRillettes de canard et cornichons.\nChorizo piquillos et basilic.\nMousse de canard et figues.\nJambon cuit supérieur et moutarde à l’ancienne.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p0827862a",
-   "nom": "PAIN SURPRISE MARIN",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "15,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/e4fc0583cdee653077302a692f649967",
-   "description": "580 g.Le kg : 27,41 €.\n40 Mini Sandwiches. 4 variétés :\nCrevettes citron gingembre.\nDuo de saumons au citron confit.\nSardines et tomates mi-séchées.\nSaumon fumé fromage blanc aneth.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pd668c71a",
-   "nom": "PAIN SURPRISE MARIN 50 SANDWICHES",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "15,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/e2c907e9f4b9d2708ae7f5087dd39df8",
-   "description": "900 g.\nLe kg : 17,72 €.\nComposé de :\n10 x truite fumée et tzatziki,\n10 x saumon, saveur yuzu,\n10 x noix de Saint-Jacques* sans corail et poireaux,\n10 x thon et poivron rouge,\n10 x crabe et oignon.\n*Espèce et origine des noix de Saint-Jacques : Zygochlamys patagonica (Argentine).",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p79e96ee5",
-   "nom": "PAIN SURPRISE MEDITERRANEEN",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "13,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/1ecd1f5212c69ea83750bbd727208663",
-   "description": "510 g.Le kg : 27,25 €.\n32 mini sandwichs, 4 variétés :\nPoivrons, et fromage de brebis\nTomates, olives noires et câpres\nLégumes aux épices douces\nFromage frais façon pesto et noisettes.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pe7c9e5ca",
-   "nom": "PAIN SURPRISE TRADI COFFRE 60 SANDWICHES",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "17,45 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/2b0ca26a2c4da8d0bff57ae82f89a847",
-   "description": "975 g.\nLe kg : 17,90 €.\nComposé de :\n12 x rosette aux cornichons,\n12 x mix de légumes grillés,\n12 x truite fumée au citron,\n12 x à la terrine de lapin,\n12 x au Roquefort et aux noix.",
-   "rayon_leclerc": ""
-  },
-  {
    "id": "pfe568739",
    "nom": "POULARDE FARCIE AUX ÉPICES DE NOËL — MAÎTRE JACQUES",
    "remise": "",
@@ -5024,90 +2956,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/f6307ff91b3c1161ee264b031a168585",
    "description": "Egalement disponible au même prix kg : Aux cèpes ou Pruneaux, marrons et raisins. (Origine France)",
    "rayon_leclerc": ""
-  },
-  {
-   "id": "pd207855d",
-   "nom": "Pain complet — 3M",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "1,20 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/b795e596cf94b94eb7607df145c684d3",
-   "description": "350 g.\nLe kg : 3,43 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p9450e77d",
-   "nom": "Pavé de sandre sauce crémée au bouillon de coquillage — AGIS",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "6,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/8a5ce584ebecd87f6d9bb4d0529f4771",
-   "description": "180 g.Le kg : 38,33 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p5cb4cca0",
-   "nom": "Plateau de Petit Pâté en croute cocktail 4 recettes — MAISON BOLARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/390c21f47ddf92094579613a6d9d9544",
-   "description": "256 g.Le kg : 19,14 €.\n16 tranches.\n4 variétés : Jambon pistaches, Deux olives, Poulet moutarde à l'ancienne, Morilles et champignons noirs.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p99e0ef2a",
-   "nom": "Poêlon de Saint-Jacques* sauce Monbazillac — BIGARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/4076956bde8a30bbcb80648e55f041c0",
-   "description": "130 g.Le kg : 45,38 €.\n*Espèces et origines des Noix de St-Jacques : Pecten Maximus (France).",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "p9b7671d3",
@@ -5131,27 +2979,6 @@
    "rayon_leclerc": "Trafic"
   },
   {
-   "id": "p307c8887",
-   "nom": "Pâté croute de chapon avec pistache — MAISON BOLARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,00 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/07751ac246f4d6a4029b81b57684f7b5",
-   "description": "100 g.Le kg : 20 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "pd3c82e60",
    "nom": "RAMBOL NOIX 27% MAT.GR.",
    "remise": "",
@@ -5171,27 +2998,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/789d8cf1a399bd9bde4908568193e13c",
    "description": "Au lait écrémé reconstitué de vache.",
    "rayon_leclerc": ""
-  },
-  {
-   "id": "pfe49dc0d",
-   "nom": "Riz à l'huile de sésame éclats de noisettes et graines de lin — AGIS",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,00 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/dabe441c0f476aec3832825e64b7c07f",
-   "description": "100 g.Le kg : 20 €.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "p308c5788",
@@ -5278,69 +3084,6 @@
    "rayon_leclerc": "Trafic"
   },
   {
-   "id": "p5ed01188",
-   "nom": "Sanglier sauce Saint-Hubert — LECHEF",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/53b0296d66fe7adff1fadb4271c6192d",
-   "description": "200 g.Le kg : 22,50 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p15246d29",
-   "nom": "Sauté d'autruche sauce aux morilles",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/bf72442698390c2b404341d39dc27011",
-   "description": "230 g.Le kg : 19,57 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p2d3e204a",
-   "nom": "Tuiles pâtissières aux amandes — ASTRUC",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "3,40 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "epicerie",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/9a311880ee60ec6a64f0650f45a85f8c",
-   "description": "140 g.Le kg : 24,29 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "p693bc8ef",
    "nom": "12 MACARONS",
    "remise": "",
@@ -5362,132 +3105,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "pd4df28af",
-   "nom": "16 mini éclairs vanille/chocolat",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/ce3abeebc3f7f48930a5a352bab1fcba",
-   "description": "224 g.Le kg : 22,10 €.\nEgalement disponible au même prix : Café/Chocolat.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p7d746f54",
-   "nom": "2 Bûchettes Chocolat Noisette",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,49 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/439e7c4ddfe67fcf4af3b4d9a908a48f",
-   "description": "170 g.Le kg : 32,29 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p62b05e83",
-   "nom": "2 Bûchettes crème au beurre au chocolat",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "3,60 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/846986878fa9c279c42e976a9c87715b",
-   "description": "160 g.Le kg : 22,50 €.\nÉgalement disponible au même prix : Au café, À la vanille ou Praliné.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p4c6fd368",
-   "nom": "2 Bûchettes royale chocolat",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/5d2aa48a872b0664d74a20b8820b7fea",
-   "description": "210 g.Le kg : 23,57 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p8bee3701",
-   "nom": "2 Entremets sapin aux deux chocolats",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,60 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/d9bf6b54988ce648ef674b208f97b934",
-   "description": "82 g.\nLe kg : 31,71 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pd0641899",
-   "nom": "2 Moelleux au chocolat sapin de noël",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/f70d802aaf1f0574961a0ffbdff54842",
-   "description": "100 g.\nLe kg : 25 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "pe5d83352",
    "nom": "30 Macarons + 6 offerts",
    "remise": "",
@@ -5507,48 +3124,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/60da86dff4cc2c8099a5324afc417e27",
    "description": "462 g.\nLe kg : 21,54 €.",
    "rayon_leclerc": "Panier Frais"
-  },
-  {
-   "id": "p44d0edc5",
-   "nom": "36 Macarons + Présentoir Sapin",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "10,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/2118649c7befa726875bea86736998ad",
-   "description": "435 g.Le kg : 24,14 €.\nAssortiment composé de : Framboise, Chocolat, Citron, Pistache, Café et Vanille.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pec623da5",
-   "nom": "9 fondants au chocolat",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "6,99 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/cd982c827c802505826ee37b22933da1",
-   "description": "324 g.Le kg : 21,57 €.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "pd2495d44",
@@ -5614,69 +3189,6 @@
    "rayon_leclerc": "Panier Frais"
   },
   {
-   "id": "p5879fd1c",
-   "nom": "Brioche sapin aux pépites de chocolat",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "6,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/5ef7a3ab98638b88afef1c496616215a",
-   "description": "700 g.Le kg : 9,29 €.\nEgalement disponible au même prix : Pur beurre.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pfc14a9cc",
-   "nom": "Buche Brookies Chocolat",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "13,99 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/b55d014aca140849a6d95953696c045b",
-   "description": "6/8 parts.\n620 g.Le kg : 22,56 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pa2e83270",
-   "nom": "BÛCHE DE NOËL GOURMANDE VANILLE, POPCORN, CARAMEL & GLAÇAGE ROCHER",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "16,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/e2ffdc46afdca35e3c44823c90275fed",
-   "description": "750 g.\nLe kg : 22,60 €.",
-   "rayon_leclerc": ""
-  },
-  {
    "id": "p178250e4",
    "nom": "BÛCHE GLACÉE AUX 3 CHOCOLATS — ESKISS",
    "remise": "Ticket -20 %",
@@ -5695,90 +3207,6 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/f11cca7a8a614ef0e06a0666ba453471",
    "description": "535,60 g.Le kg : 7,08 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pa35d117b",
-   "nom": "BÛCHE ROYALE CHOCOLAT",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "14,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/8496683292ec172e28acd3aecbbfc23e",
-   "description": "530 g.\nLe kg : 28,21 €.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "pbb08b66d",
-   "nom": "Bûche Chocolat Noisette",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "13,49 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/4b9866965dc5d76c32f42f92c3b69181",
-   "description": "6/8 parts.\n410 g.Le kg : 32,90 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p99d87ac9",
-   "nom": "Bûche chocolat blanc fruits rouges manteau du Père Noël",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "11,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/062f9258f7a6284549cccdac51b909c1",
-   "description": "381 g.Le kg : 31,36 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pab756a33",
-   "nom": "Bûche crème au beurre chocolat",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "7,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/d2f93c13fbd7592b6503e1d18af2ec5a",
-   "description": "6/8 parts.\n500 g.Le kg : 12,54 €.\nEgalement disponible au même prix : Au café et au Praliné.",
    "rayon_leclerc": "Trafic"
   },
   {
@@ -5950,48 +3378,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "pb3e634b6",
-   "nom": "ENTREMETS TRIO DE CHOCOLATS \"JOYEUSES FÊTES\"",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "11,20 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/6c8a295573f4fcc88564398a363a0a6f",
-   "description": "6/8 parts.\n595 g.Le kg : 18,82 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pc4274e20",
-   "nom": "FLAN DE COURGETTES, EMMENTAL ET PARMESAN",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "1,79 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/d56f6364fe9bb828fd053ad7619f6b0b",
-   "description": "80 g.\nLe kg : 22,38 €.",
-   "rayon_leclerc": ""
-  },
-  {
    "id": "p982f28e4",
    "nom": "GRAVES DE VAYRES AOC — CHÂTEAU BARRE GENTILLOT",
    "remise": "-15 %",
@@ -6139,27 +3525,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "p1713a929",
-   "nom": "MIJOTÉ DE CANARD SAUCE AU MIEL",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,70 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/ab0b05aa42e6ef4d3695ac32af28805d",
-   "description": "250 g.\nLe kg : 22,80 €.",
-   "rayon_leclerc": ""
-  },
-  {
    "id": "p01ebd594",
    "nom": "MINI GÂCHES NATURE — NOS RÉGIONS ONT DU TALENT",
    "remise": "Ticket -20 %",
@@ -6223,27 +3588,6 @@
    "rayon_leclerc": "Trafic"
   },
   {
-   "id": "pce8fae8b",
-   "nom": "Pain aux céréales",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "1,35 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/cc2345b417a7012b8c91e5daa25e5060",
-   "description": "300 g.\nLe kg : 4,50 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "p7b7b2a2e",
    "nom": "SABLÉS GOÛT CHOCOLAT NOISETTE PETITS GOURMANDS — BN",
    "remise": "2e à -68 %",
@@ -6304,48 +3648,6 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/191bc4d9fee6d9e8c3966be3a3a3a936",
    "description": "100 g.Le kg : 10 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p5a3d6492",
-   "nom": "Sapin de Noël moelleux au chocolat",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "8,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/c19c017cf4824a029de3751f39b61e85",
-   "description": "6/8 parts.\n600 g.Le kg : 14,83 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p6051410e",
-   "nom": "Sauté de cerf jus au miel et vinaigre balsamique — AGIS",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "3,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "sucre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/d828a1282ea33c2297ce6e596cdd4e88",
-   "description": "200 g.\nLe kg : 19,50 €.",
    "rayon_leclerc": "Trafic"
   },
   {
@@ -6746,69 +4048,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/aea3de77e04c1727ff779c9c70b1720a",
    "description": "",
    "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p69c16dc9",
-   "nom": "2 BOULES DE NOËL FRUITS ROUGES",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "0,00 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "boissons",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/3bf78182c0101ea2b9c3dd0a22012ac2",
-   "description": "110 g.\nLe kg : 26,36 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p42fa4605",
-   "nom": "2 BÛCHETTES FRUITS ROUGES",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,49 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "boissons",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/9a12029baae24cdfd2c4f2369429ff48",
-   "description": "218 g.Le kg : 25,18 €.\nEgalement disponible au même prix : Mangue passion (220g) (24,95€ le kg).",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p6040fd8f",
-   "nom": "2 PÈRE NOËL FRUITS ROUGES",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "boissons",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/2954c89ced859791e399a31eeea6790f",
-   "description": "2 x 50 g (100 g).\nLe kg : 59,50 €.",
-   "rayon_leclerc": ""
   },
   {
    "id": "pd1870235",
@@ -7777,48 +5016,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "p7e8e6bcd",
-   "nom": "BÛCHE CAFÉ, PRALINÉ ET SPÉCULOOS \"CH’TI MERVEILLEUX\"",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "14,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "boissons",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/1a3c0eab7b0e7fb1f0aa3a64348d01a1",
-   "description": "770 g.\nLe kg : 19,42 €.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p22293683",
-   "nom": "BÛCHE PAVLOVA FRUITS ROUGES",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "14,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "boissons",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/1d4a754a639130aef79403d50d6ce30c",
-   "description": "580 g.\nLe kg : 25,78 €.",
-   "rayon_leclerc": ""
-  },
-  {
    "id": "p0c6c4e71",
    "nom": "CAFÉ EN GRAINS — SAN MARCO",
    "remise": "2e à -60 %",
@@ -8344,48 +5541,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "p1c8306fb",
-   "nom": "Filet de sole tropicale farcie et gambas sauce champagne — AGIS",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "6,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "boissons",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/4317f39aa593eaf2a5481d77aba406ca",
-   "description": "250 g.Le kg : 27,60 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p2effdf3e",
-   "nom": "Filets de caille sauce Champagne crème fraîche",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "boissons",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/ed3133c182d5c7b2ad82b5b9dbc12e4e",
-   "description": "215 g.Le kg : 27,44 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "pe0eaa916",
    "nom": "Foie gras de canard entier IGP de Gascogne Fleur de Sel* — MAISON MONTFORT",
    "remise": "",
@@ -8596,27 +5751,6 @@
    "rayon_leclerc": "Cave de Noël"
   },
   {
-   "id": "pa222cee0",
-   "nom": "Médaillon de veau jus aux morilles — AGIS",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "boissons",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/266b0ab6c266efabb4a3891517426638",
-   "description": "170 g.Le kg : 34,71 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "pe0d318a9",
    "nom": "NECTAR MULTIFRUITS — JAFADEN",
    "remise": "Ticket -20 %",
@@ -8635,27 +5769,6 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/67fa37ed5d3c5a2166d4787fc2bf1999",
    "description": "À base de concentrés.\n2 L.Le L : 1,26 €.\nExiste aussi : nectar orange",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pdc75dce6",
-   "nom": "Noix de Saint-Jacques* sauce Champagne — BIGARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "boissons",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/1afc963c4106fde1ae9a91a368d408ef",
-   "description": "120 g.Le kg : 49,17 €.\n*Espèce et origine des Saint-Jacques : Pecten Maximus : France.",
    "rayon_leclerc": "Trafic"
   },
   {
@@ -8804,27 +5917,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/4593a7795695f13aac9e3dd391b8acde",
    "description": "Organisme certificateur : Certipaq.\nDurée d'élevage : 81 jours minimum\nAlimentation : 100 % végétale, minérale et vitaminique dont 75% de céréales.\nGroupement : Les Fermiers du Bocage.\nEgalement disponible au même prix kg : Jaune. (Origine France)",
    "rayon_leclerc": ""
-  },
-  {
-   "id": "pd610ddbc",
-   "nom": "Poularde sauce au jus de truffes* noires",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "boissons",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/97298e188204c6c13273666146143758",
-   "description": "219 g.Le kg : 22,37 €.\n*Tuber melanosporum.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "pffd1590e",
@@ -9289,27 +6381,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "p9d463e66",
-   "nom": "2 BONHOMMES DE NEIGE CHOCOLAT PARFUM VANILLE",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "hygiene_maison",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/0772217aa55efbe207fbba78b00d166c",
-   "description": "2 x 60 g (120 g).\nLe kg : 49,58 €.",
-   "rayon_leclerc": ""
-  },
-  {
    "id": "p3ffe5c39",
    "nom": "DENTIFRICE — ORAL-B",
    "remise": "-40 %",
@@ -9499,27 +6570,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "p6fea356d",
-   "nom": "ASSORTIMENT \"CAFÉ GOURMET\"",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "3,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "animaux",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/2fb6b6cfde975a32cf411c2498df3678",
-   "description": "20 pièces.\n130 g.\nLe kg : 30,38 €.",
-   "rayon_leclerc": ""
-  },
-  {
    "id": "p84d8d217",
    "nom": "CHIPS GOURMET — LAY'S",
    "remise": "2e à -60 %",
@@ -9560,48 +6610,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/a22408420eed2ef6c6a062ddbbe7c041",
    "description": "40 cm x 40 cm. Coloris or.\nAutres modèles disponibles à différents prix.",
    "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p57d75e37",
-   "nom": "4 Mini-boîtes St Jacques* au cidre — GUYADER",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "6,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/caff86eae8e5bd97e37314ee434d8a0d",
-   "description": "140 g.Le kg : 49,29 €.\nEgalement disponible au même prix : Mini-boîtes Saumon Yuzu et petits légumes.\n*Espèces et origines des Saint-Jacques : Zygochlamys patagonica Argentine.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pa6d9a78e",
-   "nom": "ASSORTIMENT DE 6 MINI MUFFINS FOIE GRAS ET 6 MINI SAPINS CHÈVRE FIGUE MIEL",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/5118fdcb57159a409804c3a77eaf64df",
-   "description": "165 g.\nLe kg : 29,70 €.",
-   "rayon_leclerc": ""
   },
   {
    "id": "p032f4d32",
@@ -9730,111 +6738,6 @@
    "rayon_leclerc": "Trafic"
   },
   {
-   "id": "p3acdf21f",
-   "nom": "16 canapés traiteur",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "8,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/38951ed9ece215665b7aa4aed39a2c08",
-   "description": "115 g.Le kg : 77,39 €.\n4 Variétés :\nTomate, fromage de brebis et chorizo.\nFromage de chèvre tomate et roquette.\nBacon fumé, fromage frais et cornichon.\nCrème ciboulette et saumon fumé.\nEgalement disponible au même prix : 16 Canapés de la Mer (105g) (84,76 € le kg)",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p47986bd5",
-   "nom": "16 petits fours \"joyeuses fêtes\"",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "6,70 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/f8719607fd9a9f3c72f3f830308419ed",
-   "description": "203 g.Le kg : 33 €.\nEgalement disponible au même prix : Au Chocolat (208g) (32,21€ le kg) et Aux Fruits (225g) (29,78€ le kg).",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p33884a7c",
-   "nom": "18 MINI BURGERS — MIX BUFFET",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "21,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/4a2fc3189176e966f29d430999d78bfe",
-   "description": "720 g.Le kg : 29,86 €.\n3 variétés :\nCheese sauce ketchup\nPoulet sauce barbecue\nMontagnard sauce oignon.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p56c43e43",
-   "nom": "2 Bûchettes Exotique",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,49 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/50dd4b89b5a347859a2278e45a35cee6",
-   "description": "170 g.Le kg : 32,29 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p8b37a9bc",
-   "nom": "2 Bûchettes Tatin",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,49 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/a77e6a0719c0a474615e5f8d2fbffa36",
-   "description": "170 g.Le kg : 32,29 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "pb68884ec",
    "nom": "20 mini navettes lunch",
    "remise": "",
@@ -9856,48 +6759,6 @@
    "rayon_leclerc": "Panier Frais"
   },
   {
-   "id": "p88681963",
-   "nom": "24 mini sandwiches polaires",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "12,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/8c4c4afde64c96513fa05cfd7a5497fa",
-   "description": "270 g.Le kg : 47,78 €.\n3 variétés :\nSaumon fumé crème ciboulette.\nFromage de chèvre et tomates mi-séchées.\nJambon cuit supérieur et beurre à la fleur de sel.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pcdcad538",
-   "nom": "24 petits fours signature — MIX BUFFET",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "13,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/931deb64490c1e0b1ff99494adbe4b44",
-   "description": "365 g.Le kg : 38,08 €.\n6 variétés :\nCakes chèvre figues\nPaniers forestiers\nGougères saumon\nPréfous noix de Saint-Jacques*\nQuiches noix de Saint-Jacques*\nCakes saumon.\n*Espèces et origines des Noix de Saint-Jacques : Argopecten purpuratus (Pérou), Zygochlamys patagonica (Argentine), Chlamys opercularis (Iles Feroe), Chlamys islandica (Norvège).",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "p650603bb",
    "nom": "3 MINI-FONTAINES — DEVINEAU",
    "remise": "",
@@ -9916,90 +6777,6 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/dd52af3257d21a44145c1adc07738272",
    "description": "Autres modèles disponibles à différents prix.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p7a977adb",
-   "nom": "32 Canapés de la mer",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "16,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/0df879aa51215b9c2b14856c614cdba7",
-   "description": "215 g.Le kg : 78,60 €.\n4 Variétés :\nChiffonnade saumon fumé et basilic.\nSaumon fumé, fromage frais et graines de pavot.\nCrevette et fromage frais citronné.\nThon, tomates et câpres, fève de soja.\nEgalement disponible au même prix : 32 Canapés Traiteur (220g) (76,82 € le kg).",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p3d35d4a9",
-   "nom": "36 canapés de Noël",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "18,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/a4461bb8afe519ab917a62855fcdca50",
-   "description": "250 g.Le kg : 75,60 €.\n5 variétés :\nSaumon fumé et crème ciboulette\nCanard et vinaigre balsamique\nŒufs de truite et fromage à la truite fumée\nJambon Serrano et fromage aux piquillos\nPerle de poivrons et délice de poivrons rouges.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p7fe5c3af",
-   "nom": "4 Mini chalet saint jacques* piment d'Espelette — MAISON SAPRESTI",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "9,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/0292bad777794d3c90f196758a2ff522",
-   "description": "120 g.Le kg : 82,50 €.\nEgalement disponible au même prix : Mini chalet marrons ail noir.\n*Espèce et origine de la Saint-Jacques : Zygochlamys Patagonica (Argentine).",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p9b067ff5",
-   "nom": "4 mini cuillères — BIGARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "3,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/b50ec8a0ebb91356e7619a4db288368b",
-   "description": "80 g.Le kg : 49,38 €.\n2 variétés :\nTartare de Saint-Jacques* aux algues\nTartare de langoustines.\n*Origine St Jacques : Pecten maximus, origine France.",
    "rayon_leclerc": "Trafic"
   },
   {
@@ -10024,111 +6801,6 @@
    "rayon_leclerc": "Trafic"
   },
   {
-   "id": "p1000a5b4",
-   "nom": "40 NAVETTES COCKTAIL",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "18,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/a2e034a4abdca3c664b0bf6ef59bd605",
-   "description": "600 g.\nLe kg : 31,58 €.\nComposé de :\n10 x mousse de saumon et aneth,\n10 x mousse de canard à l’orange,\n10 x fromage ail et fines herbes,\n10 x mousse de crabe.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "pc38104d4",
-   "nom": "48 mini canapés Régions de France",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "19,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/4382d2a111a6afe36bf70f991d0f61e7",
-   "description": "240 g.Le kg : 82,92 €.\n8 variétés :\nComté AOP et noix sur pain de mie aux noix.\nSaucisse sèche et moutarde de Dijon.\nSaumon fumé, fromage frais, fleur de sel de Guérande.\nCanard confit et piment d’Espelette sur pain de mie noir.\nPomme poêlée et camembert de Normandie AOP.\nDélice de poivrons rouges sur pain de mie.\nFourme d’Ambert et poire.\nOlivade et pistou.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p2efa2672",
-   "nom": "48 petits fours — MIX BUFFET",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "19,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/52f31b2b3bd25beff9ec3c07d76883ae",
-   "description": "670 g.Le kg : 29,70 €.\n4 variétés :\nQuiches Lorraine\nCakes jambon olives\nSaucisses costumées\nGougères fromage.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pb485cc1c",
-   "nom": "8 Mini cups apéritives — BIGARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "6,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/9ddde5419367d2cd99b293f87a764445",
-   "description": "160 g.Le kg : 43,44 €.\n2 variétés :\nCrabe et rillette océane saumon fumé\nSaumon et crème au thé vert matcha",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pdd58f574",
-   "nom": "8 Mini moelleux Saint-Jacques* — MAISON SAPRESTI",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/d2738921900771fbaed64acfa26cb102",
-   "description": "100 g.Le kg : 55 €.\nEgalement disponible au même prix : Mini Moelleux Saumon.\n*Espèce et origine de la Saint-Jacques : Zygochlamys patagonica : Argentine",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "p2d4a929a",
    "nom": "ANETH — LES CRUDETTES",
    "remise": "-30 %",
@@ -10147,27 +6819,6 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/9fa8a9e3ef2d5214eca9b024369b25a6",
    "description": "11 g.\nLe kg : 89,09 €\nEgalement disponible au même prix : Estragon ou Menthe ou Persil plat (Transformé en France)",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p4069cd05",
-   "nom": "ASSORTIMENT 9 MINI COQUILLES SAINT-JACQUES* À LA BRETONNE",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/67b2cdd98c261c7897456eb0bed049a4",
-   "description": "135 g.\nLe kg : 40,74 €.\n*Espèce et origine des noix de Saint-Jacques : Zygochlamys patagonica (Argentine).",
    "rayon_leclerc": ""
   },
   {
@@ -10192,27 +6843,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "p835e23dc",
-   "nom": "ASSORTIMENT DE 6 VERRINES",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,45 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/892a53f97418b6fcf39f0b73a7e32a93",
-   "description": "240 g.\nLe kg : 22,71 €.\nComposé de : 3 x Courgette façon pesto, chèvre, poivrons rouges, 3 x Saumon, fromage frais, concombre.",
-   "rayon_leclerc": ""
-  },
-  {
    "id": "p62ec76ae",
    "nom": "Alpro Vanille — ALPRO",
    "remise": "2e à -60 %",
@@ -10231,48 +6861,6 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/f2e90690fdf05d6095b25367708c0621",
    "description": "500 g.Le kg : 3,26 €.Par 2 (1 kg) : 2,23 € au lieu de 3,18 €.Le kg : 2,23 €.\nMême promotion disponible sur d'autres variétés signalées en magasin.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p751af615",
-   "nom": "Assortiment 12 Mini blinis de fêtes — BIGARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "7,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/4338bcb870e6b776068f4fc32a408437",
-   "description": "144 g.Le kg : 54,86 €.\n3 variétés :\nFromage échalote/ciboulette et saumon fumé.\nFromage tomate/basilic/pavot et noix de Saint-Jacques*.\nFromage échalote /ciboulette et poivron.\n*Espèce et origine des noix de Saint-Jacques : Zygochlamys patagonica : Argentine.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pac931140",
-   "nom": "Assortiment Gourmand — ASTRUC",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/bbe745abc9a5ade387181a09479564fe",
-   "description": "370 g.Le kg : 13,38 €.",
    "rayon_leclerc": "Trafic"
   },
   {
@@ -10315,27 +6903,6 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/584338bfd97aec053a8f922aa612a3ec",
    "description": "11 g.\nLe kg : 89,09 €",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "pe384f8a3",
-   "nom": "BOULE DE CAMPAGNE",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "1,45 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/9912bafa1c370bb81ca13bd8bff77974",
-   "description": "400 g.\nLe kg : 3,63 €.",
    "rayon_leclerc": ""
   },
   {
@@ -10400,27 +6967,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/6732cca8cd508fe4be858867316fadc1",
    "description": "32.00% vol.\n70 cl.Le L : 16,43 €.\nExiste aussi : Boissons spiritueuses lime, tropical ou vodka pure grain à un degré d'alcool & prix différents.",
    "rayon_leclerc": ""
-  },
-  {
-   "id": "p7f79e19e",
-   "nom": "BUCHE CHALET",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "13,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/1d9457d6b9406bb9fc2a14ee812fc444",
-   "description": "452 g.Le kg : 29,87 €.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "p55503fd8",
@@ -10505,90 +7051,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/b05864a81be0f83c49a0b05dcd331a56",
    "description": "Coloris variés.",
    "rayon_leclerc": "Panier Frais"
-  },
-  {
-   "id": "pf61cbc4f",
-   "nom": "BÛCHE FONDANTE AU CARAMEL",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "15,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/cb2d8d520a0149785c8ea5280834c9c9",
-   "description": "670 g.\nLe kg : 23,81 €.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "pc5c2ea6a",
-   "nom": "BÛCHE NORMANDE FAÇON TATIN",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "14,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/532aed2242011d37ea15c1668b17db60",
-   "description": "643 g.\nLe kg : 23,25 €.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "pede0ffac",
-   "nom": "Bûche Exotique",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "13,49 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/85d29a3c28ac737fd090df016a1882c4",
-   "description": "6/8 parts.\n570 g.Le kg : 23,67 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p37391d73",
-   "nom": "Bûche Tatin",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "13,49 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/9f5d0b8f51653ff917e38ca645043b7e",
-   "description": "6/8 parts.\n560 g.Le kg : 24,09 €.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "p43f4cbb5",
@@ -10696,27 +7158,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "p2040442c",
-   "nom": "Cassolette de Saint-jacques* et homard — BIGARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/eea15a14997386051145d3e8764db090",
-   "description": "130 g.Le kg : 45,38 €.\n*Espèces et origines des Noix de St-Jacques : Zygochlamys Patagonica : Origine Argentine.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "pb8163e55",
    "nom": "Choucroute garnie d'Alsace FORMAT FAMILIAL — STŒFFLER",
    "remise": "",
@@ -10759,27 +7200,6 @@
    "rayon_leclerc": "Panier Frais"
   },
   {
-   "id": "pc54f43cd",
-   "nom": "Coquille saint-jacques* à la normande — BIGARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/a16e66c5595b05c2f0b55078691d6fef",
-   "description": "180 g.Le kg : 27,22 €.\n*Espèce et origine de la Saint-Jacques : Pecten Maximus (France).",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "p099f46b4",
    "nom": "DEMI-COPPA DES PYRÉNÉES — MICHEL DUPUY",
    "remise": "",
@@ -10819,27 +7239,6 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/a64cde0ade5d4578775fe1ec96d55fbe",
    "description": "2 x 336 g (672 g).\nLe kg : 17,50 €.\nEgalement disponible au même prix : Corsé ou Espresso.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "pd9fc24fc",
-   "nom": "DUO DE CAKES FESTIFS",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,29 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/b2f05e93fd62667020a16b3438e6d1a0",
-   "description": "175 g.\nLe kg : 24,51 €.\nComposé de : 1 x cake Saint-Jacques* citron pavot, 1 x cake saumon fumé aux agrumes.\n*Espèce et origine des noix de Saint-Jacques : Zygochlamys patagonica (Argentine).",
    "rayon_leclerc": ""
   },
   {
@@ -10927,69 +7326,6 @@
    "rayon_leclerc": "Trafic"
   },
   {
-   "id": "p69241982",
-   "nom": "GALANTINE DU TERROIR NORMAND",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "1,39 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/b9d28f1f63908715ca0802adf9abebfa",
-   "description": "60 g.\nLe kg : 23,17 €.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p10b3fbd7",
-   "nom": "Gratin dauphinois — MAISON SAPRESTI",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,00 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/756433598c5b433d87d66f2c79930089",
-   "description": "90 g.Le kg : 22,22 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p703a2043",
-   "nom": "Gratin de lotte et saint-jacques",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "3,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/6e441f4fb4e0771441511c952741b72e",
-   "description": "150 g.Le kg : 26 €.\n*Espèce et origine de la Saint-Jacques : Zygochlamys patagonica : Argentine.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "p87a74994",
    "nom": "HUITRE CREUSE DE BRETAGNE SPECIALE N3 — NOS RÉGIONS ONT DU TALENT",
    "remise": "",
@@ -11050,69 +7386,6 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/34a5d1171fbf2e3739345fdb7edb6948",
    "description": "Au lait cru de vache.\n500 g.\nLe kg : 10,98 €.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "pbba83460",
-   "nom": "LA COLLECTION PRESTIGE",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "19,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/d706d7181c6a9d184098c21c4a673ed8",
-   "description": "Composé de :\n• Saint Nectaire fermier AOP Médaillé 27% de Mat. Gr., au lait cru de vache, 200 g.\n• Ossau Iraty AOP 36% de Mat. Gr., au lait pasteurisé de brebis, 160 g.\n• 3 Rocamadour AOP “Nos Régions ont du talent” 24% de Mat. Gr., au lait cru de chèvre, 3 x 35 g (105 g).\n• Triple Crème “Fromagerie Germain” 41% de Mat. Gr., au lait pasteurisé de vache, 180 g.\n• Comté AOP 24 mois d’affinage “Juraflore” 35% de Mat. Gr., au lait cru de vache, 150 g.\n• Roquefort AOP Papillon 32% de Mat. Gr., au lait cru de brebis, 150 g.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p55078abc",
-   "nom": "LA PLANCHE GOURMANDE",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "9,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/78b531226c83209d834921192ad3d1a5",
-   "description": "Composé de :\n• Brie Roitelet 31% de Mat. Gr., au lait pasteurisé de vache, 200 g.\n• Tomme de montagne 28% de Mat. Gr., au lait cru de vache 200 g.\n• Le Saint-Mont des Alpes 34% de Mat. Gr., au lait cru de vache, 200 g.\n• Gouda au basilic 33% de Mat. Gr., au lait pasteurisé de vache, 200 g.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p4776a598",
-   "nom": "LA SÉLECTION TERROIR",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "15,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/45b46891cd8b56eb4bc0e5719b62052c",
-   "description": "Composé de :\n• Comté AOP 18 mois d’affinage “Juraflore” 35% de Mat. Gr., au lait cru de vache, 150 g.\n• Morbier AOP 100 jours d’affinage “Juraflore” 29% de Mat. Gr., au lait cru de vache, 150 g.\n• Tomme de chèvre fondante “La Pointe Percée” 29% de Mat. Gr., au lait pasteurisé de chèvre, 200 g.\n• Fourme d’Ambert AOP “Nos Régions du talent” 28% de Mat. Gr., au lait pasteurisé de vache, 200 g.\n• Brie de Meaux AOP “Nos Régions du talent” 21% de Mat. Gr., au lait cru de vache, 200 g.",
    "rayon_leclerc": ""
   },
   {
@@ -11200,27 +7473,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "p8d025493",
-   "nom": "LE TOUR DE NORMANDIE",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "12,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/7555405e2cf27598cf8ff6ee9c98af53",
-   "description": "Composé de :\n• Camembert AOP Spécial Affiné “Réo” 22% de Mat. Gr., au lait cru de vache, 250 g.\n• Demi Pont-L’Évêque AOP “Isigny Sainte-Mère” 22% de Mat. Gr., au lait pasteurisé de vache, 175 g.\n• Cœur de Neufchâtel AOP “Villiers” 24% de Mat. Gr., au lait cru de vache, 200 g.\n• Tomme de Normandie “Isigny Sainte-Mère” 32% de Mat. Gr., au lait pasteurisé de vache, 160 g.\n• Pavé d’Isigny “Isigny Sainte-Mère” 28% de Mat. Gr., au lait pasteurisé de vache, 200 g.",
-   "rayon_leclerc": ""
-  },
-  {
    "id": "pb1859cee",
    "nom": "LIMONADE ARTISANALE — LORINA",
    "remise": "2e à -50 %",
@@ -11284,90 +7536,6 @@
    "rayon_leclerc": "Trafic"
   },
   {
-   "id": "pc913cbba",
-   "nom": "MENU DÉLICE",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "9,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/781c188a36ab0d1e562d112700916dda",
-   "description": "ENTRÉE\nTranche de pâté en croûte Saumon Atlantique farci à la mousseline de poisson et légumes (100 g)\nPLAT\nChapon, jus au Sauternes, champignons & châtaignes (200 g)\nACCOMPAGNEMENT\nGratin dauphinois (90 g)",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "pba7f5262",
-   "nom": "MENU ENFANT",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/017e8b102a459cbc4f5f3c1720f2917c",
-   "description": "ENTRÉE\nBonhomme de neige feuilleté au jambon et fromage (70 g)\nPLAT\nAiguillettes de poulet à la Normande (240 g)\nACCOMPAGNEMENT\nPommes dauphines (100 g)\nBOISSON\nBrique de jus d’orange sans pulpe “Jafaden” (20 cl)",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p387d703a",
-   "nom": "MENU RAFFINÉ",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "24,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/72b50b29628a32c9f5666d3687e4bf74",
-   "description": "1ÈRE ENTRÉE\nTranche de foie gras de canard entier (40 g)\n2ÈME ENTRÉE (1 entrée à choisir parmi les 2 suivantes)\n• Bouchée de chapon aux cèpes (150 g) ou\n• Bouchée de lotte et de Saint-Jacques* (150 g)\n1ER PLAT (1 plat à choisir parmi les 2 suivants)\n• Poularde sauce au jus de truffe noire** (215 g) ou\n• Médaillon de veau, jus aux morilles (170 g)\n2ÈME PLAT (1 plat à choisir parmi les 2 suivants)\n• Filet de daurade royale sauce hollandaise (160 g) ou\n• Pavé de saumon sauce beurre blanc (180 g) ACCOMPAGNEMENTS\nFondue de poireaux (100 g) et Écrasé de pommes de terre au Comté (100 g)\n*Espèce et origine des noix de Saint-Jacques : Zygochlamys patagonica (Argentine).\n**Tuber melanosporum.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "pee3d8321",
-   "nom": "MENU SAVEUR",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "16,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/f477819aa87013c38c2d0601c6627169",
-   "description": "1ÈRE ENTRÉE\nTranche de foie gras de canard (30% morceaux) (40 g)\n2ÈME ENTRÉE\nCoquille Saint-Jacques* à la Normande (150 g)\nPLAT (1 plat à choisir parmi les 2 suivants)\n• Chapon sauce foie gras (180 g) ou\n• Duo de saumons & crevettes, sauce crémée au bouillon de coquillages (160 g)\nACCOMPAGNEMENT (1 accompagnement à choisir parmi les 2 suivants)\n• Écrasé de carottes au cumin (100 g) ou\n• Écrasé de pommes de terre au beurre d’Isigny (110 g)\nEspèce et origine des noix de Saint-Jacques : Zygochlamys patagonica (Argentine).",
-   "rayon_leclerc": ""
-  },
-  {
    "id": "p3e5a961b",
    "nom": "MEULE DU BESAC 30% MAT. GR.",
    "remise": "",
@@ -11387,48 +7555,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/86f47996a2534bc7c62663742eb370ff",
    "description": "Au lait pasteurisé de vache.\n190 g.\nLe kg : 15,79 €.\nÉgalement disponible au même prix en différentes variétés.",
    "rayon_leclerc": ""
-  },
-  {
-   "id": "p2728d6d7",
-   "nom": "Marrons confits",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/913ed82cd60751349e87311600910ef5",
-   "description": "123 g.Le kg : 20,33 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pe7b40592",
-   "nom": "Mini-cakes aux Saint-Jacques* à la Bretonne — GUYADER",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "5,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/52f04262b17ea9a9f0ee12bc960a5de6",
-   "description": "12 unités.\n180 g.Le kg : 32,78 €.\n*Espèces et origines des Saint-Jacques : Amusium pleuronectes, Argopecten purpuratus, Chlamys albidus, Chlamys islandica, Chlamys opercularis, Pecten maximus, Placopecten magellanicus, Zygochlamys Patagonica : Pérou, Chili, USA, Russie, Islande, Ecosse, Irlande, France, Iles Feroe, Canada, Argentine.",
-   "rayon_leclerc": "Trafic"
   },
   {
    "id": "pf8379953",
@@ -11515,195 +7641,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "p9cd3bb52",
-   "nom": "PLATEAU DE 12 TRÈS GROS ESCARGOTS* DE BOURGOGNE",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "7,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/3b64d0f09a5befc4c68db126aa88465b",
-   "description": "125 g.\nLe kg : 63,60 €.\n*Chairs : Helix Pomatia Linné.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p130648ab",
-   "nom": "PLATEAU DE 15 VERRINES ÉLÉGANCE",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "15,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/5f6d083210e6cff58d14379ad1d6972d",
-   "description": "525 g.\nLe kg : 30,38 €.\nComposé de :\n3 x crevette ananas,\n3 x chèvre tomate,\n3 x saumon fumé concombre,\n3 x brunoise de légumes et filet de canard,\n3 x pomme, poulet mariné au curry.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p0567e7fc",
-   "nom": "PLATEAU DE 20 VERRINES SPHÈRES MAJESTIC",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "16,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/1812b7110feb84cd6e15a310964a7608",
-   "description": "375 g.\nLe kg : 45,20 €.\nComposé de :\n4 x cabillaud et aïoli,\n4 x filet de canard et tomate,\n4 x courgette et ricotta,\n4 x carotte, poulet et fève,\n4 x tomate, marinade persillée.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p72a2063d",
-   "nom": "PLATEAU DE 24 BRIOCHETTES DE NOS RÉGIONS",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "12,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/32aa5055bab36e225a6cd1a025e47f7f",
-   "description": "360 g.\nLe kg : 35,97 €.\nComposé de :\n6 x noix de Saint-Jacques* à la méridionale,\n6 x façon fondue savoyarde,\n6 x poulet à la basquaise au piment d’Espelette,\n6 x crevette et pistou à la provençale.\n*Espèce et origine des noix de Saint-Jacques : Zygochlamys patagonica (Argentine).",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "pe6ea0f06",
-   "nom": "PLATEAU DE 24 BRIOCHETTES À L’ESCARGOT*",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "11,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/4c76578e489d158b1edf3f933f617d35",
-   "description": "310 g.\nLe kg : 38,55 €.\n*Chairs : Helix pomatia.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p39f7bf6d",
-   "nom": "PLATEAU DE 24 CANAPÉS CLASSIQUE",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "8,45 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/66a9097e33341947d89db787fa4553c6",
-   "description": "185 g.\nLe kg : 45,68 €.\nComposé de :\n4 x mimosa aux olives,\n4 x thon au piment d’Espelette,\n4 x mousse de canard à l’orange,\n4 x guacamole et surimi,\n4 x chèvre à la noisette,\n4 x saucisse sèche au paprika.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "pf3f66669",
-   "nom": "PLATEAU DE 24 VERRINES DÉCOUVERTES",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "19,99 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/33b412d02d22c63d38de40ed177087ee",
-   "description": "804 g.\nLe kg : 24,86 €.\nComposé de :\n6 x guacamole et poulet rôti,\n6 x tomate, fromage de chèvre et pesto,\n6 x carotte et pois chiche vert,\n6 x saumon, courgette et ciboulette.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "pb56c5c36",
-   "nom": "PLATEAU DE 32 PETITS FOURS SALÉS TRADITION",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "14,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/e72015e72913cbf0ed9e5420db58a419",
-   "description": "384 g.\nLe kg : 38,93 €.\nComposé de :\n4 mini pizzas,\n5 mini saucisses feuilletées,\n4 mini gougères au Comté,\n5 mini brochettes au pruneau et au lard,\n5 mini croques à l’emmental,\n5 mini bouchées au ris de veau,\n4 mini quiches.",
-   "rayon_leclerc": ""
-  },
-  {
-   "id": "p1091e33f",
-   "nom": "PLATEAU DE 48 CANAPÉS CONSTANCE",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "17,95 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/5ac9aba3688a4033c4a1ccd0d98ca64a",
-   "description": "415 g.\nLe kg : 43,25 €.\nComposé de :\n6 x saumon fumé / mousseline arôme citron,\n6 x crevette / guacamole,\n6 x crumble de chèvre / tomate,\n6 x thon / piment d’Espelette,\n6 x mousse de canard / orange confite,\n6 x poulet tandoori,\n6 x légumes du soleil / fromage de brebis,\n6 x miettes de surimi et rouille.",
-   "rayon_leclerc": ""
-  },
-  {
    "id": "pf740d904",
    "nom": "PLATEAU DE FRANCE",
    "remise": "",
@@ -11746,27 +7683,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "p6881724f",
-   "nom": "Préfou Foie gras — MIX BUFFET",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "6,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/045172fc7d988dba24e75be8967e89f3",
-   "description": "275 g.Le kg : 23,64 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
    "id": "p9abfe9da",
    "nom": "RECHARGE — NESQUIK",
    "remise": "2e à -60 %",
@@ -11785,27 +7701,6 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/2b3a51d951437b2de05075fa36d44edf",
    "description": "800 g.Le kg : 5,76 €.Par 2 (1,600 kg) : 6,45 € au lieu de 9,22 €.Le kg : 4,03 €.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p5c5e27a8",
-   "nom": "Risotto aux cèpes — LECHEF",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/9f23159b622f56c7f8c7b43013131f31",
-   "description": "100 g.Le kg : 25 €.",
    "rayon_leclerc": "Trafic"
   },
   {
@@ -12124,27 +8019,6 @@
    "rayon_leclerc": ""
   },
   {
-   "id": "p6f941652",
-   "nom": "TRILOGIE DE 18 MINI HOT-DOG",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "10,45 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/a41777e2a2ede34673f7837b69c1df8e",
-   "description": "328 g.\nLe kg : 31,86 €.\nComposé de :\n6 x fromage,\n6 x moutarde ketchup,\n6 x relish cheddar.",
-   "rayon_leclerc": ""
-  },
-  {
    "id": "p7b0dce3b",
    "nom": "Tarama maxi format MSC — BLINI",
    "remise": "Ticket -34 %",
@@ -12163,48 +8037,6 @@
    "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G129G/1376",
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/0c092cec98985cccee7c37137eaed576",
    "description": "330 g.Le kg : 8,15 €.\nEgalement disponible au même prix : Tzatzíki Ou houmous.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p7b83eb8a",
-   "nom": "Trilogie de la mer au monbazillac — BIGARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "4,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/4934e6bc9dd28763284d24c7398289dc",
-   "description": "180 g.Le kg : 27,22 €.\nSaint-Jacques*, Crevettes & Saumon Fumé.\n*Espèce et origine des Saint-Jacques : Pecten Maximus : France.",
-   "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "p9d942b53",
-   "nom": "Trilogie de la terre — BIGARD",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "6,90 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/e3a72dc47c77122dbc8fcf5e8c69160b",
-   "description": "180 g.Le kg : 38,33 €.\nFoie gras, Caille marinée & Champignons cuisinés.",
    "rayon_leclerc": "Trafic"
   },
   {
@@ -12227,27 +8059,6 @@
    "image": "https://nos-catalogues-promos-v2.e.leclerc/media/faff9feda5b856f1f8c0e292022f1f7c",
    "description": "Basilic, Huile de sésame & sauce soja ou Agrumes miel\n36 cl.Le L : 8,19 €.Par 2 (72 CL) : 4,13 € au lieu de 5,90 €.Le L : 5,74 €.",
    "rayon_leclerc": "Trafic"
-  },
-  {
-   "id": "pa8d6fbce",
-   "nom": "ÉCRIN DE CHAPON",
-   "remise": "",
-   "remise_detail": "",
-   "remise_pct": 0,
-   "prix": "2,50 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "autre",
-   "magasins": [
-    "houlme"
-   ],
-   "du": "2026-12-01",
-   "au": "2026-12-31",
-   "catalogue": "Carte traiteur festive",
-   "catalogue_url": "https://nos-catalogues-promos-v2.e.leclerc/catalog/26G091G/1376",
-   "image": "https://nos-catalogues-promos-v2.e.leclerc/media/6a4274d994960d74bd7a6ed77c635c58",
-   "description": "100 g.\nLe kg : 25 €.",
-   "rayon_leclerc": ""
   },
   {
    "id": "pe13c31dc",
@@ -17505,6 +13316,29 @@
    "enseigne": "Action"
   },
   {
+   "id": "a777acf4d",
+   "nom": "Pantalon de sport thermique Kaytan",
+   "remise": "Affaire de la semaine",
+   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
+   "remise_pct": null,
+   "prix": "5,98 €",
+   "v": 2,
+   "prix_avant": "",
+   "categorie": "maison",
+   "magasins": [
+    "action"
+   ],
+   "du": "2026-12-30",
+   "au": "2027-01-05",
+   "catalogue": "Les affaires du moment",
+   "catalogue_url": "https://www.action.com/fr-fr/p/2568218/pantalon-de-sport-thermique-kaytan/",
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2568218_8718964297269-110_01_rz4tux.webp",
+   "description": "Tailles S-XL | Diverses couleurs | 5,98 €/pce",
+   "detail": "Tailles S-XL | Diverses couleurs",
+   "rayon_leclerc": "",
+   "enseigne": "Action"
+  },
+  {
    "id": "a5dcfe36c",
    "nom": "Mélange noix de cajou et cacahuètes salées Snacks of the World",
    "remise": "Affaire de la semaine",
@@ -19851,29 +15685,6 @@
    "enseigne": "Action"
   },
   {
-   "id": "a777acf4d",
-   "nom": "Pantalon de sport thermique Kaytan",
-   "remise": "Affaire de la semaine",
-   "remise_detail": "Prix bas Action, valable dans tous les magasins Action.",
-   "remise_pct": null,
-   "prix": "5,98 €",
-   "v": 2,
-   "prix_avant": "",
-   "categorie": "maison",
-   "magasins": [
-    "action"
-   ],
-   "du": "2026-12-30",
-   "au": "2027-01-05",
-   "catalogue": "Les affaires du moment",
-   "catalogue_url": "https://www.action.com/fr-fr/p/2568218/pantalon-de-sport-thermique-kaytan/",
-   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_1920/2568218_8718964297269-110_01_rz4tux.webp",
-   "description": "Tailles S-XL | Diverses couleurs | 5,98 €/pce",
-   "detail": "Tailles S-XL | Diverses couleurs",
-   "rayon_leclerc": "",
-   "enseigne": "Action"
-  },
-  {
    "id": "a8454ba01",
    "nom": "T-shirt de sport thermique Kaytan",
    "remise": "Affaire de la semaine",
@@ -20027,86 +15838,6 @@
  ],
  "recettes": [
   {
-   "id": "rea8f9761",
-   "titre": "Salade niçoise",
-   "temps_min": 20,
-   "personnes": 4,
-   "nb_promos": 5,
-   "prix_revient": "8,76 €",
-   "prix_par_personne": "2,19 €",
-   "economie": "2,42 €",
-   "prix_approximatif": true,
-   "images": [
-    "https://nos-catalogues-promos-v2.e.leclerc/media/9999eeddc6b3b5b58f6c39c660013b9f",
-    "https://nos-catalogues-promos-v2.e.leclerc/media/ef564dbe502f70ae45180ba85825a5ca",
-    "https://nos-catalogues-promos-v2.e.leclerc/media/aba93256bcdf356d0680a90d67f93427"
-   ],
-   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Salade_ni%C3%A7oise_001.jpg/960px-Salade_ni%C3%A7oise_001.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "photo_credit": "Photo : Wikimédia Commons",
-   "note_prix": "Prix de revient approximatif : les ingrédients hors promo sont estimés (moyennes Open Prices ou estimations), sauf ceux relevés sur vos tickets de caisse.",
-   "ingredients": [
-    {
-     "nom": "Thon en boîte",
-     "quantite": "2 boîtes",
-     "promo_id": "p940c758c",
-     "en_promo": true,
-     "prix": "2,80 €",
-     "prix_approximatif": true,
-     "prix_source": "promo"
-    },
-    {
-     "nom": "Œufs",
-     "quantite": "4",
-     "promo_id": "",
-     "en_promo": false,
-     "prix": "1,20 €",
-     "prix_approximatif": true,
-     "prix_source": "estimation"
-    },
-    {
-     "nom": "Tomates",
-     "quantite": "4",
-     "promo_id": "l4dd37bb6",
-     "en_promo": true,
-     "prix": "1,58 €",
-     "prix_approximatif": true,
-     "prix_source": "promo"
-    },
-    {
-     "nom": "Haricots verts",
-     "quantite": "300 g",
-     "promo_id": "p500b9d5d",
-     "en_promo": true,
-     "prix": "1,20 €",
-     "prix_approximatif": true,
-     "prix_source": "promo"
-    },
-    {
-     "nom": "Olives",
-     "quantite": "80 g",
-     "promo_id": "p3a7dccf2",
-     "en_promo": true,
-     "prix": "0,78 €",
-     "prix_approximatif": true,
-     "prix_source": "promo"
-    },
-    {
-     "nom": "Salade",
-     "quantite": "1",
-     "promo_id": "l9707471f",
-     "en_promo": true,
-     "prix": "1,20 €",
-     "prix_approximatif": true,
-     "prix_source": "promo"
-    }
-   ],
-   "etapes": [
-    "Cuire les œufs 10 min et les haricots 8 min.",
-    "Disposer salade, tomates, haricots, thon, œufs et olives.",
-    "Assaisonner de vinaigrette."
-   ]
-  },
-  {
    "id": "rb86ab510",
    "titre": "Croque-monsieur et salade",
    "temps_min": 20,
@@ -20175,6 +15906,85 @@
     "Beurrer le pain, garnir de jambon et de fromage.",
     "Cuire 10 min au four à 200 °C ou à l'appareil.",
     "Servir avec la salade."
+   ]
+  },
+  {
+   "id": "rea8f9761",
+   "titre": "Salade niçoise",
+   "temps_min": 20,
+   "personnes": 4,
+   "nb_promos": 4,
+   "prix_revient": "8,76 €",
+   "prix_par_personne": "2,19 €",
+   "economie": "2,42 €",
+   "prix_approximatif": true,
+   "images": [
+    "https://nos-catalogues-promos-v2.e.leclerc/media/9999eeddc6b3b5b58f6c39c660013b9f",
+    "https://nos-catalogues-promos-v2.e.leclerc/media/aba93256bcdf356d0680a90d67f93427"
+   ],
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Salade_ni%C3%A7oise_001.jpg/960px-Salade_ni%C3%A7oise_001.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "photo_credit": "Photo : Wikimédia Commons",
+   "note_prix": "Prix de revient approximatif : les ingrédients hors promo sont estimés (moyennes Open Prices ou estimations), sauf ceux relevés sur vos tickets de caisse.",
+   "ingredients": [
+    {
+     "nom": "Thon en boîte",
+     "quantite": "2 boîtes",
+     "promo_id": "p940c758c",
+     "en_promo": true,
+     "prix": "2,80 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    },
+    {
+     "nom": "Œufs",
+     "quantite": "4",
+     "promo_id": "",
+     "en_promo": false,
+     "prix": "1,20 €",
+     "prix_approximatif": true,
+     "prix_source": "estimation"
+    },
+    {
+     "nom": "Tomates",
+     "quantite": "4",
+     "promo_id": "l4dd37bb6",
+     "en_promo": true,
+     "prix": "1,58 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    },
+    {
+     "nom": "Haricots verts",
+     "quantite": "300 g",
+     "promo_id": "",
+     "en_promo": false,
+     "prix": "1,20 €",
+     "prix_approximatif": true,
+     "prix_source": "estimation"
+    },
+    {
+     "nom": "Olives",
+     "quantite": "80 g",
+     "promo_id": "p3a7dccf2",
+     "en_promo": true,
+     "prix": "0,78 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    },
+    {
+     "nom": "Salade",
+     "quantite": "1",
+     "promo_id": "l9707471f",
+     "en_promo": true,
+     "prix": "1,20 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    }
+   ],
+   "etapes": [
+    "Cuire les œufs 10 min et les haricots 8 min.",
+    "Disposer salade, tomates, haricots, thon, œufs et olives.",
+    "Assaisonner de vinaigrette."
    ]
   },
   {
@@ -20319,7 +16129,7 @@
    "economie": "0,84 €",
    "prix_approximatif": true,
    "images": [
-    "https://nos-catalogues-promos-v2.e.leclerc/media/5229dee641e7d0706b0eb45a5ea07149",
+    "https://nos-catalogues-promos-v2.e.leclerc/media/2bcca8338eb60517438e7f8707690252",
     "https://nos-catalogues-promos-v2.e.leclerc/media/c83267bd05c6c50393eb66b4be621010",
     "https://nos-catalogues-promos-v2.e.leclerc/media/5b3ba0dcef1d0268ac0eb131b182f0c0"
    ],
@@ -20330,7 +16140,7 @@
     {
      "nom": "Saumon",
      "quantite": "300 g",
-     "promo_id": "pd73a0ae7",
+     "promo_id": "p5dc0c2d6",
      "en_promo": true,
      "prix": "7,50 €",
      "prix_approximatif": true,
@@ -20513,66 +16323,6 @@
    ]
   },
   {
-   "id": "r4e87f22c",
-   "titre": "Cabillaud en papillote et légumes",
-   "temps_min": 30,
-   "personnes": 4,
-   "nb_promos": 3,
-   "prix_revient": "18,53 €",
-   "prix_par_personne": "4,63 €",
-   "economie": "0,84 €",
-   "prix_approximatif": true,
-   "images": [
-    "https://nos-catalogues-promos-v2.e.leclerc/media/e92a38a3d48de8652dad74b16136bfa4"
-   ],
-   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Papillotes_de_Lyon.JPG/960px-Papillotes_de_Lyon.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "photo_credit": "Photo : Wikimédia Commons",
-   "note_prix": "Prix de revient approximatif : les ingrédients hors promo sont estimés (moyennes Open Prices ou estimations), sauf ceux relevés sur vos tickets de caisse.",
-   "ingredients": [
-    {
-     "nom": "Dos de cabillaud",
-     "quantite": "4",
-     "promo_id": "p83a19414",
-     "en_promo": true,
-     "prix": "16,00 €",
-     "prix_approximatif": true,
-     "prix_source": "promo"
-    },
-    {
-     "nom": "Courgettes",
-     "quantite": "2",
-     "promo_id": "",
-     "en_promo": false,
-     "prix": "0,90 €",
-     "prix_approximatif": true,
-     "prix_source": "open_prices"
-    },
-    {
-     "nom": "Tomates cerises",
-     "quantite": "250 g",
-     "promo_id": "l4dd37bb6",
-     "en_promo": true,
-     "prix": "1,32 €",
-     "prix_approximatif": true,
-     "prix_source": "promo"
-    },
-    {
-     "nom": "Citron",
-     "quantite": "1",
-     "promo_id": "l3bcbe3a8",
-     "en_promo": true,
-     "prix": "0,32 €",
-     "prix_approximatif": true,
-     "prix_source": "promo"
-    }
-   ],
-   "etapes": [
-    "Préchauffer le four à 200 °C.",
-    "Poser poisson et légumes en tranches sur du papier cuisson, citron, huile, sel.",
-    "Fermer les papillotes, cuire 20 min."
-   ]
-  },
-  {
    "id": "re59b2557",
    "titre": "Crumble aux pommes",
    "temps_min": 45,
@@ -20634,48 +16384,39 @@
    ]
   },
   {
-   "id": "r26c4c8e0",
-   "titre": "Poulet à la crème et aux champignons",
-   "temps_min": 30,
+   "id": "rd1b092d3",
+   "titre": "Velouté de potiron",
+   "temps_min": 40,
    "personnes": 4,
    "nb_promos": 3,
-   "prix_revient": "13,96 €",
-   "prix_par_personne": "3,49 €",
-   "economie": "0,30 €",
+   "prix_revient": "3,96 €",
+   "prix_par_personne": "0,99 €",
+   "economie": "0,15 €",
    "prix_approximatif": true,
    "images": [
-    "https://nos-catalogues-promos-v2.e.leclerc/media/5b3ba0dcef1d0268ac0eb131b182f0c0",
+    "https://nos-catalogues-promos-v2.e.leclerc/media/9cc6be6b07c1c67d42359f0c426308d8",
     "https://nos-catalogues-promos-v2.e.leclerc/media/925bb1b883382f1a2437759e9c508579",
-    "https://nos-catalogues-promos-v2.e.leclerc/media/dabe441c0f476aec3832825e64b7c07f"
+    "https://nos-catalogues-promos-v2.e.leclerc/media/5b3ba0dcef1d0268ac0eb131b182f0c0"
    ],
-   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Poulet_Gaston_G%C3%A9rard_03.jpg/960px-Poulet_Gaston_G%C3%A9rard_03.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Pumpkin_Cream_Soup.jpg/960px-Pumpkin_Cream_Soup.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "photo_credit": "Photo : Wikimédia Commons",
    "note_prix": "Prix de revient approximatif : les ingrédients hors promo sont estimés (moyennes Open Prices ou estimations), sauf ceux relevés sur vos tickets de caisse.",
    "ingredients": [
     {
-     "nom": "Filets de poulet",
-     "quantite": "600 g",
+     "nom": "Potiron ou butternut",
+     "quantite": "1 kg",
      "promo_id": "",
      "en_promo": false,
-     "prix": "8,23 €",
+     "prix": "2,37 €",
      "prix_approximatif": true,
      "prix_source": "open_prices"
     },
     {
-     "nom": "Champignons de Paris",
-     "quantite": "400 g",
-     "promo_id": "",
-     "en_promo": false,
-     "prix": "3,19 €",
-     "prix_approximatif": true,
-     "prix_source": "open_prices"
-    },
-    {
-     "nom": "Crème fraîche",
-     "quantite": "20 cl",
-     "promo_id": "pa22348f1",
+     "nom": "Pommes de terre",
+     "quantite": "2",
+     "promo_id": "p208aa7dc",
      "en_promo": true,
-     "prix": "0,90 €",
+     "prix": "0,82 €",
      "prix_approximatif": true,
      "prix_source": "promo"
     },
@@ -20689,20 +16430,81 @@
      "prix_source": "promo"
     },
     {
-     "nom": "Riz",
-     "quantite": "300 g",
-     "promo_id": "pfe49dc0d",
+     "nom": "Crème fraîche",
+     "quantite": "10 cl",
+     "promo_id": "pa22348f1",
      "en_promo": true,
-     "prix": "1,33 €",
+     "prix": "0,45 €",
      "prix_approximatif": true,
      "prix_source": "promo"
     }
    ],
    "etapes": [
-    "Cuire le riz.",
-    "Couper le poulet en morceaux et le dorer 5 min à la poêle.",
-    "Ajouter l'oignon émincé et les champignons tranchés, cuire 10 min.",
-    "Verser la crème, saler, poivrer et laisser mijoter 5 min."
+    "Éplucher et couper le potiron et les pommes de terre.",
+    "Faire revenir l'oignon, ajouter les légumes et couvrir d'eau.",
+    "Cuire 25 min, mixer avec la crème."
+   ]
+  },
+  {
+   "id": "ra80691fb",
+   "titre": "Moules marinières et frites",
+   "temps_min": 35,
+   "personnes": 4,
+   "nb_promos": 3,
+   "prix_revient": "14,13 €",
+   "prix_par_personne": "3,53 €",
+   "economie": "",
+   "prix_approximatif": true,
+   "images": [
+    "https://nos-catalogues-promos-v2.e.leclerc/media/4654c660621a60c00ff398a41033afd4",
+    "https://nos-catalogues-promos-v2.e.leclerc/media/925bb1b883382f1a2437759e9c508579",
+    "https://nos-catalogues-promos-v2.e.leclerc/media/9cc6be6b07c1c67d42359f0c426308d8"
+   ],
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Moules_marini%C3%A8res_01.jpg/960px-Moules_marini%C3%A8res_01.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "photo_credit": "Photo : Wikimédia Commons",
+   "note_prix": "Prix de revient approximatif : les ingrédients hors promo sont estimés (moyennes Open Prices ou estimations), sauf ceux relevés sur vos tickets de caisse.",
+   "ingredients": [
+    {
+     "nom": "Moules",
+     "quantite": "2 kg",
+     "promo_id": "pb51b31cf",
+     "en_promo": true,
+     "prix": "10,00 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    },
+    {
+     "nom": "Échalotes",
+     "quantite": "2",
+     "promo_id": "p3db3c552",
+     "en_promo": true,
+     "prix": "0,38 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    },
+    {
+     "nom": "Vin blanc",
+     "quantite": "20 cl",
+     "promo_id": "",
+     "en_promo": false,
+     "prix": "1,00 €",
+     "prix_approximatif": true,
+     "prix_source": "estimation"
+    },
+    {
+     "nom": "Pommes de terre",
+     "quantite": "1 kg",
+     "promo_id": "p208aa7dc",
+     "en_promo": true,
+     "prix": "2,75 €",
+     "prix_approximatif": true,
+     "prix_source": "promo"
+    }
+   ],
+   "etapes": [
+    "Préparer des frites au four, 30 min à 220 °C.",
+    "Faire suer les échalotes, ajouter les moules et le vin.",
+    "Couvrir et cuire 6 min jusqu'à ouverture."
    ]
   }
  ],
@@ -20716,7 +16518,7 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-12-30T21:15",
+   "maj": "2026-12-31T13:21",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
   "alertes": [
@@ -20736,8 +16538,7 @@
   }
  },
  "avertissements": [
-  "Catalogues Leclerc illisibles : 403 Client Error: Forbidden for url: https://www.e.leclerc/mag/e-leclerc-le-houlme",
-  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f021d5a09e0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
-  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f021d5a0cb0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
+  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f2174948f80>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
+  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f2174948b30>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
  ]
 }
