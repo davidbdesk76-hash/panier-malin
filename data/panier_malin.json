@@ -1,6 +1,6 @@
 {
  "version": 1,
- "genere_le": "2026-12-31T21:32",
+ "genere_le": "2027-01-01T13:50",
  "promos_maj_le": "2026-12-31T13:21",
  "magasins": [
   {
@@ -16518,18 +16518,20 @@
     "360"
    ],
    "alertes": [],
-   "maj": "2026-12-31T21:32",
+   "maj": "2027-01-01T13:50",
    "source": "Réseau Astuce - Métropole Rouen Normandie (données ouvertes)"
   },
-  "alertes": [
+  "alertes": [],
+  "actus": [
    {
-    "titre": "Fermeture mairie",
+    "titre": "Bonne Année 2027",
+    "date": "2027-01-01",
+    "resume": "",
     "texte": "",
     "source": "PanneauPocket",
-    "url": "https://app.panneaupocket.com/ville/1188581073-le-houlme-76770?panneau=621128339"
+    "url": "https://app.panneaupocket.com/ville/1188581073-le-houlme-76770?panneau=1388514380"
    }
   ],
-  "actus": [],
   "agenda": [],
   "pratique": {
    "mairie_adresse": "7 place des Canadiens, 76770 Le Houlme",
@@ -16538,7 +16540,7 @@
   }
  },
  "avertissements": [
-  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f396b9359a0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
-  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f396b935ca0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
+  "Actualités le-houlme.fr inaccessibles : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5930-toutes-les-actualites.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f3c93233bc0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))",
+  "Agenda le-houlme.fr inaccessible : HTTPSConnectionPool(host='www.le-houlme.fr', port=443): Max retries exceeded with url: /5943-tout-l-agenda.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.le-houlme.fr', port=443) at 0x7f3c93233dd0>, 'Connection to www.le-houlme.fr timed out. (connect timeout=40)'))"
  ]
 }
